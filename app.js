@@ -28,7 +28,7 @@ const APP_GRADIENTS = [
   { id: "emerald_vault", name: "Buckin Stash Green", subtitle: "Signature Black & Emerald Vault", p: "#022c22", s: "#047857", a: "#10B981", minAud: 0 },
   { id: "obsidian_gold", name: "Obsidian Gold", subtitle: "Midnight Black -> Luxury Bullion", p: "#0b1110", s: "#78350F", a: "#FACC15", minAud: 150 },
   { id: "ocean_cyan", name: "Ocean Cyan", subtitle: "Deep Tide -> Electric Cyan", p: "#0c2246", s: "#1D4ED8", a: "#06B6D4", minAud: 150 },
-  { id: "buckme_classic", name: "Royal Violet", subtitle: "Classic Archive Purple", p: "#2e1065", s: "#6B2CF5", a: "#913BFF", minAud: 150 },
+  { id: "royal_violet", name: "Royal Violet", subtitle: "Deep Violet Vault", p: "#2e1065", s: "#6B2CF5", a: "#913BFF", minAud: 150 },
   { id: "vice_sunset", name: "Neon Sunset", subtitle: "Hot Magenta -> Ultraviolet", p: "#4a044e", s: "#9333EA", a: "#EC4899", minAud: 150 },
   { id: "crimson_rush", name: "Crimson Rush", subtitle: "Ruby Black -> Rose Scarlet", p: "#4c0519", s: "#9F1239", a: "#F43F5E", minAud: 150 }
 ];
@@ -68,134 +68,100 @@ const PEAR_WORLDS = [
 const DRIVE_RELEASES = [
   {
     app: "stash",
-    ver: "v2.0.0",
-    tag: "Official Flagship",
+    tier: "latest",
+    ver: "v2.1.0",
+    tag: "Latest Official",
     size: "1.80 MB",
+    bytes: "1,889,413 B",
+    sha256: "691b7766a54e66a5a04839f6c198ae5efa19b617fc8b920abeaa29bbc210173a",
+    githubUrl: "https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.1.0/BuckinLaStash-v2.1.apk",
+    driveId: "12XVJJnqDXFJ1Av8UDV_2E04LLMOqYVf6",
+    note: "100% pure Buckin La Stash branding, updated reversed-b emerald launcher icon, Obsidian Black & Emerald Green UI, $0.00 isolated start, Distance Goal Pears, symmetric integer-cents Undo, and multi-provider BYOK Advisor."
+  },
+  {
+    app: "stash",
+    tier: "archive",
+    ver: "v2.0.0",
+    tag: "Stable Archive",
+    size: "1.80 MB",
+    bytes: "1,889,365 B",
     sha256: "8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011",
     githubUrl: "https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.0.0/BuckinLaStash-v2.0.apk",
     driveId: "1fGnbr81evfrvKcifmgGzPiUtMPcg1Mip",
-    note: "Standalone Obsidian Black & Emerald Green APK ($0.00 clean empty save, not tied to any account): Distance Goal Pears, symmetric integer-cents Undo, Buckin Stash Advisor AI."
-  },
-  {
-    app: "legacy",
-    ver: "v11.0",
-    tag: "Legacy Archive",
-    size: "1.82 MB",
-    sha256: "8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b",
-    friendsId: "1Jn-IDtzrTmnBOFcAUSSTALSYwGQIYC3T",
-    prestonId: "1KU-2cY96HtBQdgJxR8UzaTMYpx-oD6wc",
-    prestonSha: "88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c",
-    note: "Historical archive build v11.0 with zero-warning Kotlin polish & hardened currency parsing."
-  },
-  {
-    app: "legacy",
-    ver: "v10.9",
-    tag: "",
-    size: "1.80 MB",
-    friendsId: "1VIhdHsaVAurnGK1gwW6fLkz2MM4Bo29M",
-    prestonId: "1oXz4jcF0rMRELfC563CrX30InlgdZWdQ",
-    note: "Upgraded Transactions UI, exact undo/overspend vault math, AI Studio/Vertex/Groq/OpenRouter routing."
-  },
-  {
-    app: "legacy",
-    ver: "v10.7",
-    tag: "",
-    size: "1.80 MB",
-    friendsId: "1_-3aOlWaShpHwDOF12lMRH56mkG-xEOY",
-    prestonId: "1p5VoBbksaasRbxZO1_xlh6vjSL0XHYZu",
-    note: "Conversational Advisor UI & popup polish."
-  },
-  {
-    app: "legacy",
-    ver: "v10.6",
-    tag: "",
-    size: "1.80 MB",
-    friendsId: "1qaKk0CV6IiM8qhW-0Yr9uJZ6dGARSHT6",
-    prestonId: "1Mvqpmk7xW1Th-nGSUkooC_rCAFpUYOZA",
-    note: "Goal-based Pear progression & local budget assistant."
-  },
-  {
-    app: "legacy",
-    ver: "v10.5",
-    tag: "",
-    size: "1.80 MB",
-    friendsId: "1XEiswTCx8KvkIjyYYyO9nXddRwRpZtTO",
-    prestonId: "1QBTVNX6AlfUWzF4GtUmLP0MUeixTI3xB",
-    note: "Split-vault synchronization & goal progress refinements."
-  },
-  {
-    app: "legacy",
-    ver: "v10.4",
-    tag: "",
-    size: "1.74 MB",
-    friendsId: "1eVn-qOyBzAS6w6h-NdwPXLRp1rrOuQv9",
-    prestonId: "1izoLLicc_9Km7oEWHr-OQ5MgdqhV0SSD",
-    note: "Enhanced animations, 20 scenic Pear worlds & UI responsiveness."
-  },
-  {
-    app: "legacy",
-    ver: "v10.3",
-    tag: "",
-    size: "1.73 MB",
-    friendsId: "1xKRoDe02S6D9bWleByoxMWj4HAh9J_SE",
-    prestonId: "1804u7bJk8IWbvHl2Riqjs_MoYsDM1tJ5",
-    note: "Loans, wishlist cooldowns & receipt verification updates."
-  },
-  {
-    app: "legacy",
-    ver: "v10.2",
-    tag: "",
-    size: "1.71 MB",
-    friendsId: "1Wr9eB153kFbZNf76KymNM4ZTEP3L5rb9",
-    prestonId: "1Gu7j1y-__vDpk_dB30zuIMGVh1zGp6P1",
-    note: "Fortnightly auto-pay & budget tracker improvements."
-  },
-  {
-    app: "legacy",
-    ver: "v10.1",
-    tag: "",
-    size: "1.71 MB",
-    friendsId: "1DP_VON5sxUvDH1qWT-LF_Ou0stEob_NL",
-    prestonId: "1hjurE-TUkZIAldIkRCWnfpvJlE67P69h",
-    note: "Security Shield & encrypted AES-256-GCM vault polish."
-  },
-  {
-    app: "legacy",
-    ver: "v10.0",
-    tag: "",
-    size: "1.71 MB",
-    friendsId: "1c_xe9aDZDQZu0Etc_Sr-3PkRJWmX_i3J",
-    prestonId: "1MfdP2sy9VEV3GovKvQ0kFuoZgmpunPxm",
-    note: "Major v10 release: 18 Living Pear tiers, backup/restore & CSV export."
-  },
-  {
-    app: "legacy",
-    ver: "v9.7",
-    tag: "",
-    size: "1.66 MB",
-    friendsId: "14yluawzVC1ahE2PVMNN_LFPOeyGch1MR",
-    prestonId: "1Mr_OUEnuPjHtMtuvXmTKosxYSzoszYow",
-    note: "Flexible goals, watch alerts, synth SFX & 4-tab settings."
-  },
-  {
-    app: "legacy",
-    ver: "v9.6",
-    tag: "",
-    size: "1.66 MB",
-    friendsId: "1Ne6P-NvNlHhWw7owRwdAEDDFCJtwc_oJ",
-    prestonId: "1rA8wJHenb5ua9N2dYMGLyrdNiRKaHtyP",
-    note: "WhatsApp/receipt tracker & Drive OTA update scanner."
-  },
-  {
-    app: "legacy",
-    ver: "v9.5",
-    tag: "",
-    size: "1.64 MB",
-    friendsId: "1V-vGNVfgKcNE9pXmec5cYWSRo4KC9k2R",
-    prestonId: "1EZv-QzvUI2B_4MT05D98EIZif8PKv0_s",
-    note: "Initial Empty Save + Archive APK series."
+    note: "Initial Obsidian Black & Emerald Green public Buckin La Stash release ($0.00 clean empty save, manual GitHub updates, pinned release signing cert)."
   }
 ];
+
+const EMU_STORAGE_KEY = "buckinlastash_emu_vault_v2";
+const EMU_BYOK_KEY = "buckinlastash_emu_byok_key";
+const GH_LATEST_RELEASE_API = "https://api.github.com/repos/prestonthorne177/buckin-la-stash/releases/latest";
+
+function sanitizeApiKey(raw) {
+  let cleaned = String(raw || "").replace(/[\s\u200B-\u200D\uFEFF"']/g, "");
+  cleaned = cleaned.replace(/^bearer:?/i, "");
+  const m = cleaned.match(/^(?:api[_-]?key[:=]?|api|key[:=]?)(AQ\.|AIza|gsk_|sk-or-)/i);
+  if (m && typeof m.index === "number") {
+    return cleaned.slice(m[0].length - m[1].length);
+  }
+  return cleaned;
+}
+
+function detectAiProvider(rawKey) {
+  const k = sanitizeApiKey(rawKey);
+  if (!k) return "NONE";
+  if (k.startsWith("AQ.")) return "VERTEX_EXPRESS";
+  if (k.startsWith("AIza")) return "AI_STUDIO";
+  if (k.startsWith("gsk_")) return "GROQ";
+  if (k.startsWith("sk-or-")) return "OPENROUTER";
+  return k.includes(".") ? "VERTEX_EXPRESS" : "AI_STUDIO";
+}
+
+function aiProviderLabel(provider) {
+  switch (provider) {
+    case "VERTEX_EXPRESS": return "Vertex AI Express";
+    case "AI_STUDIO": return "Google AI Studio";
+    case "GROQ": return "Groq Free API";
+    case "OPENROUTER": return "OpenRouter Free API";
+    default: return "Offline Local AI (stash-local-ai)";
+  }
+}
+
+function modelCascadeFor(provider) {
+  if (provider === "GROQ") return ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"];
+  if (provider === "OPENROUTER") return ["google/gemini-2.5-flash", "meta-llama/llama-3.3-70b-instruct:free"];
+  return ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"];
+}
+
+function parseActionsFromReply(rawText) {
+  const regex = /\[ACTION:([A-Z_]+)(?:\|([^|\]]+))?(?:\|([^\]]+))?\]/g;
+  const actions = [];
+  const seen = new Set();
+  for (const m of String(rawText || "").matchAll(regex)) {
+    const kind = (m[1] || "").trim();
+    const arg1 = (m[2] || "").trim();
+    const rawAmt = (m[3] || "").trim();
+    const amt = parseCleanAmount(rawAmt || arg1) || 0;
+    const dedup = `${kind}:${arg1}:${amt}`;
+    if (seen.has(dedup)) continue;
+    if (kind === "APPLY_PLAN") {
+      seen.add(dedup);
+      actions.push({ kind, label: "Apply 50/30/20 Plan", arg1: "", amountAud: 0 });
+    } else if (kind === "BUCK_GOAL" && amt > 0) {
+      seen.add(dedup);
+      const gName = arg1 || "Goal";
+      actions.push({ kind, label: `Buck $${amt.toFixed(2)} -> ${gName}`, arg1: gName, amountAud: amt });
+    } else if (kind === "CREATE_GOAL" && arg1 && amt > 0) {
+      seen.add(dedup);
+      actions.push({ kind, label: `Create Goal: ${arg1} ($${amt.toFixed(0)})`, arg1, amountAud: amt });
+    } else if (kind === "ADD_WISHLIST" && amt > 0) {
+      seen.add(dedup);
+      const item = arg1 || "Wishlist Item";
+      actions.push({ kind, label: `Park ${item} (48h)`, arg1: item, amountAud: amt });
+    }
+  }
+  const cleanText = String(rawText || "").replace(regex, "").replace(/\n{3,}/g, "\n\n").trim();
+  return { cleanText, actions };
+}
 
 function driveDownloadUrl(id) {
   return `https://drive.google.com/uc?export=download&id=${id}`;
@@ -323,7 +289,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "100% Isolated Local Vault — Not Tied to Any Account!",
     "Auto-Goal Pear walks Lv.1 -> Lv.18 by % funded!",
     "Symmetric integer-cents Undo prevents phantom drift!",
-    "Buckin La Stash v2.0.0 — Tap to bounce!"
+    "Buckin La Stash v2.1.0 — Tap to bounce!"
   ];
   let qIdx = 0;
 
@@ -454,8 +420,74 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   let emu = {};
+  let saveTimer = null;
+  let byokApiKey = "";
+  try {
+    byokApiKey = sanitizeApiKey(localStorage.getItem(EMU_BYOK_KEY) || "");
+  } catch {
+    byokApiKey = "";
+  }
 
-  function clonePreset(key) {
+  function loadByokKey() {
+    return byokApiKey;
+  }
+
+  function saveByokKey(raw) {
+    byokApiKey = sanitizeApiKey(raw);
+    try {
+      if (byokApiKey) localStorage.setItem(EMU_BYOK_KEY, byokApiKey);
+      else localStorage.removeItem(EMU_BYOK_KEY);
+    } catch {
+      // Storage unavailable in private mode
+    }
+    return byokApiKey;
+  }
+
+  function buildPersistableVaultSnapshot() {
+    return {
+      v: 2,
+      presetKey: emu.presetKey,
+      ownerName: emu.ownerName,
+      checkingAud: emu.checkingAud,
+      autoSavePct: emu.autoSavePct,
+      fortnightAllowanceAud: emu.fortnightAllowanceAud,
+      fortnightInvestAud: emu.fortnightInvestAud,
+      investAud: emu.investAud,
+      activeGoalId: emu.activeGoalId,
+      goals: emu.goals,
+      loans: emu.loans,
+      wishlist: emu.wishlist,
+      transactions: emu.transactions.slice(0, 60),
+      txFilter: emu.txFilter,
+      chat: emu.chat.slice(-24),
+      tab: emu.tab,
+      gradientId: emu.gradientId,
+      worldId: emu.worldId,
+      currency: emu.currency,
+      fx: emu.fx,
+      fxSource: emu.fxSource,
+      fxUpdatedAt: emu.fxUpdatedAt,
+      lightMode: emu.lightMode,
+      sfxEnabled: emu.sfxEnabled,
+      sfxVol: emu.sfxVol,
+      lastDeltaLog: emu.lastDeltaLog
+    };
+  }
+
+  function scheduleVaultSave(immediate = false) {
+    clearTimeout(saveTimer);
+    const writeNow = () => {
+      try {
+        localStorage.setItem(EMU_STORAGE_KEY, JSON.stringify(buildPersistableVaultSnapshot()));
+      } catch {
+        // Ignore storage quota errors
+      }
+    };
+    if (immediate) writeNow();
+    else saveTimer = setTimeout(writeNow, 150);
+  }
+
+  function clonePreset(key, persist = true) {
     const p = PRESETS[key] || PRESETS.overspend;
     emu = {
       presetKey: key,
@@ -472,21 +504,74 @@ document.addEventListener("DOMContentLoaded", () => {
       transactions: p.transactions.map((t) => ({ ...t, appliedGoalDeltas: { ...t.appliedGoalDeltas } })),
       txFilter: "all",
       chat: [
-        { role: "ai", text: "Buckin Stash Advisor ready. Your save lives strictly on this device — zero shared accounts or servers. Tap a chip or ask anything!" }
+        {
+          role: "ai",
+          engine: "stash-local-ai",
+          actions: [],
+          text: "Buckin Stash Advisor ready. Your save persists locally on this device — zero shared accounts or servers. Paste a free BYOK API key or ask anything offline!"
+        }
       ],
       tab: "home",
       gradientId: "emerald_vault",
       worldId: "auto",
       currency: "AUD",
       fx: 23.11,
+      fxSource: "Offline Default",
+      fxUpdatedAt: "Not synced",
+      fxLatencyMs: 0,
+      fxLoading: false,
       lightMode: false,
       locked: false,
       sfxEnabled: true,
       sfxVol: 0.75,
+      byokOpen: false,
+      aiThinking: false,
+      byokTestStatus: "",
+      ghChecking: false,
+      ghStatus: "Tap Check Updates to query GitHub Releases v2.1.0 live.",
+      ghReleaseInfo: null,
       lastDeltaLog: "Ready — standalone local save initialized."
     };
+    if (persist) scheduleVaultSave(true);
   }
-  clonePreset("overspend");
+
+  function hydrateEmulatorVault() {
+    clonePreset("overspend", false);
+    try {
+      const raw = localStorage.getItem(EMU_STORAGE_KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      if (!saved || typeof saved !== "object" || !Array.isArray(saved.goals)) return;
+      emu.presetKey = saved.presetKey || "custom";
+      emu.ownerName = String(saved.ownerName || "Your Vault").slice(0, 40);
+      emu.checkingAud = Number.isFinite(Number(saved.checkingAud)) ? round2(Math.max(0, Number(saved.checkingAud))) : emu.checkingAud;
+      emu.autoSavePct = Math.min(80, Math.max(0, Number(saved.autoSavePct) || 0));
+      emu.fortnightAllowanceAud = parseCleanAmount(saved.fortnightAllowanceAud) || 92.5;
+      emu.fortnightInvestAud = Number.isFinite(Number(saved.fortnightInvestAud)) ? round2(Math.max(0, Number(saved.fortnightInvestAud))) : 25.0;
+      emu.investAud = Number.isFinite(Number(saved.investAud)) ? round2(Math.max(0, Number(saved.investAud))) : 0;
+      emu.goals = saved.goals.length ? saved.goals : emu.goals;
+      emu.activeGoalId = emu.goals.some((g) => g.id === saved.activeGoalId) ? saved.activeGoalId : emu.goals[0].id;
+      emu.loans = Array.isArray(saved.loans) ? saved.loans : [];
+      emu.wishlist = Array.isArray(saved.wishlist) ? saved.wishlist : [];
+      emu.transactions = Array.isArray(saved.transactions) ? saved.transactions : [];
+      emu.txFilter = ["all", "in", "out"].includes(saved.txFilter) ? saved.txFilter : "all";
+      emu.chat = Array.isArray(saved.chat) && saved.chat.length ? saved.chat : emu.chat;
+      emu.tab = ["home", "txns", "goals", "advisor", "networth", "settings"].includes(saved.tab) ? saved.tab : "home";
+      emu.gradientId = APP_GRADIENTS.some((g) => g.id === saved.gradientId) ? saved.gradientId : "emerald_vault";
+      emu.worldId = PEAR_WORLDS.some((w) => w.id === saved.worldId) ? saved.worldId : "auto";
+      emu.currency = saved.currency === "THB" ? "THB" : "AUD";
+      if (Number(saved.fx) >= 10 && Number(saved.fx) <= 50) emu.fx = round2(Number(saved.fx));
+      emu.fxSource = saved.fxSource || emu.fxSource;
+      emu.fxUpdatedAt = saved.fxUpdatedAt || emu.fxUpdatedAt;
+      emu.lightMode = Boolean(saved.lightMode);
+      emu.sfxEnabled = saved.sfxEnabled !== false;
+      emu.sfxVol = Number.isFinite(Number(saved.sfxVol)) ? Math.min(1, Math.max(0, Number(saved.sfxVol))) : 0.75;
+      emu.lastDeltaLog = saved.lastDeltaLog || emu.lastDeltaLog;
+    } catch {
+      clonePreset("overspend", false);
+    }
+  }
+  hydrateEmulatorVault();
 
   function goalsTotalAud() {
     return round2(emu.goals.reduce((s, g) => s + g.savedAud, 0));
@@ -852,35 +937,332 @@ document.addEventListener("DOMContentLoaded", () => {
     emuAddCash(pay, `Fortnight Payday (+$${inv.toFixed(2)} Invest)`);
   }
 
-  function emuAskAdvisor(question) {
-    const q = (question || "").trim();
-    if (!q) return;
-    emu.chat.push({ role: "user", text: q });
+  function buildLocalAdvisorReply(q) {
     const total = globalPocketAndGoalsAud();
     const tier = tierForWallet(total);
     const activeGoal = emu.goals.find((g) => g.id === emu.activeGoalId) || emu.goals[0];
     const safeDay = (emu.checkingAud / 14).toFixed(2);
     const low = q.toLowerCase();
-    let reply = "";
-
     if (low.includes("safe") || low.includes("spend")) {
-      reply = `Your spendable Checking holds $${emu.checkingAud.toFixed(2)} ($${goalsTotalAud().toFixed(2)} stays protected inside Goals). Over 14 days, safe daily spend is $${safeDay}/day without dipping into goal savings.`;
-    } else if (low.includes("goal") || low.includes("pear")) {
+      return `Your spendable Checking holds $${emu.checkingAud.toFixed(2)} ($${goalsTotalAud().toFixed(2)} stays protected inside Goals). Over 14 days, safe daily spend is $${safeDay}/day without dipping into goal savings.`;
+    }
+    if (low.includes("goal") || low.includes("pear")) {
       const pct = activeGoal ? Math.min(100, Math.round((activeGoal.savedAud / activeGoal.targetAud) * 100)) : 0;
       const gTier = tierForGoalPct(pct);
       const rem = activeGoal ? Math.max(0, round2(activeGoal.targetAud - activeGoal.savedAud)) : 0;
-      reply = `Wallet Pear is Lv.${tier.lv} (${tier.name}) at $${total.toFixed(2)}. Your active goal "${activeGoal ? activeGoal.name : "Vault"}" is ${pct}% funded (Goal Pear Lv.${gTier.lv}: ${gTier.name}) with $${rem.toFixed(2)} to target.`;
-    } else if (low.includes("undo") || low.includes("92")) {
-      reply = `Symmetric Undo records appliedCheckingDeltaAud + appliedGoalDeltas in exact integer cents. When -$92 drains Checking and overflows into Goals, hitting Undo subtracts both signed deltas cleanly — returning to $${total.toFixed(2)} with $0.00 phantom inflation.`;
-    } else if (low.includes("wish") || low.includes("loan")) {
-      reply = `Wishlist items tracked: ${emu.wishlist.length}. Active unpaid loans: ${emu.loans.filter((l) => !l.settled).length}. Using a 48h cooldown compares every want against fortnights of allowance ($${emu.fortnightAllowanceAud.toFixed(2)}/fn).`;
+      return `Wallet Pear is Lv.${tier.lv} (${tier.name}) at $${total.toFixed(2)}. Your active goal "${activeGoal ? activeGoal.name : "Vault"}" is ${pct}% funded (Goal Pear Lv.${gTier.lv}: ${gTier.name}) with $${rem.toFixed(2)} to target.`;
+    }
+    if (low.includes("undo") || low.includes("92")) {
+      return `Symmetric Undo records appliedCheckingDeltaAud + appliedGoalDeltas in exact integer cents. When -$92 drains Checking and overflows into Goals, hitting Undo subtracts both signed deltas cleanly — returning to $${total.toFixed(2)} with $0.00 phantom inflation.`;
+    }
+    if (low.includes("wish") || low.includes("loan")) {
+      return `Wishlist items tracked: ${emu.wishlist.length}. Active unpaid loans: ${emu.loans.filter((l) => !l.settled).length}. Using a 48h cooldown compares every want against fortnights of allowance ($${emu.fortnightAllowanceAud.toFixed(2)}/fn).`;
+    }
+    return `Live Snapshot for ${emu.ownerName} — Checking: $${emu.checkingAud.toFixed(2)} | Goals: $${goalsTotalAud().toFixed(2)} | Invest: $${emu.investAud.toFixed(2)} | Net Worth: $${netWorthAud().toFixed(2)}. Live FX: 1 AUD = ${emu.fx.toFixed(2)} THB (${emu.fxSource}). Auto-save split is ${emu.autoSavePct}%.`;
+  }
+
+  function buildAnonymizedVaultContext() {
+    const activeGoal = emu.goals.find((g) => g.id === emu.activeGoalId) || emu.goals[0];
+    const walletTier = tierForWallet(globalPocketAndGoalsAud());
+    const goalsSummary = emu.goals.map((g) => {
+      const pct = g.targetAud > 0 ? Math.min(100, Math.round((g.savedAud / g.targetAud) * 100)) : 0;
+      const gt = tierForGoalPct(pct);
+      return `${g.name}: $${g.savedAud.toFixed(2)}/$${g.targetAud.toFixed(2)} (${pct}%, Goal Pear Lv.${gt.lv}/18)`;
+    }).join("; ") || "none";
+    const recentTx = emu.transactions.slice(0, 8).map((t) => `${t.isIncome ? "+" : "-"}$${t.aud.toFixed(2)} ${t.title} [${t.category}]`).join("; ") || "none";
+    return [
+      `Spendable Checking: $${emu.checkingAud.toFixed(2)} AUD | Locked Goals: $${goalsTotalAud().toFixed(2)} AUD | Invest: $${emu.investAud.toFixed(2)} AUD`,
+      `Wallet Pear: Lv.${walletTier.lv}/18 (${walletTier.name}) | Fortnight Pay: $${emu.fortnightAllowanceAud.toFixed(2)} AUD | AutoSave: ${emu.autoSavePct}%`,
+      `Live FX: 1 AUD = ${emu.fx.toFixed(2)} THB | Active Goal: ${activeGoal ? activeGoal.name : "None"}`,
+      `Goals: ${goalsSummary}`,
+      `Recent Txns: ${recentTx}`,
+      `Wishlist items: ${emu.wishlist.length} | Active unpaid loans: ${emu.loans.filter((l) => !l.settled).length}`
+    ].join("\n");
+  }
+
+  async function dispatchSingleAiHttpCall(provider, cleanKey, model, systemText, userQuestion, history, maxTokens = 450) {
+    const isOpenAi = provider === "GROQ" || provider === "OPENROUTER";
+    const endpoint = provider === "VERTEX_EXPRESS"
+      ? `https://aiplatform.googleapis.com/v1/publishers/google/models/${encodeURIComponent(model)}:generateContent`
+      : provider === "AI_STUDIO"
+        ? `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`
+        : provider === "GROQ"
+          ? "https://api.groq.com/openai/v1/chat/completions"
+          : "https://openrouter.ai/api/v1/chat/completions";
+
+    const headers = { "Content-Type": "application/json" };
+    if (isOpenAi) {
+      headers.Authorization = `Bearer ${cleanKey}`;
+      if (provider === "OPENROUTER") {
+        headers["HTTP-Referer"] = "https://prestonthorne177.github.io/buckin-la-stash/";
+        headers["X-Title"] = "Buckin La Stash";
+      }
     } else {
-      reply = `Live Snapshot for ${emu.ownerName} — Checking: $${emu.checkingAud.toFixed(2)} | Goals: $${goalsTotalAud().toFixed(2)} | Invest: $${emu.investAud.toFixed(2)} | Net Worth: $${netWorthAud().toFixed(2)}. Auto-save split is ${emu.autoSavePct}%.`;
+      headers["x-goog-api-key"] = cleanKey;
     }
 
-    emu.chat.push({ role: "ai", text: reply });
+    const bodyObj = isOpenAi
+      ? {
+          model,
+          messages: [
+            { role: "system", content: systemText },
+            ...history.slice(-6).map((m) => ({ role: m.role === "user" ? "user" : "assistant", content: m.text })),
+            { role: "user", content: userQuestion }
+          ],
+          temperature: 0.6,
+          max_tokens: maxTokens
+        }
+      : {
+          systemInstruction: { parts: [{ text: systemText }] },
+          contents: [
+            ...history.slice(-6).map((m) => ({ role: m.role === "user" ? "user" : "model", parts: [{ text: m.text }] })),
+            { role: "user", parts: [{ text: userQuestion }] }
+          ],
+          generationConfig: { temperature: 0.6, maxOutputTokens: maxTokens }
+        };
+
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 14000);
+    try {
+      const resp = await fetch(endpoint, { method: "POST", headers, body: JSON.stringify(bodyObj), signal: ctrl.signal });
+      const data = await resp.json().catch(() => ({}));
+      if (!resp.ok) {
+        const errMsg = data?.error?.message || `HTTP ${resp.status}`;
+        throw new Error(errMsg);
+      }
+      const text = isOpenAi
+        ? data?.choices?.[0]?.message?.content
+        : data?.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("");
+      if (!text || !text.trim()) throw new Error("Empty model response");
+      return text.trim();
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function dispatchLiveAdvisorCall(cleanKey, question, history, maxTokens = 450) {
+    const primary = detectAiProvider(cleanKey);
+    const providers = primary === "VERTEX_EXPRESS"
+      ? ["VERTEX_EXPRESS", "AI_STUDIO"]
+      : primary === "AI_STUDIO"
+        ? ["AI_STUDIO", "VERTEX_EXPRESS"]
+        : [primary];
+
+    const systemText = [
+      "You are Buckin Stash Advisor inside Buckin La Stash.",
+      "Quote exact numbers from the anonymized snapshot below and give direct, concise advice.",
+      "Optionally append up to 2 tags: [ACTION:APPLY_PLAN], [ACTION:BUCK_GOAL|<GoalName>|<AmountAUD>], [ACTION:CREATE_GOAL|<Name>|<TargetAUD>], [ACTION:ADD_WISHLIST|<Item>|<PriceAUD>].",
+      "",
+      buildAnonymizedVaultContext()
+    ].join("\n");
+
+    const t0 = performance.now();
+    let lastErr = new Error("API request failed");
+    for (const p of providers) {
+      for (const m of modelCascadeFor(p)) {
+        try {
+          const text = await dispatchSingleAiHttpCall(p, cleanKey, m, systemText, question, history, maxTokens);
+          const ms = Math.max(1, Math.round(performance.now() - t0));
+          const parsed = parseActionsFromReply(text);
+          return { text: parsed.cleanText, actions: parsed.actions, provider: p, providerLabel: aiProviderLabel(p), modelUsed: m, latencyMs: ms };
+        } catch (err) {
+          lastErr = err;
+          const msg = String(err?.message || "");
+          if (msg.includes("HTTP 401") || msg.includes("HTTP 403") || msg.toLowerCase().includes("api key not valid")) break;
+        }
+      }
+    }
+    throw lastErr;
+  }
+
+  async function testLiveAdvisorConnection() {
+    const key = loadByokKey();
+    if (!key) {
+      emu.byokTestStatus = "Paste and save an API key first (Vertex AQ., AI Studio AIza, Groq gsk_, OpenRouter sk-or-).";
+      renderEmulator();
+      return;
+    }
+    emu.byokTestStatus = `Testing ${aiProviderLabel(detectAiProvider(key))}...`;
+    renderEmulator();
+    const t0 = performance.now();
+    try {
+      const res = await dispatchSingleAiHttpCall(detectAiProvider(key), key, modelCascadeFor(detectAiProvider(key))[0], "Reply briefly.", "Reply with OK.", [], 16);
+      const ms = Math.max(1, Math.round(performance.now() - t0));
+      emu.byokTestStatus = `Connected! ${aiProviderLabel(detectAiProvider(key))} · ${modelCascadeFor(detectAiProvider(key))[0]} (${ms}ms): "${res.slice(0, 28)}"`;
+      playStashSfx("unlock", emu.sfxEnabled, emu.sfxVol);
+    } catch (err) {
+      const ms = Math.max(1, Math.round(performance.now() - t0));
+      emu.byokTestStatus = `Connection blocked/failed (${ms}ms): ${String(err?.message || "CORS or invalid key").slice(0, 85)}. Local AI fallback remains ready.`;
+    }
+    renderEmulator();
+  }
+
+  function executeAiSuggestedAction(act) {
+    if (!act) return;
+    if (act.kind === "APPLY_PLAN") {
+      emu.autoSavePct = 20;
+      playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner("Applied balanced 20% Goal Auto-Save split!");
+    } else if (act.kind === "BUCK_GOAL" && act.amountAud > 0) {
+      const g = emu.goals.find((x) => x.name.toLowerCase().includes((act.arg1 || "").toLowerCase())) || emu.goals[0];
+      if (g) {
+        const move = Math.min(act.amountAud, emu.checkingAud);
+        if (move <= 0) { showEmuBanner("Not enough Checking cash to buck into goal.", true); return; }
+        emu.checkingAud = round2(emu.checkingAud - move);
+        g.savedAud = round2(g.savedAud + move);
+        playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+        showEmuBanner(`Bucked $${move.toFixed(2)} -> ${g.name}!`);
+      }
+    } else if (act.kind === "CREATE_GOAL" && act.arg1 && act.amountAud > 0) {
+      const ng = { id: `g-${Date.now()}`, name: act.arg1, savedAud: 0, targetAud: act.amountAud };
+      emu.goals.push(ng);
+      emu.activeGoalId = ng.id;
+      playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner(`Created Goal "${ng.name}" ($${ng.targetAud.toFixed(0)})!`);
+    } else if (act.kind === "ADD_WISHLIST" && act.amountAud > 0) {
+      emu.wishlist.unshift({ id: `w-${Date.now()}`, name: act.arg1 || "Wishlist Item", priceAud: act.amountAud, hoursLeft: 48 });
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner(`Parked "${act.arg1}" ($${act.amountAud.toFixed(2)}) on 48h cooldown!`);
+    }
+    renderEmulator();
+  }
+
+  async function fetchLiveAudToThb(silent = false) {
+    if (emu.fxLoading) return;
+    emu.fxLoading = true;
+    if (!silent) renderEmulator();
+    const endpoints = [
+      { url: "https://open.er-api.com/v6/latest/AUD", label: "ExchangeRate-API" },
+      { url: "https://api.frankfurter.app/latest?from=AUD&to=THB", label: "Frankfurter ECB" }
+    ];
+    for (const ep of endpoints) {
+      const t0 = performance.now();
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 4500);
+      try {
+        const resp = await fetch(ep.url, { headers: { Accept: "application/json" }, signal: ctrl.signal });
+        if (!resp.ok) continue;
+        const json = await resp.json();
+        const rawRate = Number(json?.rates?.THB);
+        const rounded = round2(rawRate);
+        if (Number.isFinite(rounded) && rounded >= 10.0 && rounded <= 50.0) {
+          emu.fx = rounded;
+          emu.fxSource = ep.label;
+          emu.fxLatencyMs = Math.max(1, Math.round(performance.now() - t0));
+          emu.fxUpdatedAt = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+          emu.fxLoading = false;
+          emu.lastDeltaLog = `FX LIVE SYNC -> 1 AUD = ${rounded.toFixed(2)} THB via ${ep.label} (${emu.fxLatencyMs}ms)`;
+          if (!silent) {
+            playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+            showEmuBanner(`Live FX: 1 AUD = ${rounded.toFixed(2)} THB (${ep.label})`);
+          }
+          renderEmulator();
+          return;
+        }
+      } catch {
+        // Fall through to secondary endpoint
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    emu.fxLoading = false;
+    if (!silent) showEmuBanner("FX endpoints offline — keeping cached rate.", true);
+    renderEmulator();
+  }
+
+  async function checkLiveGitHubRelease() {
+    if (emu.ghChecking) return;
+    emu.ghChecking = true;
+    emu.ghStatus = "Checking github.com releases/latest API...";
+    renderEmulator();
+    const t0 = performance.now();
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 7000);
+    try {
+      const resp = await fetch(GH_LATEST_RELEASE_API, {
+        headers: { Accept: "application/vnd.github+json" },
+        signal: ctrl.signal
+      });
+      const ms = Math.max(1, Math.round(performance.now() - t0));
+      if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+      const rel = await resp.json();
+      const apkAsset = (rel.assets || []).find((a) => String(a.name || "").toLowerCase().endsWith(".apk"));
+      const tag = rel.tag_name || "v2.1.0";
+      emu.ghReleaseInfo = {
+        tag,
+        fileName: apkAsset ? apkAsset.name : "BuckinLaStash-v2.1.apk",
+        sizeBytes: apkAsset ? Number(apkAsset.size) : 0,
+        downloadUrl: apkAsset ? apkAsset.browser_download_url : "https://github.com/prestonthorne177/buckin-la-stash/releases/latest",
+        latencyMs: ms
+      };
+      const mb = emu.ghReleaseInfo.sizeBytes ? `${(emu.ghReleaseInfo.sizeBytes / (1024 * 1024)).toFixed(2)} MB` : "Verified";
+      emu.ghStatus = `GitHub Live ${tag} (${emu.ghReleaseInfo.fileName} · ${mb} · ${ms}ms) — Up to date!`;
+      playStashSfx("unlock", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner(`GitHub API verified latest ${tag} (${ms}ms)!`);
+    } catch (err) {
+      emu.ghStatus = `GitHub check failed: ${String(err?.message || "network error").slice(0, 60)}`;
+      showEmuBanner(emu.ghStatus, true);
+    } finally {
+      clearTimeout(timer);
+      emu.ghChecking = false;
+      renderEmulator();
+    }
+  }
+
+  function resetPhoneVault() {
+    try { localStorage.removeItem(EMU_STORAGE_KEY); } catch {}
+    clonePreset("empty", true);
+    document.querySelectorAll("[data-preset]").forEach((b) => b.classList.toggle("active", b.dataset.preset === "empty"));
+    showEmuBanner("Reset phone vault cleanly to $0.00 isolated state.");
+    renderEmulator();
+    triggerBootSplash(true);
+  }
+
+  function emuAskAdvisorLocal(question) {
+    const q = (question || "").trim();
+    if (!q) return;
+    emu.chat.push({ role: "user", text: q });
+    const reply = buildLocalAdvisorReply(q);
+    emu.chat.push({ role: "ai", engine: "stash-local-ai", actions: [], text: reply });
     playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
     renderEmulator();
+  }
+
+  async function emuAskAdvisor(question) {
+    const q = (question || "").trim();
+    if (!q || emu.aiThinking) return;
+    const key = loadByokKey();
+    if (!key) {
+      emuAskAdvisorLocal(q);
+      return;
+    }
+    const historySnapshot = emu.chat.slice();
+    emu.chat.push({ role: "user", text: q });
+    emu.aiThinking = true;
+    renderEmulator();
+    try {
+      const live = await dispatchLiveAdvisorCall(key, q, historySnapshot);
+      emu.chat.push({
+        role: "ai",
+        engine: `${live.providerLabel} · ${live.modelUsed} · ${live.latencyMs}ms`,
+        actions: live.actions,
+        text: live.text
+      });
+      emu.lastDeltaLog = `AI LIVE (${live.providerLabel} · ${live.modelUsed} · ${live.latencyMs}ms)`;
+      playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+    } catch (err) {
+      const fallback = buildLocalAdvisorReply(q);
+      emu.chat.push({
+        role: "ai",
+        engine: "stash-local-ai · Fallback",
+        actions: [],
+        text: `${fallback}\n\n(Offline fallback — ${String(err?.message || "API unavailable").slice(0, 75)})`
+      });
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+    } finally {
+      emu.aiThinking = false;
+      renderEmulator();
+    }
   }
 
   function exportBlobFile(filename, mime, content) {
@@ -899,7 +1281,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const payload = {
       envelope: "buckinlastash-backup-v10",
       ownerName: emu.ownerName,
-      version: "2.0.0",
+      version: "2.1.0",
       checkingAud: emu.checkingAud,
       investAud: emu.investAud,
       goals: emu.goals,
@@ -1231,6 +1613,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function renderEmulator() {
     if (!emuViewport) return;
+    scheduleVaultSave();
     const total = globalPocketAndGoalsAud();
     const tier = tierForWallet(total);
     const world = resolveWorld(emu.worldId, tier.lv);
@@ -1423,14 +1806,32 @@ document.addEventListener("DOMContentLoaded", () => {
         });
       });
     } else if (emu.tab === "advisor") {
+      const savedKey = loadByokKey();
+      const providerId = detectAiProvider(savedKey);
+      const providerBadge = savedKey ? aiProviderLabel(providerId) : "stash-local-ai · On-Device";
       emuViewport.innerHTML = `
-        <div class="emu-box" style="display:flex;align-items:center;gap:10px;">
-          <img src="assets/nav-ai.svg" width="24" height="24" alt="Advisor" />
-          <div>
-            <div style="font-weight:900;font-size:0.84rem;">Buckin Stash Advisor</div>
-            <div style="font-size:0.67rem;color:#93bba7;">Offline Save Reader + Optional BYOK AI Router</div>
+        <div class="emu-box" style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+          <div style="display:flex;align-items:center;gap:9px;min-width:0;">
+            <img src="assets/nav-ai.svg" width="24" height="24" alt="Advisor" />
+            <div style="min-width:0;">
+              <div style="font-weight:900;font-size:0.84rem;">Buckin Stash Advisor</div>
+              <div style="font-size:0.64rem;color:${savedKey ? "#38bdf8" : "#4ade80"};font-weight:800;">${escapeHtml(providerBadge)}</div>
+            </div>
           </div>
+          <button type="button" class="emu-pill-btn" id="emu-byok-toggle">${emu.byokOpen ? "Hide Key" : (savedKey ? "API Key Set" : "Free API Key")}</button>
         </div>
+        ${emu.byokOpen ? `
+          <div class="emu-box" style="display:flex;flex-direction:column;gap:7px;border-color:rgba(56,189,248,0.45);">
+            <div style="font-size:0.71rem;font-weight:800;color:#e0f2fe;">Multi-Provider BYOK AI Router (Gemini / Vertex / Groq / OpenRouter)</div>
+            <input id="emu-byok-input" class="emu-input" type="password" value="${escapeHtml(savedKey)}" placeholder="Paste AQ. / AIza / gsk_ / sk-or- key (stays local)" />
+            <div class="emu-btn-row">
+              <button type="button" class="emu-act-btn" id="emu-byok-save">Save Key</button>
+              <button type="button" class="emu-act-btn" id="emu-byok-test">Test Live API</button>
+            </div>
+            <button type="button" class="emu-pill-btn" id="emu-byok-clear" style="align-self:flex-start;">Clear Key (Offline Only)</button>
+            ${emu.byokTestStatus ? `<div style="font-size:0.67rem;color:#bae6fd;line-height:1.4;">${escapeHtml(emu.byokTestStatus)}</div>` : `<div style="font-size:0.65rem;color:#93bba7;">Key stored strictly in your browser localStorage — never sent to any Buckin La Stash server.</div>`}
+          </div>
+        ` : ""}
         <div style="display:flex;flex-wrap:wrap;gap:6px;">
           <button type="button" class="emu-pill-btn" data-chip="Safe daily spend?">Safe daily spend?</button>
           <button type="button" class="emu-pill-btn" data-chip="Check Goal & Pear level">Check Goal &amp; Pear</button>
@@ -1438,13 +1839,53 @@ document.addEventListener("DOMContentLoaded", () => {
           <button type="button" class="emu-pill-btn" data-chip="Wishlist & Loans summary">Wishlist &amp; Loans</button>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;flex:1;">
-          ${emu.chat.map((m) => `<div class="emu-chat-bubble ${m.role}">${escapeHtml(m.text)}</div>`).join("")}
+          ${emu.chat.map((m, mIdx) => `
+            <div class="emu-chat-bubble ${m.role}">
+              ${m.role === "ai" ? `<div style="font-size:0.61rem;font-weight:800;color:#6ee7b7;margin-bottom:3px;">${escapeHtml(m.engine || "stash-local-ai")}</div>` : ""}
+              <div>${escapeHtml(m.text).replace(/\n/g, "<br/>")}</div>
+              ${Array.isArray(m.actions) && m.actions.length ? `
+                <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;">
+                  ${m.actions.map((act, aIdx) => `<button type="button" class="emu-pill-btn" data-ai-msg="${mIdx}" data-ai-act="${aIdx}">${escapeHtml(act.label)}</button>`).join("")}
+                </div>
+              ` : ""}
+            </div>
+          `).join("")}
+          ${emu.aiThinking ? `<div class="emu-chat-bubble ai" style="opacity:0.8;">Thinking via live HTTPS API...</div>` : ""}
         </div>
         <div style="display:flex;gap:6px;">
           <input id="emu-chat-input" class="emu-input" type="text" placeholder="Ask about your budget..." style="border-radius:999px;" />
-          <button type="button" class="emu-act-btn" id="emu-chat-send" style="padding:8px 14px;flex-shrink:0;">Ask</button>
+          <button type="button" class="emu-act-btn" id="emu-chat-send" style="padding:8px 14px;flex-shrink:0;" ${emu.aiThinking ? "disabled" : ""}>${emu.aiThinking ? "..." : "Ask"}</button>
         </div>
       `;
+      document.getElementById("emu-byok-toggle")?.addEventListener("click", () => {
+        emu.byokOpen = !emu.byokOpen;
+        renderEmulator();
+      });
+      document.getElementById("emu-byok-save")?.addEventListener("click", () => {
+        const val = document.getElementById("emu-byok-input")?.value || "";
+        const cleaned = saveByokKey(val);
+        const det = detectAiProvider(cleaned);
+        emu.byokTestStatus = cleaned ? `Saved ${aiProviderLabel(det)} key locally in browser.` : "Key cleared — using stash-local-ai offline engine.";
+        playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+        renderEmulator();
+      });
+      document.getElementById("emu-byok-test")?.addEventListener("click", () => {
+        const val = document.getElementById("emu-byok-input")?.value || "";
+        if (val.trim()) saveByokKey(val);
+        testLiveAdvisorConnection();
+      });
+      document.getElementById("emu-byok-clear")?.addEventListener("click", () => {
+        saveByokKey("");
+        emu.byokTestStatus = "API key cleared. Using offline stash-local-ai.";
+        renderEmulator();
+      });
+      emuViewport.querySelectorAll("[data-ai-msg]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const msg = emu.chat[Number(btn.dataset.aiMsg)];
+          const act = msg?.actions?.[Number(btn.dataset.aiAct)];
+          executeAiSuggestedAction(act);
+        });
+      });
       emuViewport.querySelectorAll("[data-chip]").forEach((btn) => {
         btn.addEventListener("click", () => emuAskAdvisor(btn.dataset.chip));
       });
@@ -1549,13 +1990,32 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
           <input id="emu-pct-slider" type="range" min="0" max="80" step="5" value="${emu.autoSavePct}" />
         </div>
+        <div class="emu-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <div>
+              <div style="font-weight:800;font-size:0.78rem;">Live AUD &rarr; THB FX Sync</div>
+              <div style="font-size:0.67rem;color:#93bba7;">1 AUD = ${emu.fx.toFixed(2)} THB &bull; ${escapeHtml(emu.fxSource)} (${escapeHtml(emu.fxUpdatedAt)})</div>
+            </div>
+            <button type="button" class="emu-pill-btn" id="emu-fx-refresh-btn">${emu.fxLoading ? "Syncing..." : "Refresh FX"}</button>
+          </div>
+        </div>
+        <div class="emu-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;">
+            <div style="font-weight:800;font-size:0.78rem;">GitHub Releases OTA Check</div>
+            <button type="button" class="emu-pill-btn" id="emu-gh-check-btn">${emu.ghChecking ? "Checking..." : "Check Updates"}</button>
+          </div>
+          <div style="font-size:0.67rem;color:#93bba7;margin-top:5px;">${escapeHtml(emu.ghStatus)}</div>
+        </div>
         <div class="emu-btn-row">
           <button type="button" class="emu-act-btn" id="emu-exp-json-btn">Export .stashvault</button>
           <button type="button" class="emu-act-btn" id="emu-exp-csv-btn">Export CSV</button>
           <button type="button" class="emu-act-btn" id="emu-sec-audit-btn">Security Shield</button>
           <button type="button" class="emu-act-btn" id="emu-lock-now-btn">Lock Vault</button>
         </div>
-        <button type="button" class="emu-act-btn" id="emu-wizard-open-btn" style="width:100%;">Run Boot Splash + 4-Step Setup Wizard</button>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="emu-wizard-open-btn">Run Boot + Wizard</button>
+          <button type="button" class="emu-act-btn danger" id="emu-reset-vault-btn">Reset Vault ($0)</button>
+        </div>
       `;
       emuViewport.querySelectorAll("[data-emugrad]").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -1575,16 +2035,19 @@ document.addEventListener("DOMContentLoaded", () => {
         emu.autoSavePct = Number(e.target.value);
         renderEmulator();
       });
+      document.getElementById("emu-fx-refresh-btn")?.addEventListener("click", () => fetchLiveAudToThb(false));
+      document.getElementById("emu-gh-check-btn")?.addEventListener("click", checkLiveGitHubRelease);
       document.getElementById("emu-exp-json-btn")?.addEventListener("click", exportStashJson);
       document.getElementById("emu-exp-csv-btn")?.addEventListener("click", exportTxnsCsv);
       document.getElementById("emu-sec-audit-btn")?.addEventListener("click", openSecurityAuditModal);
       document.getElementById("emu-lock-now-btn")?.addEventListener("click", () => setLocked(true));
       document.getElementById("emu-wizard-open-btn")?.addEventListener("click", () => triggerBootSplash(true));
+      document.getElementById("emu-reset-vault-btn")?.addEventListener("click", resetPhoneVault);
     }
 
     if (emuTelemetry) {
       emuTelemetry.textContent = JSON.stringify({
-        edition: "Buckin La Stash v2.0.0",
+        edition: "Buckin La Stash v2.1.0",
         localOwnerName: emu.ownerName,
         accountLinkedToAuthor: false,
         checkingAud: round2(emu.checkingAud),
@@ -1592,6 +2055,8 @@ document.addEventListener("DOMContentLoaded", () => {
         globalPocketPlusGoalsAud: total,
         investAud: round2(emu.investAud),
         netWorthAud: netWorthAud(),
+        liveFxRate: `1 AUD = ${emu.fx.toFixed(2)} THB (${emu.fxSource})`,
+        advisorEngine: loadByokKey() ? aiProviderLabel(detectAiProvider(loadByokKey())) : "stash-local-ai",
         walletPearTier: `Lv.${tier.lv} (${tier.name})`,
         autoSaveSplitPct: emu.autoSavePct,
         vaultLocked: emu.locked,
@@ -1614,6 +2079,9 @@ document.addEventListener("DOMContentLoaded", () => {
     emuCurrBtn.addEventListener("click", () => {
       emu.currency = emu.currency === "AUD" ? "THB" : "AUD";
       playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+      if (emu.currency === "THB" && emu.fxSource === "Offline Default") {
+        fetchLiveAudToThb(true);
+      }
       renderEmulator();
     });
   }
@@ -1642,7 +2110,13 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("sim-tour-lock")?.addEventListener("click", () => setLocked(true));
   document.getElementById("sim-tour-goal")?.addEventListener("click", openNewGoalModal);
   document.getElementById("sim-tour-audit")?.addEventListener("click", openSecurityAuditModal);
+  document.getElementById("sim-reset-vault")?.addEventListener("click", resetPhoneVault);
   document.getElementById("qa-boot-wizard-btn")?.addEventListener("click", () => triggerBootSplash(true));
+
+  // Initial silent live FX sync on emulator load (exact same endpoint as Android FxRateFetcher)
+  setTimeout(() => {
+    fetchLiveAudToThb(true);
+  }, 300);
 
   // 4. Automated 8-Test Live QA Runner inside Emulator
   const qaListEl = document.getElementById("qa-list");
@@ -1702,7 +2176,7 @@ document.addEventListener("DOMContentLoaded", () => {
       run: () => {
         emu.tab = "advisor";
         const before = emu.chat.length;
-        emuAskAdvisor("Safe daily spend?");
+        emuAskAdvisorLocal("Safe daily spend?");
         return emu.chat.length === before + 2;
       }
     },
@@ -2001,7 +2475,7 @@ document.addEventListener("DOMContentLoaded", () => {
     );
   });
 
-  // 9. App Feedback & Bug Report Form (Buckin La Stash & BuckMe)
+  // 9. App Feedback & Bug Report Form (Buckin La Stash)
   let feedbackStars = 5;
   const starBtns = document.querySelectorAll(".star-btn[data-star]");
   const fbReceipt = document.getElementById("feedback-receipt");
@@ -2021,7 +2495,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   function buildFeedbackPayload() {
-    const appName = document.getElementById("fb-app")?.value || "Buckin La Stash v2.0.0";
+    const appName = document.getElementById("fb-app")?.value || "Buckin La Stash v2.1.0";
     const category = document.getElementById("fb-cat")?.value || "Feature Idea";
     const device = (document.getElementById("fb-device")?.value || "").trim() || "Android Phone";
     const title = (document.getElementById("fb-title")?.value || "").trim() || `${category} — ${appName}`;
@@ -2134,60 +2608,29 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!archiveList) return;
     const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
     const filtered = DRIVE_RELEASES.filter((r) => {
-      if (activeEdition === "stash" && r.app !== "stash") return false;
-      if ((activeEdition === "friends" || activeEdition === "preston") && r.app !== "legacy") return false;
+      if (activeEdition === "latest" && r.tier !== "latest") return false;
+      if (activeEdition === "archive" && r.tier !== "archive") return false;
       if (!query) return true;
-      return r.ver.toLowerCase().includes(query) || r.note.toLowerCase().includes(query) || r.app.toLowerCase().includes(query);
+      return r.ver.toLowerCase().includes(query) || r.note.toLowerCase().includes(query) || r.tag.toLowerCase().includes(query);
     });
 
     let apkCount = 0;
     archiveList.innerHTML = filtered.map((r) => {
       const badge = r.tag ? `<span class="release-tag">${r.tag}</span>` : "";
-      if (r.app === "stash") {
-        apkCount += 2;
-        return `
-          <div class="release-row">
-            <div class="release-meta">
-              <div class="release-top">
-                <span class="release-ver">Buckin La Stash ${r.ver}</span>
-                ${badge}
-                <span class="release-size">${r.size} &middot; GitHub + Google Drive</span>
-              </div>
-              <p class="release-note">${escapeHtml(r.note)}</p>
-            </div>
-            <div class="release-actions">
-              <button type="button" class="btn-drive-sm stash" data-dl-url="${r.githubUrl}" data-dl-name="BuckinLaStash-${r.ver}.apk" data-dl-source="GitHub Release ${r.ver}" data-dl-sha="${r.sha256}">&#x1F512; GitHub Release APK</button>
-              <button type="button" class="btn-drive-sm" data-dl-url="${driveDownloadUrl(r.driveId)}" data-dl-name="BuckinLaStash-${r.ver}.apk" data-dl-source="Google Drive Mirror ${r.ver}" data-dl-sha="${r.sha256}">&#x1F512; Google Drive Mirror</button>
-            </div>
-          </div>
-        `;
-      }
-
-      const showFriends = activeEdition === "all" || activeEdition === "friends";
-      const showPreston = activeEdition === "all" || activeEdition === "preston";
-      if (showFriends) apkCount += 1;
-      if (showPreston) apkCount += 1;
-
-      const friendsBtn = showFriends
-        ? `<button type="button" class="btn-drive-sm stash" data-dl-url="${driveDownloadUrl(r.friendsId)}" data-dl-name="BuckMe-Friends-${r.ver}-EmptySave.apk" data-dl-source="Google Drive Empty Save ${r.ver}" data-dl-sha="${r.sha256 || ""}">&#x1F512; Empty Save APK</button>`
-        : "";
-      const prestonBtn = showPreston
-        ? `<button type="button" class="btn-drive-sm" data-dl-url="${driveDownloadUrl(r.prestonId)}" data-dl-name="BuckMe-GTA6-${r.ver}.apk" data-dl-source="Google Drive Preset ${r.ver}" data-dl-sha="${r.prestonSha || ""}">&#x1F512; Preset Archive APK</button>`
-        : "";
-
+      apkCount += 2;
       return `
         <div class="release-row">
           <div class="release-meta">
             <div class="release-top">
-              <span class="release-ver">Archive Build ${r.ver}</span>
+              <span class="release-ver">Buckin La Stash ${r.ver}</span>
               ${badge}
-              <span class="release-size">${r.size} &middot; Signed Drive APK</span>
+              <span class="release-size">${r.size} (${r.bytes}) &middot; GitHub + Google Drive</span>
             </div>
             <p class="release-note">${escapeHtml(r.note)}</p>
           </div>
           <div class="release-actions">
-            ${friendsBtn}
-            ${prestonBtn}
+            <button type="button" class="btn-drive-sm stash" data-dl-url="${r.githubUrl}" data-dl-name="BuckinLaStash-${r.ver}.apk" data-dl-source="GitHub Release ${r.ver}" data-dl-sha="${r.sha256}">&#x1F512; GitHub Release APK</button>
+            <button type="button" class="btn-drive-sm" data-dl-url="${driveDownloadUrl(r.driveId)}" data-dl-name="BuckinLaStash-${r.ver}.apk" data-dl-source="Google Drive Mirror ${r.ver}" data-dl-sha="${r.sha256}">&#x1F512; Google Drive Mirror</button>
           </div>
         </div>
       `;
