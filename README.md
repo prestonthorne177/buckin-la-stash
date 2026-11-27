@@ -17,3 +17,5 @@ Open `index.html` directly in a browser, or run a static server inside this dire
 ```powershell
 npx serve .
 ```
+
+FOUND BUGS!??? report them!!! On the buck me website
