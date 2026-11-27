@@ -1,4 +1,4 @@
-// Buckin La Stash — Interactive Phone Emulator, Pear Engine, Gradients, Worlds & Release Hub
+// Buckin La Stash — Flagship Phone Emulator, Web Audio SFX, 18 Pear Engine, Licence Gate & Release Hub
 
 const PEAR_TIERS = [
   { lv: 1, name: "Rock Bottom", label: "$50 or under", min: 0, accent: "#DC2626", svg: "assets/pear-broke.svg", badge: "Broke Arc", perk: "Starter Mode: Burn Guard active. Pass $50 to climb off Rock Bottom." },
@@ -62,28 +62,30 @@ const PEAR_WORLDS = [
   { id: "gold_mansion", name: "Legend Mansion", top: "#1c1917", bottom: "#064e3b", accent: "#FACC15" }
 ];
 
-// Verified Release Archive (Buckin La Stash + BuckMe v9.5 -> v11.0 on Google Drive & GitHub)
 const DRIVE_RELEASES = [
   {
     app: "stash",
     ver: "v2.0.0",
-    tag: "Latest Stash",
+    tag: "Official Flagship",
     size: "1.80 MB",
+    sha256: "8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011",
     githubUrl: "https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.0.0/BuckinLaStash-v2.0.apk",
     driveId: "1fGnbr81evfrvKcifmgGzPiUtMPcg1Mip",
-    note: "Obsidian Black & Emerald Green Edition: synced all v11 Goal Pears, upgraded Transactions UI, symmetric integer-cents Undo, Buckin Stash Advisor AI + BYOK routing."
+    note: "Obsidian Black & Emerald Green Edition: synced Goal Pears, upgraded Transactions UI, symmetric integer-cents Undo, Buckin Stash Advisor AI + BYOK routing."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v11.0",
-    tag: "Latest BuckMe",
+    tag: "Legacy Archive",
     size: "1.82 MB",
+    sha256: "8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b",
     friendsId: "1Jn-IDtzrTmnBOFcAUSSTALSYwGQIYC3T",
     prestonId: "1KU-2cY96HtBQdgJxR8UzaTMYpx-oD6wc",
-    note: "Zero-warning Kotlin polish, hardened currency validation across all dialogs & calculators, auto-dismissing contrast-safe banners."
+    prestonSha: "88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c",
+    note: "Historical archive build v11.0 with zero-warning Kotlin polish & hardened currency parsing."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.9",
     tag: "",
     size: "1.80 MB",
@@ -92,25 +94,25 @@ const DRIVE_RELEASES = [
     note: "Upgraded Transactions UI, exact undo/overspend vault math, AI Studio/Vertex/Groq/OpenRouter routing."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.7",
     tag: "",
     size: "1.80 MB",
     friendsId: "1_-3aOlWaShpHwDOF12lMRH56mkG-xEOY",
     prestonId: "1p5VoBbksaasRbxZO1_xlh6vjSL0XHYZu",
-    note: "BuckAdvisor Gemini-style conversational UI & popup polish."
+    note: "Conversational Advisor UI & popup polish."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.6",
     tag: "",
     size: "1.80 MB",
     friendsId: "1qaKk0CV6IiM8qhW-0Yr9uJZ6dGARSHT6",
     prestonId: "1Mvqpmk7xW1Th-nGSUkooC_rCAFpUYOZA",
-    note: "Goal-based Pear progression & BuckAdvisor local budget assistant."
+    note: "Goal-based Pear progression & local budget assistant."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.5",
     tag: "",
     size: "1.80 MB",
@@ -119,7 +121,7 @@ const DRIVE_RELEASES = [
     note: "Split-vault synchronization & goal progress refinements."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.4",
     tag: "",
     size: "1.74 MB",
@@ -128,7 +130,7 @@ const DRIVE_RELEASES = [
     note: "Enhanced animations, 20 scenic Pear worlds & UI responsiveness."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.3",
     tag: "",
     size: "1.73 MB",
@@ -137,7 +139,7 @@ const DRIVE_RELEASES = [
     note: "Loans, wishlist cooldowns & receipt verification updates."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.2",
     tag: "",
     size: "1.71 MB",
@@ -146,7 +148,7 @@ const DRIVE_RELEASES = [
     note: "Fortnightly auto-pay & budget tracker improvements."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.1",
     tag: "",
     size: "1.71 MB",
@@ -155,7 +157,7 @@ const DRIVE_RELEASES = [
     note: "Security Shield & encrypted AES-256-GCM vault polish."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v10.0",
     tag: "",
     size: "1.71 MB",
@@ -164,7 +166,7 @@ const DRIVE_RELEASES = [
     note: "Major v10 release: 18 Living Pear tiers, backup/restore & CSV export."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v9.7",
     tag: "",
     size: "1.66 MB",
@@ -173,7 +175,7 @@ const DRIVE_RELEASES = [
     note: "Flexible goals, watch alerts, synth SFX & 4-tab settings."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v9.6",
     tag: "",
     size: "1.66 MB",
@@ -182,13 +184,13 @@ const DRIVE_RELEASES = [
     note: "WhatsApp/receipt tracker & Drive OTA update scanner."
   },
   {
-    app: "buckme",
+    app: "legacy",
     ver: "v9.5",
     tag: "",
     size: "1.64 MB",
     friendsId: "1V-vGNVfgKcNE9pXmec5cYWSRo4KC9k2R",
     prestonId: "1EZv-QzvUI2B_4MT05D98EIZif8PKv0_s",
-    note: "Initial Friends Empty Save + GTA6 signed APK series."
+    note: "Initial Friends Empty Save + Archive APK series."
   }
 ];
 
@@ -198,6 +200,24 @@ function driveDownloadUrl(id) {
 
 function round2(v) {
   return Math.round(v * 100) / 100;
+}
+
+function parseCleanAmount(raw) {
+  if (typeof raw === "number") return Number.isFinite(raw) ? round2(raw) : null;
+  const cleaned = String(raw || "")
+    .replace(/[,$\s\u0E3F]/g, "")
+    .replace(/[^0-9.-]/g, "");
+  if (!cleaned || (cleaned.match(/\./g) || []).length > 1) return null;
+  const num = Number(cleaned);
+  return Number.isFinite(num) && num > 0 ? round2(num) : null;
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
 }
 
 function tierForWallet(amount) {
@@ -223,7 +243,7 @@ function resolveWorld(worldId, level) {
 }
 
 function pearImgMarkup(tier, sizePx = 106, alt = "") {
-  return `<img src="${tier.svg}" width="${sizePx}" height="${sizePx}" alt="${alt || tier.name}" loading="lazy" />`;
+  return `<img src="${tier.svg}" width="${sizePx}" height="${sizePx}" alt="${escapeHtml(alt || tier.name)}" loading="lazy" />`;
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -243,7 +263,56 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 1. Hero Interactive Living Pear
+  // 1. Web Audio Synthesizer for Real App Chimes
+  let audioCtx = null;
+  function playStashSfx(kind, enabled, vol = 0.7) {
+    if (!enabled) return;
+    try {
+      const AudioCtor = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtor) return;
+      if (!audioCtx) audioCtx = new AudioCtor();
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const now = audioCtx.currentTime;
+      const tone = (freq, start, dur, type = "sine", peak = 0.14) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, now + start);
+        gain.gain.setValueAtTime(0.0001, now + start);
+        gain.gain.linearRampToValueAtTime(peak * vol, now + start + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + start + dur);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now + start);
+        osc.stop(now + start + dur + 0.02);
+      };
+      if (kind === "cash") {
+        tone(523.25, 0, 0.12, "triangle");
+        tone(659.25, 0.07, 0.14, "triangle");
+        tone(783.99, 0.14, 0.22, "sine");
+      } else if (kind === "spend") {
+        tone(340, 0, 0.11, "triangle", 0.12);
+        tone(240, 0.08, 0.16, "sine", 0.1);
+      } else if (kind === "undo") {
+        tone(440, 0, 0.09, "sine", 0.11);
+        tone(587.33, 0.08, 0.16, "triangle", 0.12);
+      } else if (kind === "levelup") {
+        tone(523.25, 0, 0.12, "triangle", 0.16);
+        tone(659.25, 0.09, 0.12, "triangle", 0.16);
+        tone(783.99, 0.18, 0.14, "triangle", 0.16);
+        tone(1046.5, 0.27, 0.36, "sine", 0.18);
+      } else if (kind === "unlock") {
+        tone(480, 0, 0.08, "sine", 0.1);
+        tone(720, 0.06, 0.14, "sine", 0.12);
+      } else {
+        tone(620, 0, 0.08, "sine", 0.09);
+      }
+    } catch {
+      // Audio blocked until user gesture
+    }
+  }
+
+  // 2. Hero Interactive Living Pear
   const heroStage = document.getElementById("hero-pear-stage");
   const heroWrap = document.getElementById("hero-pear-svg");
   const heroQuip = document.getElementById("hero-pear-quip");
@@ -260,6 +329,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (heroStage && heroWrap) {
     heroStage.addEventListener("click", () => {
+      playStashSfx("boop", true, 0.6);
       heroWrap.classList.remove("boop");
       void heroWrap.offsetWidth;
       heroWrap.classList.add("boop");
@@ -271,86 +341,103 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 2. Full Interactive Android Phone Emulator
+  // 3. Flagship Interactive Android Phone Emulator
   const emuViewport = document.getElementById("emu-viewport");
   const emuBanner = document.getElementById("emu-banner");
   const emuBannerText = document.getElementById("emu-banner-text");
   const emuModal = document.getElementById("emu-modal");
   const emuModalTitle = document.getElementById("emu-modal-title");
   const emuModalBody = document.getElementById("emu-modal-body");
+  const emuLockscreen = document.getElementById("emu-lockscreen");
+  const emuCutscene = document.getElementById("emu-cutscene");
+  const emuCutsceneTitle = document.getElementById("emu-cutscene-title");
+  const emuCutsceneSvg = document.getElementById("emu-cutscene-svg");
+  const emuCutsceneSub = document.getElementById("emu-cutscene-sub");
+  const emuConfettiLayer = document.getElementById("emu-confetti-layer");
   const emuTelemetry = document.getElementById("emu-telemetry");
   const emuCurrBtn = document.getElementById("emu-currency-btn");
+  const emuSfxBtn = document.getElementById("emu-sfx-btn");
   const emuTabBtns = document.querySelectorAll(".emu-tab-btn");
 
   const PRESETS = {
     overspend: {
-      name: "$168.12 - $92 Bug-Fix Proof",
-      checkingAud: 76.00,
+      name: "$168.12 - $92 Undo Proof",
+      checkingAud: 76.0,
       autoSavePct: 25,
-      fortnightAllowanceAud: 92.50,
-      fortnightInvestAud: 25.00,
+      fortnightAllowanceAud: 92.5,
+      fortnightInvestAud: 25.0,
       investAud: 3573.91,
       activeGoalId: "g1",
       goals: [
-        { id: "g1", name: "Emergency Vault", savedAud: 60.00, targetAud: 250.00 },
-        { id: "g2", name: "New Monitor", savedAud: 32.12, targetAud: 400.00 }
+        { id: "g1", name: "Emergency Vault", savedAud: 60.0, targetAud: 250.0 },
+        { id: "g2", name: "New Monitor", savedAud: 32.12, targetAud: 400.0 }
       ],
       loans: [
-        { id: "l1", person: "Sam", amountAud: 25.00, direction: "lent", settled: false }
+        { id: "l1", person: "Sam", amountAud: 25.0, direction: "lent", settled: false }
+      ],
+      wishlist: [
+        { id: "w1", name: "Mechanical Keyboard", priceAud: 145.0, hoursLeft: 38 }
       ],
       transactions: [
-        { id: "t1", date: "2026-11-27", title: "Fortnight Deposit", category: "Payday Income", aud: 168.12, isIncome: true, appliedCheckingDeltaAud: 76.00, appliedGoalDeltas: { g1: 60.00, g2: 32.12 }, source: "Auto Payday" }
+        { id: "t1", date: "2026-11-27", title: "Fortnight Deposit", category: "Income", aud: 168.12, isIncome: true, appliedCheckingDeltaAud: 76.0, appliedGoalDeltas: { g1: 60.0, g2: 32.12 }, source: "Auto Payday" }
       ]
     },
     empty: {
       name: "Friends Empty Save ($0.00)",
-      checkingAud: 0.00,
+      checkingAud: 0.0,
       autoSavePct: 20,
-      fortnightAllowanceAud: 92.50,
-      fortnightInvestAud: 25.00,
-      investAud: 0.00,
+      fortnightAllowanceAud: 92.5,
+      fortnightInvestAud: 25.0,
+      investAud: 0.0,
       activeGoalId: "g1",
       goals: [
-        { id: "g1", name: "My First Stash", savedAud: 0.00, targetAud: 200.00 }
+        { id: "g1", name: "My First Stash", savedAud: 0.0, targetAud: 200.0 }
       ],
       loans: [],
+      wishlist: [],
       transactions: []
     },
     rich: {
       name: "Rich Pear ($580 Vault)",
-      checkingAud: 230.00,
+      checkingAud: 230.0,
       autoSavePct: 30,
-      fortnightAllowanceAud: 110.00,
-      fortnightInvestAud: 35.00,
-      investAud: 1850.00,
+      fortnightAllowanceAud: 110.0,
+      fortnightInvestAud: 35.0,
+      investAud: 1850.0,
       activeGoalId: "g1",
       goals: [
-        { id: "g1", name: "Japan Flight", savedAud: 220.00, targetAud: 600.00 },
-        { id: "g2", name: "Audio Setup", savedAud: 130.00, targetAud: 300.00 }
+        { id: "g1", name: "Japan Flight", savedAud: 220.0, targetAud: 600.0 },
+        { id: "g2", name: "Audio Setup", savedAud: 130.0, targetAud: 300.0 }
       ],
       loans: [
-        { id: "l1", person: "Alex", amountAud: 40.00, direction: "lent", settled: false }
+        { id: "l1", person: "Alex", amountAud: 40.0, direction: "lent", settled: false }
+      ],
+      wishlist: [
+        { id: "w1", name: "Studio Monitor Pair", priceAud: 280.0, hoursLeft: 48 }
       ],
       transactions: [
-        { id: "t1", date: "2026-11-26", title: "Thursday Payday", category: "Payday Income", aud: 110.00, isIncome: true, appliedCheckingDeltaAud: 77.00, appliedGoalDeltas: { g1: 33.00 }, source: "Auto Payday" },
-        { id: "t2", date: "2026-11-25", title: "Coffee & Lunch", category: "Food & Snacks", aud: 18.50, isIncome: false, appliedCheckingDeltaAud: -18.50, appliedGoalDeltas: {}, source: "Quick Spend" }
+        { id: "t1", date: "2026-11-26", title: "Thursday Payday", category: "Income", aud: 110.0, isIncome: true, appliedCheckingDeltaAud: 77.0, appliedGoalDeltas: { g1: 33.0 }, source: "Auto Payday" },
+        { id: "t2", date: "2026-11-25", title: "Coffee & Lunch", category: "Food & Snacks", aud: 18.5, isIncome: false, appliedCheckingDeltaAud: -18.5, appliedGoalDeltas: {}, source: "Quick Spend" },
+        { id: "t3", date: "2026-11-24", title: "USB-C Dock", category: "Tech & Gear", aud: 49.0, isIncome: false, appliedCheckingDeltaAud: -49.0, appliedGoalDeltas: {}, source: "Spend Dialog" }
       ]
     },
     legend: {
       name: "Vault Legend ($5,250+)",
-      checkingAud: 1450.00,
+      checkingAud: 1450.0,
       autoSavePct: 40,
-      fortnightAllowanceAud: 240.00,
-      fortnightInvestAud: 80.00,
-      investAud: 6400.00,
+      fortnightAllowanceAud: 240.0,
+      fortnightInvestAud: 80.0,
+      investAud: 6400.0,
       activeGoalId: "g1",
       goals: [
-        { id: "g1", name: "Car Fund", savedAud: 2900.00, targetAud: 3000.00 },
-        { id: "g2", name: "Hardware Rig", savedAud: 900.00, targetAud: 900.00 }
+        { id: "g1", name: "Car Fund", savedAud: 2900.0, targetAud: 3000.0 },
+        { id: "g2", name: "Hardware Rig", savedAud: 900.0, targetAud: 900.0 }
       ],
       loans: [],
+      wishlist: [],
       transactions: [
-        { id: "t1", date: "2026-11-27", title: "Milestone Bonus", category: "Income", aud: 450.00, isIncome: true, appliedCheckingDeltaAud: 270.00, appliedGoalDeltas: { g1: 180.00 }, source: "Quick In" }
+        { id: "t1", date: "2026-11-27", title: "Milestone Bonus", category: "Income", aud: 450.0, isIncome: true, appliedCheckingDeltaAud: 270.0, appliedGoalDeltas: { g1: 180.0 }, source: "Quick In" },
+        { id: "t2", date: "2026-11-23", title: "Trackwear Jacket", category: "Fun & Games", aud: 120.0, isIncome: false, appliedCheckingDeltaAud: -120.0, appliedGoalDeltas: {}, source: "Spend Dialog" }
       ]
     }
   };
@@ -369,16 +456,21 @@ document.addEventListener("DOMContentLoaded", () => {
       activeGoalId: p.activeGoalId,
       goals: p.goals.map((g) => ({ ...g })),
       loans: p.loans.map((l) => ({ ...l })),
+      wishlist: (p.wishlist || []).map((w) => ({ ...w })),
       transactions: p.transactions.map((t) => ({ ...t, appliedGoalDeltas: { ...t.appliedGoalDeltas } })),
+      txFilter: "all",
       chat: [
-        { role: "ai", text: "Buckin Stash Advisor online. I read your live Checking, Goals, and Pear tier directly from local state. Try logging -$92 or asking me how much is safe to spend!" }
+        { role: "ai", text: "Buckin Stash Advisor online. I inspect your live Checking, Goals, Wishlist, Loans & Pear rank locally on-device. Ask anything or tap a quick chip below." }
       ],
       tab: "home",
       gradientId: "emerald_vault",
       worldId: "auto",
       currency: "AUD",
       fx: 23.11,
-      lastDeltaLog: "Ready — exact integer-cents vault ledger initialized."
+      locked: false,
+      sfxEnabled: true,
+      sfxVol: 0.75,
+      lastDeltaLog: "Ready — integer-cents vault initialized cleanly."
     };
   }
   clonePreset("overspend");
@@ -397,7 +489,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function fmtEmuMoney(aud) {
     if (emu.currency === "THB") {
-      return `฿${Math.round(aud * emu.fx).toLocaleString("en-US")} THB`;
+      return `\u0E3F${Math.round(aud * emu.fx).toLocaleString("en-US")} THB`;
     }
     return `$${aud.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
   }
@@ -416,13 +508,77 @@ document.addEventListener("DOMContentLoaded", () => {
     return APP_GRADIENTS.find((g) => g.id === emu.gradientId) || APP_GRADIENTS[0];
   }
 
+  function triggerLevelUpCutscene(prevLv, nextTier, heading = "WALLET PEAR RANK UP!") {
+    if (!emuCutscene || !emuCutsceneTitle || !emuCutsceneSvg || !emuCutsceneSub) return;
+    playStashSfx("levelup", emu.sfxEnabled, emu.sfxVol);
+    emuCutsceneTitle.textContent = `${heading} Lv.${prevLv} -> Lv.${nextTier.lv} ${nextTier.name}`;
+    emuCutsceneSvg.innerHTML = pearImgMarkup(nextTier, 126, nextTier.name);
+    emuCutsceneSub.textContent = nextTier.perk;
+    if (emuConfettiLayer) {
+      const colors = ["#4ade80", "#10b981", "#facc15", "#34d399", "#a3e635", "#ffffff"];
+      emuConfettiLayer.innerHTML = Array.from({ length: 24 }, (_, idx) => {
+        const left = (idx * 4.1 + 3) % 96;
+        const delay = ((idx % 7) * 0.28).toFixed(2);
+        const col = colors[idx % colors.length];
+        return `<span class="confetti-piece" style="left:${left}%;background:${col};animation-delay:${delay}s;"></span>`;
+      }).join("");
+    }
+    emuCutscene.classList.add("open");
+  }
+
+  document.getElementById("emu-cutscene-close")?.addEventListener("click", () => {
+    emuCutscene?.classList.remove("open");
+  });
+
+  function setLocked(state) {
+    emu.locked = Boolean(state);
+    if (emuLockscreen) {
+      emuLockscreen.classList.toggle("open", emu.locked);
+    }
+    if (!emu.locked) {
+      playStashSfx("unlock", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner("Biometric Vault unlocked (AES-256-GCM sealed).");
+    } else {
+      playStashSfx("spend", emu.sfxEnabled, emu.sfxVol);
+    }
+  }
+
+  document.getElementById("emu-unlock-btn")?.addEventListener("click", () => setLocked(false));
+  document.getElementById("emu-hw-power")?.addEventListener("click", () => setLocked(!emu.locked));
+  document.getElementById("emu-hw-vol-up")?.addEventListener("click", () => {
+    emu.sfxEnabled = true;
+    emu.sfxVol = Math.min(1, round2(emu.sfxVol + 0.15));
+    playStashSfx("boop", true, emu.sfxVol);
+    showEmuBanner(`Media SFX Volume: ${Math.round(emu.sfxVol * 100)}%`);
+    renderEmulator();
+  });
+  document.getElementById("emu-hw-vol-dn")?.addEventListener("click", () => {
+    emu.sfxVol = Math.max(0, round2(emu.sfxVol - 0.15));
+    if (emu.sfxVol <= 0.05) {
+      emu.sfxEnabled = false;
+      showEmuBanner("Media SFX Muted.");
+    } else {
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner(`Media SFX Volume: ${Math.round(emu.sfxVol * 100)}%`);
+    }
+    renderEmulator();
+  });
+  emuSfxBtn?.addEventListener("click", () => {
+    emu.sfxEnabled = !emu.sfxEnabled;
+    if (emu.sfxEnabled && emu.sfxVol < 0.2) emu.sfxVol = 0.7;
+    if (emu.sfxEnabled) playStashSfx("boop", true, emu.sfxVol);
+    showEmuBanner(emu.sfxEnabled ? "Synthesized App SFX ON" : "Synthesized App SFX OFF");
+    renderEmulator();
+  });
+
   // Exact integer-cents vault algorithm mirrored from StashAlgorithmEngine.kt
-  function emuAddCash(amount, title = "Cash Deposit") {
-    const clean = round2(Number(amount));
-    if (!clean || clean <= 0) {
-      showEmuBanner("Enter a positive amount above $0.00.", true);
+  function emuAddCash(rawAmount, title = "Cash Deposit") {
+    const clean = parseCleanAmount(rawAmount);
+    if (!clean) {
+      showEmuBanner("Invalid amount — enter a positive value above $0.00.", true);
       return;
     }
+    const prevTier = tierForWallet(globalPocketAndGoalsAud());
     const totalCents = Math.round(clean * 100);
     const activeGoal = emu.goals.find((g) => g.id === emu.activeGoalId) || emu.goals[0];
     let goalCents = 0;
@@ -438,8 +594,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const tx = {
       id: `tx-${Date.now()}-${Math.floor(Math.random() * 999)}`,
       date: "2026-11-27",
-      title,
-      category: goalCents > 0 ? "Split Deposit" : "Cash In",
+      title: title.trim() || "Cash Deposit",
+      category: goalCents > 0 ? "Split Deposit" : "Income",
       aud: clean,
       isIncome: true,
       appliedCheckingDeltaAud: checkingCents / 100,
@@ -448,20 +604,25 @@ document.addEventListener("DOMContentLoaded", () => {
     };
     emu.transactions.unshift(tx);
     emu.lastDeltaLog = `+${fmtEmuMoney(clean)} -> checkingDelta: +$${(checkingCents / 100).toFixed(2)}, goalDeltas: ${JSON.stringify(goalDeltas)}`;
+    const nextTier = tierForWallet(globalPocketAndGoalsAud());
+    playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
     showEmuBanner(`Added +$${clean.toFixed(2)} (Checking +$${(checkingCents / 100).toFixed(2)}, Goal +$${(goalCents / 100).toFixed(2)})`);
     renderEmulator();
+    if (nextTier.lv > prevTier.lv) {
+      triggerLevelUpCutscene(prevTier.lv, nextTier, "WALLET PEAR LEVEL UP!");
+    }
   }
 
-  function emuSpendCash(amount, title = "Logged Purchase") {
-    const clean = round2(Number(amount));
-    if (!clean || clean <= 0) {
-      showEmuBanner("Spend amount must be greater than $0.00.", true);
+  function emuSpendCash(rawAmount, title = "Logged Purchase", category = "Food & Snacks", withProof = false) {
+    const clean = parseCleanAmount(rawAmount);
+    if (!clean) {
+      showEmuBanner("Invalid spend amount — enter a number > $0.00.", true);
       return;
     }
     const totalAvailableCents = Math.round(globalPocketAndGoalsAud() * 100);
     const spendCents = Math.min(Math.round(clean * 100), totalAvailableCents);
     if (spendCents <= 0) {
-      showEmuBanner("Vault is at $0.00 — add cash before spending.", true);
+      showEmuBanner("Vault is at $0.00 — add cash before logging spend.", true);
       return;
     }
 
@@ -479,7 +640,7 @@ document.addEventListener("DOMContentLoaded", () => {
         emu.goals.forEach((g, idx) => {
           const gc = Math.round(g.savedAud * 100);
           if (gc <= 0) return;
-          let share = idx === emu.goals.length - 1
+          const share = idx === emu.goals.length - 1
             ? Math.min(gc, remainingToCover - taken)
             : Math.min(gc, Math.floor((gc * remainingToCover) / totalGoalsCents));
           if (share > 0) {
@@ -509,24 +670,25 @@ document.addEventListener("DOMContentLoaded", () => {
     const tx = {
       id: `tx-${Date.now()}-${Math.floor(Math.random() * 999)}`,
       date: "2026-11-27",
-      title,
-      category: Object.keys(goalDeltas).length ? "Goal-Covered Spend" : "Pocket Spend",
+      title: (title || category || "Spend").trim() + (withProof ? " [Proof]" : ""),
+      category,
       aud: appliedAud,
       isIncome: false,
       appliedCheckingDeltaAud: checkingDelta,
       appliedGoalDeltas: goalDeltas,
-      source: "Emulator"
+      source: Object.keys(goalDeltas).length ? "Goal-Covered" : "Pocket Spend"
     };
     emu.transactions.unshift(tx);
-    emu.lastDeltaLog = `-$${appliedAud.toFixed(2)} -> checkingDelta: ${checkingDelta.toFixed(2)}, goalDeltas: ${JSON.stringify(goalDeltas)}`;
-    showEmuBanner(`Logged -$${appliedAud.toFixed(2)} | Checking ${emu.checkingAud.toFixed(2)}, Goals ${goalsTotalAud().toFixed(2)}`);
+    emu.lastDeltaLog = `-$${appliedAud.toFixed(2)} (${category}) -> checkingDelta: ${checkingDelta.toFixed(2)}, goalDeltas: ${JSON.stringify(goalDeltas)}`;
+    playStashSfx("spend", emu.sfxEnabled, emu.sfxVol);
+    showEmuBanner(`Logged -$${appliedAud.toFixed(2)} | Checking $${emu.checkingAud.toFixed(2)}, Goals $${goalsTotalAud().toFixed(2)}`);
     renderEmulator();
   }
 
   function emuUndoTx(txId) {
     const idx = emu.transactions.findIndex((t) => t.id === txId);
     if (idx === -1) {
-      showEmuBanner("No transaction to undo.", true);
+      showEmuBanner("No transaction left to undo.", true);
       return;
     }
     const tx = emu.transactions[idx];
@@ -542,8 +704,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     emu.checkingAud = Math.max(0, nextCheckCents) / 100;
     emu.transactions.splice(idx, 1);
-    emu.lastDeltaLog = `UNDO "${tx.title}" -> Reversed exact checking (${tx.appliedCheckingDeltaAud.toFixed(2)}) & goals (${JSON.stringify(tx.appliedGoalDeltas)}). Global balance: $${globalPocketAndGoalsAud().toFixed(2)}`;
-    showEmuBanner(`Undid "${tx.title}" — exact Checking + Goal vaults restored!`);
+    emu.lastDeltaLog = `UNDO "${tx.title}" -> Reversed checking (${tx.appliedCheckingDeltaAud.toFixed(2)}) & goals (${JSON.stringify(tx.appliedGoalDeltas)}). Global: $${globalPocketAndGoalsAud().toFixed(2)}`;
+    playStashSfx("undo", emu.sfxEnabled, emu.sfxVol);
+    showEmuBanner(`Undid "${tx.title}" — Checking + Goals restored to $${globalPocketAndGoalsAud().toFixed(2)}!`);
     renderEmulator();
   }
 
@@ -566,20 +729,27 @@ document.addEventListener("DOMContentLoaded", () => {
     let reply = "";
 
     if (low.includes("safe") || low.includes("spend")) {
-      reply = `Your spendable Checking sits at $${emu.checkingAud.toFixed(2)} (keeping $${goalsTotalAud().toFixed(2)} safely locked inside goals). Across a 14-day fortnight cycle, safe discretionary spend is $${safeDay}/day without dipping into goal savings.`;
+      reply = `Your spendable Checking holds $${emu.checkingAud.toFixed(2)} ($${goalsTotalAud().toFixed(2)} stays protected inside Goals). Over 14 days, safe daily spend is $${safeDay}/day without dipping into goal savings.`;
     } else if (low.includes("goal") || low.includes("pear")) {
       const pct = activeGoal ? Math.min(100, Math.round((activeGoal.savedAud / activeGoal.targetAud) * 100)) : 0;
       const gTier = tierForGoalPct(pct);
       const rem = activeGoal ? Math.max(0, round2(activeGoal.targetAud - activeGoal.savedAud)) : 0;
-      reply = `Wallet Pear is Lv.${tier.lv} (${tier.name}) at $${total.toFixed(2)}. Your active goal "${activeGoal ? activeGoal.name : "Vault"}" is ${pct}% funded (Goal Pear Lv.${gTier.lv}: ${gTier.name}) with $${rem.toFixed(2)} remaining.`;
+      reply = `Wallet Pear is Lv.${tier.lv} (${tier.name}) at $${total.toFixed(2)}. Your active goal "${activeGoal ? activeGoal.name : "Vault"}" is ${pct}% funded (Goal Pear Lv.${gTier.lv}: ${gTier.name}) with $${rem.toFixed(2)} to target.`;
     } else if (low.includes("undo") || low.includes("92")) {
-      reply = `Exact Delta Undo stores appliedCheckingDeltaAud + appliedGoalDeltas per transaction in integer cents. Even if a -$92 spend drains Checking and dips into Goals, Undoing subtracts those exact negative deltas — restoring $${total.toFixed(2)} cleanly with $0.00 phantom inflation.`;
+      reply = `Symmetric Undo records appliedCheckingDeltaAud + appliedGoalDeltas in exact integer cents. When -$92 drains Checking and overflows into Goals, hitting Undo subtracts both signed deltas cleanly — returning to $${total.toFixed(2)} with $0.00 phantom inflation.`;
+    } else if (low.includes("wish") || low.includes("loan")) {
+      reply = `Wishlist items tracked: ${emu.wishlist.length}. Active unpaid loans: ${emu.loans.filter((l) => !l.settled).length}. Using a 48h cooldown compares every want against fortnights of earned allowance ($${emu.fortnightAllowanceAud.toFixed(2)}/fn).`;
     } else {
-      reply = `Live Snapshot — Checking: $${emu.checkingAud.toFixed(2)} | Goals: $${goalsTotalAud().toFixed(2)} | Invest: $${emu.investAud.toFixed(2)} | Net Worth: $${netWorthAud().toFixed(2)}. Auto-save goal cut is set to ${emu.autoSavePct}%.`;
+      reply = `Live Snapshot — Checking: $${emu.checkingAud.toFixed(2)} | Goals: $${goalsTotalAud().toFixed(2)} | Invest: $${emu.investAud.toFixed(2)} | Net Worth: $${netWorthAud().toFixed(2)}. Auto-save split is ${emu.autoSavePct}%.`;
     }
 
     emu.chat.push({ role: "ai", text: reply });
+    playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
     renderEmulator();
+  }
+
+  function closeEmuModal() {
+    emuModal?.classList.remove("open");
   }
 
   function openEmuModal(title, htmlBody) {
@@ -587,13 +757,11 @@ document.addEventListener("DOMContentLoaded", () => {
     emuModalTitle.textContent = title;
     emuModalBody.innerHTML = htmlBody;
     emuModal.classList.add("open");
-    const closeBtn = document.getElementById("emu-modal-close");
-    if (closeBtn) {
-      closeBtn.addEventListener("click", () => emuModal.classList.remove("open"));
-    }
+    document.getElementById("emu-modal-close")?.addEventListener("click", closeEmuModal);
   }
 
   function openTapCardModal() {
+    playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
     const total = globalPocketAndGoalsAud();
     const tier = tierForWallet(total);
     openEmuModal(
@@ -601,12 +769,12 @@ document.addEventListener("DOMContentLoaded", () => {
       `
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <div>
-            <div style="font-size:0.72rem;color:#93bba7;">TOTAL POCKET + GOALS</div>
+            <div style="font-size:0.7rem;color:#93bba7;">TOTAL POCKET + GOALS</div>
             <div style="font-size:1.55rem;font-weight:900;color:#4ade80;">${fmtEmuMoney(total)}</div>
           </div>
           <img src="${tier.svg}" width="54" height="54" alt="${tier.name}" />
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:0.76rem;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:0.75rem;">
           <div style="padding:8px;border-radius:10px;background:#040d09;border:1px solid rgba(16,185,129,0.22);">
             <div style="color:#93bba7;">Checking Pocket</div>
             <strong>${fmtEmuMoney(emu.checkingAud)}</strong>
@@ -625,20 +793,268 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
         </div>
         <div class="emu-btn-row">
-          <button type="button" class="emu-act-btn" id="modal-payday-btn">Credit Payday (+$${emu.fortnightAllowanceAud.toFixed(0)})</button>
-          <button type="button" class="emu-act-btn danger" id="modal-spend92-btn">Test -$92 Spend</button>
+          <button type="button" class="emu-act-btn" id="m-open-cash">+ Add Cash</button>
+          <button type="button" class="emu-act-btn danger" id="m-open-spend">- Log Spend</button>
+          <button type="button" class="emu-act-btn" id="m-payday-btn">Payday (+$${emu.fortnightAllowanceAud.toFixed(0)})</button>
+          <button type="button" class="emu-act-btn" id="m-sec-btn">Security Shield</button>
         </div>
         <button type="button" class="emu-act-btn" id="emu-modal-close">Done</button>
       `
     );
-    document.getElementById("modal-payday-btn")?.addEventListener("click", () => {
-      emuModal.classList.remove("open");
-      emuSimulatePayday();
+    document.getElementById("m-open-cash")?.addEventListener("click", () => { closeEmuModal(); openAddCashModal(); });
+    document.getElementById("m-open-spend")?.addEventListener("click", () => { closeEmuModal(); openLogSpendModal(); });
+    document.getElementById("m-payday-btn")?.addEventListener("click", () => { closeEmuModal(); emuSimulatePayday(); });
+    document.getElementById("m-sec-btn")?.addEventListener("click", () => { closeEmuModal(); openSecurityAuditModal(); });
+  }
+
+  function openAddCashModal() {
+    openEmuModal(
+      "+ Add Cash to Vault",
+      `
+        <div class="emu-chip-row">
+          <button type="button" class="emu-chip" data-cchip="25">+$25</button>
+          <button type="button" class="emu-chip" data-cchip="50">+$50</button>
+          <button type="button" class="emu-chip" data-cchip="100">+$100</button>
+          <button type="button" class="emu-chip" data-cchip="250">+$250</button>
+        </div>
+        <input id="m-cash-amt" class="emu-input" type="text" value="100" placeholder="Amount (e.g. 100.00)" />
+        <input id="m-cash-note" class="emu-input" type="text" value="Pocket Cash In" placeholder="Description" />
+        <div id="m-cash-preview" style="font-size:0.74rem;color:#a7f3d0;"></div>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="m-cash-submit">Confirm Deposit</button>
+          <button type="button" class="emu-act-btn" id="emu-modal-close">Cancel</button>
+        </div>
+      `
+    );
+    const inp = document.getElementById("m-cash-amt");
+    const prev = document.getElementById("m-cash-preview");
+    const syncPrev = () => {
+      const val = parseCleanAmount(inp?.value);
+      if (!val) {
+        if (prev) prev.textContent = "Enter an amount > $0.00.";
+        return;
+      }
+      const gAmt = round2((val * emu.autoSavePct) / 100);
+      const cAmt = round2(val - gAmt);
+      if (prev) prev.textContent = `Split Preview (${emu.autoSavePct}% Goal Cut): Checking +$${cAmt.toFixed(2)} | Active Goal +$${gAmt.toFixed(2)} (~${Math.round(val * emu.fx)} THB)`;
+    };
+    syncPrev();
+    inp?.addEventListener("input", syncPrev);
+    emuModalBody.querySelectorAll("[data-cchip]").forEach((ch) => {
+      ch.addEventListener("click", () => { if (inp) inp.value = ch.dataset.cchip; syncPrev(); });
     });
-    document.getElementById("modal-spend92-btn")?.addEventListener("click", () => {
-      emuModal.classList.remove("open");
-      emuSpendCash(92, "Tap Card Test (-$92)");
+    document.getElementById("m-cash-submit")?.addEventListener("click", () => {
+      const amt = inp?.value;
+      const note = document.getElementById("m-cash-note")?.value || "Pocket Cash In";
+      closeEmuModal();
+      emuAddCash(amt, note);
     });
+  }
+
+  function openLogSpendModal() {
+    openEmuModal(
+      "- Log Spend from Stash",
+      `
+        <div class="emu-chip-row">
+          <button type="button" class="emu-chip" data-schip="15">-$15</button>
+          <button type="button" class="emu-chip" data-schip="45">-$45</button>
+          <button type="button" class="emu-chip" data-schip="92">-$92 (Overflow Test)</button>
+        </div>
+        <input id="m-sp-amt" class="emu-input" type="text" value="92" placeholder="Spend amount" />
+        <input id="m-sp-note" class="emu-input" type="text" value="Logged Purchase" placeholder="Item name" />
+        <select id="m-sp-cat" class="emu-select">
+          <option value="Food &amp; Snacks">Food &amp; Snacks</option>
+          <option value="Tech &amp; Gear">Tech &amp; Gear</option>
+          <option value="Transport">Transport</option>
+          <option value="Fun &amp; Games">Fun &amp; Games</option>
+          <option value="Bills">Bills &amp; Utilities</option>
+        </select>
+        <label style="display:flex;align-items:center;gap:8px;font-size:0.74rem;color:#d1fae5;cursor:pointer;">
+          <input type="checkbox" id="m-sp-proof" checked /> Attach optional Receipt Spend Proof
+        </label>
+        <div id="m-sp-warn"></div>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn danger" id="m-sp-submit">Confirm Spend</button>
+          <button type="button" class="emu-act-btn" id="emu-modal-close">Cancel</button>
+        </div>
+      `
+    );
+    const inp = document.getElementById("m-sp-amt");
+    const warn = document.getElementById("m-sp-warn");
+    const syncWarn = () => {
+      const val = parseCleanAmount(inp?.value);
+      if (!warn) return;
+      if (!val) {
+        warn.innerHTML = `<div class="emu-warn-box">Enter a valid amount greater than $0.00.</div>`;
+        return;
+      }
+      if (val > emu.checkingAud) {
+        const overflow = round2(val - emu.checkingAud);
+        warn.innerHTML = `<div class="emu-warn-box">Checking ($${emu.checkingAud.toFixed(2)}) is short by $${overflow.toFixed(2)} — Goal Vaults will cover the difference with exact Undo delta tracking.</div>`;
+      } else {
+        warn.innerHTML = `<div style="font-size:0.73rem;color:#6ee7b7;">Covered cleanly by Checking ($${(emu.checkingAud - val).toFixed(2)} left).</div>`;
+      }
+    };
+    syncWarn();
+    inp?.addEventListener("input", syncWarn);
+    emuModalBody.querySelectorAll("[data-schip]").forEach((ch) => {
+      ch.addEventListener("click", () => { if (inp) inp.value = ch.dataset.schip; syncWarn(); });
+    });
+    document.getElementById("m-sp-submit")?.addEventListener("click", () => {
+      const amt = inp?.value;
+      const note = document.getElementById("m-sp-note")?.value || "Logged Purchase";
+      const cat = document.getElementById("m-sp-cat")?.value || "Food & Snacks";
+      const proof = document.getElementById("m-sp-proof")?.checked;
+      closeEmuModal();
+      emuSpendCash(amt, note, cat, proof);
+    });
+  }
+
+  function openNewGoalModal() {
+    openEmuModal(
+      "+ Create Distance Goal Pear",
+      `
+        <input id="m-g-name" class="emu-input" type="text" value="Steam Deck OLED" placeholder="Goal title" />
+        <input id="m-g-target" class="emu-input" type="number" min="10" step="10" value="600" placeholder="Target $ AUD" />
+        <p style="font-size:0.73rem;color:#93bba7;">Starts at 0% (Lv.1 Rock Bottom) and scales through all 18 Goal Pears independently as you fund it.</p>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="m-g-create">Create Goal</button>
+          <button type="button" class="emu-act-btn" id="emu-modal-close">Cancel</button>
+        </div>
+      `
+    );
+    document.getElementById("m-g-create")?.addEventListener("click", () => {
+      const name = (document.getElementById("m-g-name")?.value || "").trim() || "New Stash Goal";
+      const tgt = parseCleanAmount(document.getElementById("m-g-target")?.value) || 250;
+      const ng = { id: `g-${Date.now()}`, name, savedAud: 0.0, targetAud: tgt };
+      emu.goals.push(ng);
+      emu.activeGoalId = ng.id;
+      emu.tab = "goals";
+      playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+      closeEmuModal();
+      showEmuBanner(`Created Goal "${name}" ($${tgt.toFixed(2)} target)!`);
+      renderEmulator();
+    });
+  }
+
+  function openSecurityAuditModal() {
+    playStashSfx("unlock", emu.sfxEnabled, emu.sfxVol);
+    const items = [
+      ["1. APK Release Cert Pinning", "Verified 0c23e65c...e108a208 (Buckin La Stash)"],
+      ["2. Hardware AES-256-GCM Vault", "Android Keystore sealed preferences active"],
+      ["3. Biometrics & PBKDF2 Lock", "120k iteration password + Fingerprint ready"],
+      ["4. Pure Offline Privacy", "usesCleartextTraffic=false · 0 cloud backends"],
+      ["5. Runtime Anti-Tamper", "Release signed, zero debuggers attached"],
+      ["6. Root / su / Magisk Scan", "Clean execution environment verified"],
+      ["7. Tapjacking Guard", "filterTouchesWhenObscured + FLAG_SECURE option"],
+      ["8. Zero-Card Storage Guard", "0 bank cards stored · Spend Proof ready"]
+    ];
+    openEmuModal(
+      "Security Shield // 10/10 AUDIT",
+      `
+        <div style="font-size:0.74rem;color:#4ade80;font-weight:900;">ALL 8 INTEGRITY CHECKS PASSED</div>
+        <div style="display:flex;flex-direction:column;gap:5px;max-height:260px;overflow-y:auto;">
+          ${items.map(([t, d]) => `
+            <div style="padding:7px 9px;border-radius:9px;background:#030a06;border:1px solid rgba(16,185,129,0.22);">
+              <div style="font-size:0.72rem;font-weight:800;color:#ecfdf5;">&#x2714; ${t}</div>
+              <div style="font-size:0.66rem;color:#93bba7;">${d}</div>
+            </div>
+          `).join("")}
+        </div>
+        <button type="button" class="emu-act-btn" id="emu-modal-close">Close Audit</button>
+      `
+    );
+  }
+
+  function openAddWishlistModal() {
+    openEmuModal(
+      "+ Park Item on 48h Impulse Cooldown",
+      `
+        <input id="m-w-name" class="emu-input" type="text" value="Wireless Buds" placeholder="Item name" />
+        <input id="m-w-price" class="emu-input" type="number" step="1" value="185" placeholder="Price $ AUD" />
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="m-w-save">Start 48h Timer</button>
+          <button type="button" class="emu-act-btn" id="emu-modal-close">Cancel</button>
+        </div>
+      `
+    );
+    document.getElementById("m-w-save")?.addEventListener("click", () => {
+      const name = (document.getElementById("m-w-name")?.value || "").trim() || "Impulse Item";
+      const price = parseCleanAmount(document.getElementById("m-w-price")?.value) || 100;
+      emu.wishlist.unshift({ id: `w-${Date.now()}`, name, priceAud: price, hoursLeft: 48 });
+      closeEmuModal();
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner(`Parked "${name}" ($${price.toFixed(2)}) for 48h cooldown.`);
+      renderEmulator();
+    });
+  }
+
+  function openAddLoanModal() {
+    openEmuModal(
+      "+ Track Friend Loan / IOU",
+      `
+        <input id="m-l-person" class="emu-input" type="text" value="Jordan" placeholder="Friend's name" />
+        <input id="m-l-amt" class="emu-input" type="number" step="0.5" value="35" placeholder="Amount $ AUD" />
+        <select id="m-l-dir" class="emu-select">
+          <option value="lent">I Lent Cash to Friend</option>
+          <option value="borrowed">I Borrowed Cash</option>
+        </select>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="m-l-save">Save Loan</button>
+          <button type="button" class="emu-act-btn" id="emu-modal-close">Cancel</button>
+        </div>
+      `
+    );
+    document.getElementById("m-l-save")?.addEventListener("click", () => {
+      const person = (document.getElementById("m-l-person")?.value || "").trim() || "Friend";
+      const amt = parseCleanAmount(document.getElementById("m-l-amt")?.value) || 20;
+      const dir = document.getElementById("m-l-dir")?.value || "lent";
+      emu.loans.unshift({ id: `l-${Date.now()}`, person, amountAud: amt, direction: dir, settled: false });
+      closeEmuModal();
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+      showEmuBanner(`Logged ${dir} $${amt.toFixed(2)} with ${person}.`);
+      renderEmulator();
+    });
+  }
+
+  function buildSpendingDonutSvg() {
+    const spends = emu.transactions.filter((t) => !t.isIncome);
+    if (spends.length === 0) {
+      return `<div style="font-size:0.74rem;color:#93bba7;">Log a spend to visualize live category share donut segments.</div>`;
+    }
+    const totals = {};
+    let grand = 0;
+    spends.forEach((s) => {
+      totals[s.category] = round2((totals[s.category] || 0) + s.aud);
+      grand += s.aud;
+    });
+    const palette = ["#10b981", "#facc15", "#38bdf8", "#fb7185", "#a78bfa"];
+    const entries = Object.entries(totals);
+    const circ = 2 * Math.PI * 24;
+    let offset = 0;
+    const rings = entries.map(([, val], i) => {
+      const dash = (val / grand) * circ;
+      const seg = `<circle cx="32" cy="32" r="24" fill="none" stroke="${palette[i % palette.length]}" stroke-width="9" stroke-dasharray="${dash.toFixed(1)} ${circ.toFixed(1)}" stroke-dashoffset="${(-offset).toFixed(1)}" transform="rotate(-90 32 32)" />`;
+      offset += dash;
+      return seg;
+    }).join("");
+    const legend = entries.map(([cat, val], i) => `
+      <div style="display:flex;align-items:center;justify-content:space-between;font-size:0.68rem;">
+        <span style="display:flex;align-items:center;gap:5px;"><span style="width:8px;height:8px;border-radius:50%;background:${palette[i % palette.length]};"></span>${escapeHtml(cat)}</span>
+        <strong>$${val.toFixed(2)}</strong>
+      </div>
+    `).join("");
+
+    return `
+      <div class="emu-donut-wrap">
+        <svg width="64" height="64" viewBox="0 0 64 64" style="flex-shrink:0;">
+          <circle cx="32" cy="32" r="24" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="9" />
+          ${rings}
+          <text x="32" y="35" text-anchor="middle" fill="#ecfdf5" font-size="9" font-weight="900">$${Math.round(grand)}</text>
+        </svg>
+        <div style="flex:1;display:flex;flex-direction:column;gap:3px;">${legend}</div>
+      </div>
+    `;
   }
 
   function renderEmulator() {
@@ -650,6 +1066,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const activeGoal = emu.goals.find((g) => g.id === emu.activeGoalId) || emu.goals[0];
 
     if (emuCurrBtn) emuCurrBtn.textContent = emu.currency;
+    if (emuSfxBtn) emuSfxBtn.textContent = emu.sfxEnabled ? "SFX ON" : "MUTED";
     emuTabBtns.forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.emutab === emu.tab);
     });
@@ -658,14 +1075,14 @@ document.addEventListener("DOMContentLoaded", () => {
       const gPct = activeGoal && activeGoal.targetAud > 0 ? Math.min(100, Math.round((activeGoal.savedAud / activeGoal.targetAud) * 100)) : 0;
       emuViewport.innerHTML = `
         <div id="emu-tap-card" class="emu-card" style="background:linear-gradient(135deg,${grad.p},${grad.s},${grad.a});">
-          <div style="display:flex;justify-content:space-between;font-size:0.68rem;font-weight:800;opacity:0.9;">
+          <div style="display:flex;justify-content:space-between;font-size:0.68rem;font-weight:800;opacity:0.92;">
             <span>BUCKIN LA STASH</span>
-            <span>TAP FOR BREAKDOWN</span>
+            <span>TAP CARD POPUP</span>
           </div>
-          <div style="margin-top:6px;text-align:right;font-size:1.75rem;font-weight:900;letter-spacing:-0.03em;">
+          <div style="margin-top:6px;text-align:right;font-size:1.78rem;font-weight:900;letter-spacing:-0.03em;">
             ${fmtEmuMoney(total)}
           </div>
-          <div style="text-align:right;font-size:0.7rem;font-weight:700;opacity:0.9;">
+          <div style="text-align:right;font-size:0.7rem;font-weight:700;opacity:0.92;">
             Goals: ${fmtEmuMoney(goalsTotalAud())} &middot; Pocket: ${fmtEmuMoney(emu.checkingAud)}
           </div>
           <div style="margin-top:8px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.34);font-size:0.66rem;font-weight:800;display:flex;justify-content:space-between;">
@@ -678,13 +1095,13 @@ document.addEventListener("DOMContentLoaded", () => {
           <div style="font-size:0.68rem;font-weight:800;color:#ecfdf5;opacity:0.9;">
             Lv.${tier.lv}/18 &middot; ${tier.name} &bull; ${world.name}
           </div>
-          <div style="margin:6px 0;" id="emu-pear-img">${pearImgMarkup(tier, 82, tier.name)}</div>
-          <div style="font-size:0.7rem;color:#d1fae5;font-weight:700;">${tier.perk}</div>
+          <div style="margin:6px 0;" id="emu-pear-img">${pearImgMarkup(tier, 84, tier.name)}</div>
+          <div style="font-size:0.71rem;color:#d1fae5;font-weight:700;">${tier.perk}</div>
         </div>
 
         <div class="emu-btn-row">
-          <button type="button" class="emu-act-btn" id="emu-add25-btn">+ $50 Cash In</button>
-          <button type="button" class="emu-act-btn danger" id="emu-spend92-btn">- $92 Test Spend</button>
+          <button type="button" class="emu-act-btn" id="emu-open-cash">+ Add Cash</button>
+          <button type="button" class="emu-act-btn danger" id="emu-open-spend">- Log Spend</button>
           <button type="button" class="emu-act-btn" id="emu-payday-btn">Payday (+$${emu.fortnightAllowanceAud.toFixed(0)})</button>
           <button type="button" class="emu-act-btn" id="emu-undo-last-btn">Undo Last Tx</button>
         </div>
@@ -692,51 +1109,56 @@ document.addEventListener("DOMContentLoaded", () => {
         ${activeGoal ? `
           <div class="emu-goal-card">
             <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.76rem;font-weight:800;">
-              <span>Active Goal: ${activeGoal.name}</span>
+              <span>Active Goal: ${escapeHtml(activeGoal.name)}</span>
               <span style="color:#4ade80;">${gPct}%</span>
             </div>
             <div class="emu-progress-track"><div class="emu-progress-fill" style="width:${gPct}%"></div></div>
-            <div style="display:flex;justify-content:space-between;font-size:0.69rem;color:#93bba7;">
-              <span>Saved ${fmtEmuMoney(activeGoal.savedAud)}</span>
-              <span>Target ${fmtEmuMoney(activeGoal.targetAud)}</span>
+            <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.69rem;color:#93bba7;">
+              <span>Saved ${fmtEmuMoney(activeGoal.savedAud)} / ${fmtEmuMoney(activeGoal.targetAud)}</span>
+              <button type="button" class="emu-pill-btn" id="emu-home-new-goal">+ Goal</button>
             </div>
           </div>
         ` : ""}
       `;
       document.getElementById("emu-tap-card")?.addEventListener("click", openTapCardModal);
       document.getElementById("emu-pear-box")?.addEventListener("click", () => {
+        playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
         showEmuBanner(`${tier.name}: ${tier.perk}`);
       });
-      document.getElementById("emu-add25-btn")?.addEventListener("click", () => emuAddCash(50, "Quick Cash In"));
-      document.getElementById("emu-spend92-btn")?.addEventListener("click", () => emuSpendCash(92, "Quick -$92 Spend"));
+      document.getElementById("emu-open-cash")?.addEventListener("click", openAddCashModal);
+      document.getElementById("emu-open-spend")?.addEventListener("click", openLogSpendModal);
       document.getElementById("emu-payday-btn")?.addEventListener("click", emuSimulatePayday);
+      document.getElementById("emu-home-new-goal")?.addEventListener("click", openNewGoalModal);
       document.getElementById("emu-undo-last-btn")?.addEventListener("click", () => {
         if (emu.transactions[0]) emuUndoTx(emu.transactions[0].id);
         else showEmuBanner("Nothing left to undo.", true);
       });
     } else if (emu.tab === "txns") {
+      const visibleTxs = emu.transactions.filter((t) => {
+        if (emu.txFilter === "in") return t.isIncome;
+        if (emu.txFilter === "out") return !t.isIncome;
+        return true;
+      });
       emuViewport.innerHTML = `
         <div class="emu-box" style="background:linear-gradient(135deg,${grad.p},${grad.s});">
-          <div style="font-size:0.7rem;font-weight:800;opacity:0.9;">TRANSACTIONS &amp; DELTA LEDGER</div>
-          <div style="font-size:1.2rem;font-weight:900;margin-top:2px;">${emu.transactions.length} Recorded Entries</div>
-          <div style="font-size:0.7rem;color:#d1fae5;">Every entry stores exact Checking + Goal cents deltas</div>
+          <div style="font-size:0.7rem;font-weight:800;opacity:0.9;">TRANSACTIONS &amp; SPENDING DONUT</div>
+          <div style="margin-top:8px;">${buildSpendingDonutSvg()}</div>
         </div>
-        <div class="emu-box">
-          <div style="display:flex;gap:6px;margin-bottom:8px;">
-            <input id="emu-custom-amt" type="number" step="0.01" placeholder="Amount e.g. 92" value="92" style="width:100px;padding:7px 9px;border-radius:10px;border:1px solid rgba(52,211,153,0.35);background:#020704;color:#ecfdf5;font-size:0.76rem;" />
-            <input id="emu-custom-title" type="text" placeholder="Note" value="Custom Entry" style="flex:1;padding:7px 9px;border-radius:10px;border:1px solid rgba(52,211,153,0.35);background:#020704;color:#ecfdf5;font-size:0.76rem;" />
-          </div>
-          <div class="emu-btn-row">
-            <button type="button" class="emu-act-btn danger" id="emu-tx-spend">- Log Spend</button>
-            <button type="button" class="emu-act-btn" id="emu-tx-in">+ Money In</button>
-          </div>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="emu-tx-in">+ Add Cash Dialog</button>
+          <button type="button" class="emu-act-btn danger" id="emu-tx-spend">- Log Spend Dialog</button>
+        </div>
+        <div class="emu-chip-row">
+          <button type="button" class="emu-pill-btn" data-txf="all" style="${emu.txFilter === "all" ? "background:#10b981;color:#022c22;" : ""}">All (${emu.transactions.length})</button>
+          <button type="button" class="emu-pill-btn" data-txf="in" style="${emu.txFilter === "in" ? "background:#10b981;color:#022c22;" : ""}">Income</button>
+          <button type="button" class="emu-pill-btn" data-txf="out" style="${emu.txFilter === "out" ? "background:#fb7185;color:#fff;" : ""}">Expenses</button>
         </div>
         <div style="display:flex;flex-direction:column;gap:7px;">
-          ${emu.transactions.length === 0 ? `<div class="emu-box" style="text-align:center;color:#93bba7;font-size:0.78rem;">No transactions yet. Add cash or log a spend above.</div>` : emu.transactions.map((tx) => `
+          ${visibleTxs.length === 0 ? `<div class="emu-box" style="text-align:center;color:#93bba7;font-size:0.78rem;">No matching transactions yet.</div>` : visibleTxs.map((tx) => `
             <div class="emu-tx-row">
               <div style="min-width:0;">
-                <div style="font-weight:800;color:#ecfdf5;">${tx.title}</div>
-                <div style="font-size:0.66rem;color:#93bba7;">${tx.category} &bull; Check ${tx.appliedCheckingDeltaAud >= 0 ? "+" : ""}${tx.appliedCheckingDeltaAud.toFixed(2)}</div>
+                <div style="font-weight:800;color:#ecfdf5;">${escapeHtml(tx.title)}</div>
+                <div style="font-size:0.65rem;color:#93bba7;">${escapeHtml(tx.category)} &bull; Check ${tx.appliedCheckingDeltaAud >= 0 ? "+" : ""}${tx.appliedCheckingDeltaAud.toFixed(2)}</div>
               </div>
               <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
                 <strong style="color:${tx.isIncome ? "#4ade80" : "#fb7185"};">${tx.isIncome ? "+" : "-"}$${tx.aud.toFixed(2)}</strong>
@@ -746,24 +1168,22 @@ document.addEventListener("DOMContentLoaded", () => {
           `).join("")}
         </div>
       `;
-      document.getElementById("emu-tx-spend")?.addEventListener("click", () => {
-        const amt = document.getElementById("emu-custom-amt")?.value;
-        const lbl = document.getElementById("emu-custom-title")?.value || "Logged Spend";
-        emuSpendCash(amt, lbl);
-      });
-      document.getElementById("emu-tx-in")?.addEventListener("click", () => {
-        const amt = document.getElementById("emu-custom-amt")?.value;
-        const lbl = document.getElementById("emu-custom-title")?.value || "Cash In";
-        emuAddCash(amt, lbl);
+      document.getElementById("emu-tx-in")?.addEventListener("click", openAddCashModal);
+      document.getElementById("emu-tx-spend")?.addEventListener("click", openLogSpendModal);
+      emuViewport.querySelectorAll("[data-txf]").forEach((btn) => {
+        btn.addEventListener("click", () => { emu.txFilter = btn.dataset.txf; renderEmulator(); });
       });
       emuViewport.querySelectorAll("[data-undo-id]").forEach((btn) => {
         btn.addEventListener("click", () => emuUndoTx(btn.dataset.undoId));
       });
     } else if (emu.tab === "goals") {
       emuViewport.innerHTML = `
-        <div class="emu-box">
-          <div style="font-size:0.72rem;font-weight:800;color:#4ade80;">DISTANCE-TO-COMPLETION GOAL PEARS</div>
-          <div style="font-size:0.74rem;color:#93bba7;margin-top:2px;">Each goal walks independently through all 18 Pear tiers from 0% to 100% funded.</div>
+        <div class="emu-box" style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <div>
+            <div style="font-size:0.72rem;font-weight:800;color:#4ade80;">DISTANCE GOAL PEARS</div>
+            <div style="font-size:0.7rem;color:#93bba7;">0% to 100% walks Lv.1 &rarr; Lv.18</div>
+          </div>
+          <button type="button" class="emu-pill-btn" id="emu-new-goal-btn">+ New Goal</button>
         </div>
         ${emu.goals.map((g) => {
           const pct = g.targetAud > 0 ? Math.min(100, Math.round((g.savedAud / g.targetAud) * 100)) : 0;
@@ -775,7 +1195,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 <div style="display:flex;align-items:center;gap:10px;">
                   ${pearImgMarkup(gt, 48, gt.name)}
                   <div>
-                    <div style="font-weight:900;font-size:0.86rem;">${g.name}</div>
+                    <div style="font-weight:900;font-size:0.86rem;">${escapeHtml(g.name)}</div>
                     <div style="font-size:0.68rem;color:#d1fae5;">Goal Pear Lv.${gt.lv}/18 &middot; ${gt.name}</div>
                   </div>
                 </div>
@@ -794,19 +1214,25 @@ document.addEventListener("DOMContentLoaded", () => {
           `;
         }).join("")}
       `;
+      document.getElementById("emu-new-goal-btn")?.addEventListener("click", openNewGoalModal);
       emuViewport.querySelectorAll("[data-gfund]").forEach((btn) => {
         btn.addEventListener("click", () => {
           const g = emu.goals.find((item) => item.id === btn.dataset.gfund);
           if (!g) return;
-          if (emu.checkingAud < 50) {
-            showEmuBanner("Not enough in Checking — funding anyway via external top-up (+$50).", false);
-            g.savedAud = round2(g.savedAud + 50);
-          } else {
+          const prevPct = g.targetAud > 0 ? Math.min(100, Math.round((g.savedAud / g.targetAud) * 100)) : 0;
+          const prevGoalTier = tierForGoalPct(prevPct);
+          if (emu.checkingAud >= 50) {
             emu.checkingAud = round2(emu.checkingAud - 50);
-            g.savedAud = round2(g.savedAud + 50);
-            showEmuBanner(`Moved $50.00 from Checking into ${g.name}!`);
           }
+          g.savedAud = round2(g.savedAud + 50);
+          const nextPct = g.targetAud > 0 ? Math.min(100, Math.round((g.savedAud / g.targetAud) * 100)) : 0;
+          const nextGoalTier = tierForGoalPct(nextPct);
+          playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+          showEmuBanner(`Funded +$50.00 into ${g.name}!`);
           renderEmulator();
+          if (nextGoalTier.lv > prevGoalTier.lv) {
+            triggerLevelUpCutscene(prevGoalTier.lv, nextGoalTier, `${g.name.toUpperCase()} RANK UP!`);
+          }
         });
       });
       emuViewport.querySelectorAll("[data-gpull]").forEach((btn) => {
@@ -819,6 +1245,7 @@ document.addEventListener("DOMContentLoaded", () => {
           const amt = Math.min(25, g.savedAud);
           g.savedAud = round2(g.savedAud - amt);
           emu.checkingAud = round2(emu.checkingAud + amt);
+          playStashSfx("undo", emu.sfxEnabled, emu.sfxVol);
           showEmuBanner(`Pulled $${amt.toFixed(2)} from ${g.name} back to Checking.`);
           renderEmulator();
         });
@@ -829,20 +1256,21 @@ document.addEventListener("DOMContentLoaded", () => {
           <img src="assets/nav-ai.svg" width="24" height="24" alt="Advisor" />
           <div>
             <div style="font-weight:900;font-size:0.84rem;">Buckin Stash Advisor</div>
-            <div style="font-size:0.67rem;color:#93bba7;">Offline Vault AI + BYOK Gemini / Groq / OpenRouter</div>
+            <div style="font-size:0.67rem;color:#93bba7;">Offline Save Reader + Optional BYOK AI Router</div>
           </div>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:6px;">
           <button type="button" class="emu-pill-btn" data-chip="Safe daily spend?">Safe daily spend?</button>
           <button type="button" class="emu-pill-btn" data-chip="Check Goal & Pear level">Check Goal &amp; Pear</button>
           <button type="button" class="emu-pill-btn" data-chip="Explain -$92 Undo math">Explain -$92 Undo</button>
+          <button type="button" class="emu-pill-btn" data-chip="Wishlist & Loans summary">Wishlist &amp; Loans</button>
         </div>
         <div style="display:flex;flex-direction:column;gap:8px;flex:1;">
-          ${emu.chat.map((m) => `<div class="emu-chat-bubble ${m.role}">${m.text}</div>`).join("")}
+          ${emu.chat.map((m) => `<div class="emu-chat-bubble ${m.role}">${escapeHtml(m.text)}</div>`).join("")}
         </div>
         <div style="display:flex;gap:6px;">
-          <input id="emu-chat-input" type="text" placeholder="Ask about your budget..." style="flex:1;padding:8px 11px;border-radius:999px;border:1px solid rgba(52,211,153,0.35);background:#020704;color:#ecfdf5;font-size:0.76rem;" />
-          <button type="button" class="emu-act-btn" id="emu-chat-send" style="padding:8px 14px;">Ask</button>
+          <input id="emu-chat-input" class="emu-input" type="text" placeholder="Ask about your budget..." style="border-radius:999px;" />
+          <button type="button" class="emu-act-btn" id="emu-chat-send" style="padding:8px 14px;flex-shrink:0;">Ask</button>
         </div>
       `;
       emuViewport.querySelectorAll("[data-chip]").forEach((btn) => {
@@ -852,6 +1280,9 @@ document.addEventListener("DOMContentLoaded", () => {
         const inp = document.getElementById("emu-chat-input");
         if (inp) emuAskAdvisor(inp.value);
       });
+      document.getElementById("emu-chat-input")?.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") emuAskAdvisor(e.target.value);
+      });
     } else if (emu.tab === "networth") {
       emuViewport.innerHTML = `
         <div class="emu-box" style="background:linear-gradient(135deg,#022c22,#047857);">
@@ -860,24 +1291,43 @@ document.addEventListener("DOMContentLoaded", () => {
           <div style="font-size:0.7rem;color:#d1fae5;">Pocket + Goals ${fmtEmuMoney(total)} &bull; Invest ${fmtEmuMoney(emu.investAud)}</div>
         </div>
         <div class="emu-box">
-          <div style="font-weight:800;font-size:0.8rem;margin-bottom:6px;">Invest Bucket (ETF / Long-Term)</div>
+          <div style="font-weight:800;font-size:0.8rem;margin-bottom:6px;">Invest Vault (+12m Est: $${Math.round(emu.investAud + emu.fortnightInvestAud * 26)})</div>
           <div class="emu-btn-row">
             <button type="button" class="emu-act-btn" id="emu-inv-add">+ $50 Invest</button>
             <button type="button" class="emu-act-btn" id="emu-inv-pull">- $25 Pull</button>
           </div>
         </div>
         <div class="emu-box">
-          <div style="font-weight:800;font-size:0.8rem;margin-bottom:6px;">Loans Ledger (${emu.loans.length})</div>
-          ${emu.loans.length === 0 ? `<div style="font-size:0.74rem;color:#93bba7;">No active loans in this preset.</div>` : emu.loans.map((l) => `
-            <div class="emu-tx-row">
-              <span>${l.person} (${l.direction})</span>
-              <strong>$${l.amountAud.toFixed(2)} ${l.settled ? "✓" : ""}</strong>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="font-size:0.8rem;">Wishlist 48h Cooldown (${emu.wishlist.length})</strong>
+            <button type="button" class="emu-pill-btn" id="emu-add-wish">+ Park</button>
+          </div>
+          ${emu.wishlist.length === 0 ? `<div style="font-size:0.73rem;color:#93bba7;">No impulse items parked right now.</div>` : emu.wishlist.map((w, i) => `
+            <div class="emu-tx-row" style="margin-top:6px;">
+              <div>
+                <div style="font-weight:800;">${escapeHtml(w.name)}</div>
+                <div style="font-size:0.65rem;color:#93bba7;">$${w.priceAud.toFixed(2)} (${(w.priceAud / Math.max(1, emu.fortnightAllowanceAud)).toFixed(1)} fortnights) &bull; ${w.hoursLeft}h left</div>
+              </div>
+              <button type="button" class="emu-pill-btn" data-wdel="${i}">Drop</button>
+            </div>
+          `).join("")}
+        </div>
+        <div class="emu-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong style="font-size:0.8rem;">Loans &amp; IOUs (${emu.loans.length})</strong>
+            <button type="button" class="emu-pill-btn" id="emu-add-loan">+ Loan</button>
+          </div>
+          ${emu.loans.length === 0 ? `<div style="font-size:0.73rem;color:#93bba7;">Zero active loans.</div>` : emu.loans.map((l, i) => `
+            <div class="emu-tx-row" style="margin-top:6px;">
+              <span>${escapeHtml(l.person)} (${l.direction}) &mdash; <strong>$${l.amountAud.toFixed(2)}</strong></span>
+              <button type="button" class="emu-pill-btn" data-lsettle="${i}">${l.settled ? "Settled" : "Mark Paid"}</button>
             </div>
           `).join("")}
         </div>
       `;
       document.getElementById("emu-inv-add")?.addEventListener("click", () => {
         emu.investAud = round2(emu.investAud + 50);
+        playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
         showEmuBanner("Added +$50.00 to Invest Vault.");
         renderEmulator();
       });
@@ -885,8 +1335,22 @@ document.addEventListener("DOMContentLoaded", () => {
         const pull = Math.min(25, emu.investAud);
         emu.investAud = round2(emu.investAud - pull);
         emu.checkingAud = round2(emu.checkingAud + pull);
+        playStashSfx("undo", emu.sfxEnabled, emu.sfxVol);
         showEmuBanner(`Pulled $${pull.toFixed(2)} from Invest to Checking.`);
         renderEmulator();
+      });
+      document.getElementById("emu-add-wish")?.addEventListener("click", openAddWishlistModal);
+      document.getElementById("emu-add-loan")?.addEventListener("click", openAddLoanModal);
+      emuViewport.querySelectorAll("[data-wdel]").forEach((b) => {
+        b.addEventListener("click", () => { emu.wishlist.splice(Number(b.dataset.wdel), 1); renderEmulator(); });
+      });
+      emuViewport.querySelectorAll("[data-lsettle]").forEach((b) => {
+        b.addEventListener("click", () => {
+          const item = emu.loans[Number(b.dataset.lsettle)];
+          if (item) item.settled = !item.settled;
+          playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+          renderEmulator();
+        });
       });
     } else if (emu.tab === "settings") {
       emuViewport.innerHTML = `
@@ -894,11 +1358,17 @@ document.addEventListener("DOMContentLoaded", () => {
           <div style="font-weight:800;font-size:0.8rem;margin-bottom:8px;">App Gradient Preset</div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;">
             ${APP_GRADIENTS.map((g) => `
-              <button type="button" class="emu-act-btn" data-emugrad="${g.id}" style="background:linear-gradient(135deg,${g.p},${g.s},${g.a});border-color:${emu.gradientId === g.id ? "#4ade80" : "rgba(255,255,255,0.2)"};font-size:0.7rem;">
+              <button type="button" class="emu-act-btn" data-emugrad="${g.id}" style="background:linear-gradient(135deg,${g.p},${g.s},${g.a});border-color:${emu.gradientId === g.id ? "#4ade80" : "rgba(255,255,255,0.2)"};font-size:0.69rem;">
                 ${g.name}
               </button>
             `).join("")}
           </div>
+        </div>
+        <div class="emu-box">
+          <label for="emu-world-select" style="display:block;font-weight:800;font-size:0.78rem;margin-bottom:6px;">Pin Scenic Pear World</label>
+          <select id="emu-world-select" class="emu-select">
+            ${PEAR_WORLDS.map((w) => `<option value="${w.id}" ${emu.worldId === w.id ? "selected" : ""}>${w.name}</option>`).join("")}
+          </select>
         </div>
         <div class="emu-box">
           <div style="display:flex;justify-content:space-between;font-size:0.78rem;font-weight:800;margin-bottom:6px;">
@@ -907,25 +1377,35 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
           <input id="emu-pct-slider" type="range" min="0" max="80" step="5" value="${emu.autoSavePct}" />
         </div>
-        <div class="emu-box">
-          <div style="font-weight:800;font-size:0.78rem;margin-bottom:4px;">Integrity &amp; GitHub Updates</div>
-          <div style="font-size:0.71rem;color:#93bba7;">Cert: <code>0c23e65c...e108a208</code> &bull; Manual Check Only</div>
-          <button type="button" class="emu-act-btn" id="emu-check-upd-btn" style="margin-top:8px;width:100%;">Check GitHub Release v2.0.0</button>
+        <div class="emu-btn-row">
+          <button type="button" class="emu-act-btn" id="emu-sec-audit-btn">Security Shield</button>
+          <button type="button" class="emu-act-btn" id="emu-lock-now-btn">Lock Vault</button>
         </div>
+        <button type="button" class="emu-act-btn" id="emu-check-upd-btn" style="width:100%;">Check GitHub Release v2.0.0</button>
       `;
       emuViewport.querySelectorAll("[data-emugrad]").forEach((btn) => {
         btn.addEventListener("click", () => {
           emu.gradientId = btn.dataset.emugrad;
+          playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
           showEmuBanner(`Switched active gradient to ${activeGradObj().name}`);
           renderEmulator();
         });
+      });
+      document.getElementById("emu-world-select")?.addEventListener("change", (e) => {
+        emu.worldId = e.target.value;
+        playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
+        showEmuBanner(`Pear scene set to ${resolveWorld(emu.worldId, tier.lv).name}`);
+        renderEmulator();
       });
       document.getElementById("emu-pct-slider")?.addEventListener("input", (e) => {
         emu.autoSavePct = Number(e.target.value);
         renderEmulator();
       });
+      document.getElementById("emu-sec-audit-btn")?.addEventListener("click", openSecurityAuditModal);
+      document.getElementById("emu-lock-now-btn")?.addEventListener("click", () => setLocked(true));
       document.getElementById("emu-check-upd-btn")?.addEventListener("click", () => {
-        showEmuBanner("Verified latest GitHub Release v2.0.0 (SHA-256 matched).");
+        playStashSfx("unlock", emu.sfxEnabled, emu.sfxVol);
+        showEmuBanner("Verified latest GitHub Release v2.0.0 (Cert 0c23e65c matched).");
       });
     }
 
@@ -939,6 +1419,7 @@ document.addEventListener("DOMContentLoaded", () => {
         netWorthAud: netWorthAud(),
         walletPearTier: `Lv.${tier.lv} (${tier.name})`,
         autoSaveSplitPct: emu.autoSavePct,
+        vaultLocked: emu.locked,
         txCount: emu.transactions.length,
         lastAudit: emu.lastDeltaLog
       }, null, 2);
@@ -948,6 +1429,7 @@ document.addEventListener("DOMContentLoaded", () => {
   emuTabBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       emu.tab = btn.dataset.emutab;
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
       renderEmulator();
     });
   });
@@ -955,6 +1437,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (emuCurrBtn) {
     emuCurrBtn.addEventListener("click", () => {
       emu.currency = emu.currency === "AUD" ? "THB" : "AUD";
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
       renderEmulator();
     });
   }
@@ -976,10 +1459,17 @@ document.addEventListener("DOMContentLoaded", () => {
     if (emu.transactions[0]) emuUndoTx(emu.transactions[0].id);
     else showEmuBanner("No transactions to undo.", true);
   });
+  document.getElementById("sim-tour-levelup")?.addEventListener("click", () => {
+    const t = tierForWallet(Math.max(500, globalPocketAndGoalsAud() + 250));
+    triggerLevelUpCutscene(Math.max(1, t.lv - 1), t, "PEAR EVOLUTION PREVIEW");
+  });
+  document.getElementById("sim-tour-lock")?.addEventListener("click", () => setLocked(true));
+  document.getElementById("sim-tour-goal")?.addEventListener("click", openNewGoalModal);
+  document.getElementById("sim-tour-audit")?.addEventListener("click", openSecurityAuditModal);
 
   renderEmulator();
 
-  // 3. 18-Tier Pear Gallery & Interactive Pear Lab
+  // 4. 18-Tier Pear Gallery & Interactive Pear Lab
   const galleryBox = document.getElementById("pear-gallery-grid");
   const slider = document.getElementById("lab-slider");
   const modeBtns = document.querySelectorAll(".mode-btn");
@@ -1038,6 +1528,7 @@ document.addEventListener("DOMContentLoaded", () => {
           slider.value = String(tile.dataset.tierAud);
         }
         updateLab();
+        playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
         labStage?.scrollIntoView({ behavior: "smooth", block: "center" });
       });
     });
@@ -1088,6 +1579,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (labStage && labSvg) {
     labStage.addEventListener("click", () => {
+      playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
       labSvg.classList.remove("boop");
       void labSvg.offsetWidth;
       labSvg.classList.add("boop");
@@ -1095,7 +1587,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 4. Interactive Gradients & SVG Styles Showcase (Syncs straight into Phone Emulator!)
+  // 5. Interactive Gradients & SVG Styles Showcase (Syncs straight into Phone Emulator!)
   const gradGrid = document.getElementById("gradient-showcase");
   if (gradGrid) {
     gradGrid.innerHTML = APP_GRADIENTS.map((g) => `
@@ -1116,6 +1608,7 @@ document.addEventListener("DOMContentLoaded", () => {
         emu.gradientId = card.dataset.applyGrad;
         emu.tab = "home";
         renderEmulator();
+        playStashSfx("boop", emu.sfxEnabled, emu.sfxVol);
         showEmuBanner(`Applied ${activeGradObj().name} theme inside Emulator!`);
         document.getElementById("emulator")?.scrollIntoView({ behavior: "smooth", block: "center" });
       });
@@ -1136,7 +1629,80 @@ document.addEventListener("DOMContentLoaded", () => {
     `).join("");
   }
 
-  // 5. Copy SHA-256 checksums
+  // 6. Mandatory Pre-Download Licence Agreement Gate (All APK downloads must pass this!)
+  const gateBackdrop = document.getElementById("licence-gate-modal");
+  const gateFileName = document.getElementById("gate-file-name");
+  const gateFileMeta = document.getElementById("gate-file-meta");
+  const gateCheckTerms = document.getElementById("gate-check-terms");
+  const gateCheckRevenue = document.getElementById("gate-check-revenue");
+  const gateConfirmBtn = document.getElementById("gate-confirm-btn");
+  const gateCancelBtn = document.getElementById("gate-cancel-btn");
+  const gateCloseX = document.getElementById("gate-close-x");
+  let pendingDownload = null;
+
+  function syncGateButton() {
+    if (!gateConfirmBtn) return;
+    const agreed = Boolean(gateCheckTerms?.checked && gateCheckRevenue?.checked);
+    gateConfirmBtn.disabled = !agreed;
+  }
+
+  function closeLicenceGate() {
+    gateBackdrop?.classList.remove("open");
+    pendingDownload = null;
+  }
+
+  function openLicenceGate(url, name, source, sha = "") {
+    if (!gateBackdrop || !url) return;
+    pendingDownload = { url, name, source, sha };
+    if (gateFileName) gateFileName.textContent = name || "Signed APK Download";
+    if (gateFileMeta) {
+      gateFileMeta.textContent = sha
+        ? `${source} · SHA-256: ${sha}`
+        : `${source} · Verify signing certificate inside Settings -> Security Shield after install.`;
+    }
+    if (gateCheckTerms) gateCheckTerms.checked = false;
+    if (gateCheckRevenue) gateCheckRevenue.checked = false;
+    syncGateButton();
+    gateBackdrop.classList.add("open");
+  }
+
+  gateCheckTerms?.addEventListener("change", syncGateButton);
+  gateCheckRevenue?.addEventListener("change", syncGateButton);
+  gateCancelBtn?.addEventListener("click", closeLicenceGate);
+  gateCloseX?.addEventListener("click", closeLicenceGate);
+  gateBackdrop?.addEventListener("click", (e) => {
+    if (e.target === gateBackdrop) closeLicenceGate();
+  });
+
+  gateConfirmBtn?.addEventListener("click", () => {
+    if (!pendingDownload || !(gateCheckTerms?.checked && gateCheckRevenue?.checked)) return;
+    const { url, name } = pendingDownload;
+    playStashSfx("cash", emu.sfxEnabled, emu.sfxVol);
+    const a = document.createElement("a");
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    if (name) a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    closeLicenceGate();
+  });
+
+  // Event delegation catches every [data-dl-url] button across static cards & dynamic archive rows
+  document.addEventListener("click", (e) => {
+    const trigger = e.target.closest("[data-dl-url]");
+    if (!trigger) return;
+    e.preventDefault();
+    openLicenceGate(
+      trigger.dataset.dlUrl,
+      trigger.dataset.dlName,
+      trigger.dataset.dlSource || "Official Release",
+      trigger.dataset.dlSha || ""
+    );
+  });
+
+  // 7. Copy SHA-256 checksums
   document.querySelectorAll("[data-copy]").forEach((btn) => {
     btn.addEventListener("click", async () => {
       const val = btn.dataset.copy;
@@ -1151,7 +1717,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 6. FAQ Accordion
+  // 8. FAQ Accordion
   document.querySelectorAll(".faq-q").forEach((btn) => {
     btn.addEventListener("click", () => {
       const item = btn.closest(".faq-item");
@@ -1161,7 +1727,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 7. Searchable & Filterable Release Archive (GitHub + Google Drive)
+  // 9. Searchable & Filterable Release Archive (All downloads gated by Mandatory Licence Agreement)
   const archiveList = document.getElementById("release-archive-list");
   const archiveCount = document.getElementById("archive-count");
   const searchInput = document.getElementById("version-search");
@@ -1173,7 +1739,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const query = (searchInput ? searchInput.value : "").trim().toLowerCase();
     const filtered = DRIVE_RELEASES.filter((r) => {
       if (activeEdition === "stash" && r.app !== "stash") return false;
-      if ((activeEdition === "friends" || activeEdition === "preston") && r.app !== "buckme") return false;
+      if ((activeEdition === "friends" || activeEdition === "preston") && r.app !== "legacy") return false;
       if (!query) return true;
       return r.ver.toLowerCase().includes(query) || r.note.toLowerCase().includes(query) || r.app.toLowerCase().includes(query);
     });
@@ -1191,11 +1757,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 ${badge}
                 <span class="release-size">${r.size} &middot; GitHub + Google Drive</span>
               </div>
-              <p class="release-note">${r.note}</p>
+              <p class="release-note">${escapeHtml(r.note)}</p>
             </div>
             <div class="release-actions">
-              <a class="btn-drive-sm stash" href="${r.githubUrl}" target="_blank" rel="noopener noreferrer">&#x2B07; GitHub Release APK</a>
-              <a class="btn-drive-sm" href="${driveDownloadUrl(r.driveId)}" target="_blank" rel="noopener noreferrer">&#x2B07; Google Drive Mirror</a>
+              <button type="button" class="btn-drive-sm stash" data-dl-url="${r.githubUrl}" data-dl-name="BuckinLaStash-${r.ver}.apk" data-dl-source="GitHub Release ${r.ver}" data-dl-sha="${r.sha256}">&#x1F512; GitHub Release APK</button>
+              <button type="button" class="btn-drive-sm" data-dl-url="${driveDownloadUrl(r.driveId)}" data-dl-name="BuckinLaStash-${r.ver}.apk" data-dl-source="Google Drive Mirror ${r.ver}" data-dl-sha="${r.sha256}">&#x1F512; Google Drive Mirror</button>
             </div>
           </div>
         `;
@@ -1207,21 +1773,21 @@ document.addEventListener("DOMContentLoaded", () => {
       if (showPreston) apkCount += 1;
 
       const friendsBtn = showFriends
-        ? `<a class="btn-drive-sm stash" href="${driveDownloadUrl(r.friendsId)}" target="_blank" rel="noopener noreferrer">&#x2B07; Friends Empty Save</a>`
+        ? `<button type="button" class="btn-drive-sm stash" data-dl-url="${driveDownloadUrl(r.friendsId)}" data-dl-name="BuckMe-Friends-${r.ver}-EmptySave.apk" data-dl-source="Google Drive Empty Save ${r.ver}" data-dl-sha="${r.sha256 || ""}">&#x1F512; Empty Save APK</button>`
         : "";
       const prestonBtn = showPreston
-        ? `<a class="btn-drive-sm" href="${driveDownloadUrl(r.prestonId)}" target="_blank" rel="noopener noreferrer">&#x2B07; GTA6 / Preston</a>`
+        ? `<button type="button" class="btn-drive-sm" data-dl-url="${driveDownloadUrl(r.prestonId)}" data-dl-name="BuckMe-GTA6-${r.ver}.apk" data-dl-source="Google Drive Preset ${r.ver}" data-dl-sha="${r.prestonSha || ""}">&#x1F512; Preset Archive APK</button>`
         : "";
 
       return `
         <div class="release-row">
           <div class="release-meta">
             <div class="release-top">
-              <span class="release-ver">BuckMe ${r.ver}</span>
+              <span class="release-ver">Archive Build ${r.ver}</span>
               ${badge}
               <span class="release-size">${r.size} &middot; Signed Drive APK</span>
             </div>
-            <p class="release-note">${r.note}</p>
+            <p class="release-note">${escapeHtml(r.note)}</p>
           </div>
           <div class="release-actions">
             ${friendsBtn}
@@ -1232,10 +1798,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }).join("");
 
     if (archiveCount) {
-      archiveCount.textContent = `Showing ${filtered.length} releases (${apkCount} download links)`;
+      archiveCount.textContent = `Showing ${filtered.length} releases (${apkCount} licence-gated downloads)`;
     }
     if (filtered.length === 0) {
-      archiveList.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;padding:12px 4px;">No versions matched "${query.replace(/[<>&"]/g, "")}".</p>`;
+      archiveList.innerHTML = `<p style="color:var(--muted);font-size:0.9rem;padding:12px 4px;">No versions matched "${escapeHtml(query)}".</p>`;
     }
   }
 

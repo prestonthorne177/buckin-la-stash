@@ -1,21 +1,45 @@
-MIT License
-
+Buckin La Stash Public Source & Commercial Revenue-Share Licence (v1.0)
 Copyright (c) 2026 Preston (Buckin La Stash)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Official Repository: https://github.com/prestonthorne177/buckin-la-stash
+Official Site:       https://prestonthorne177.github.io/buckin-la-stash/
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. FREE PERSONAL, EDUCATIONAL & NON-COMMERCIAL USE
+Permission is hereby granted, free of charge, to any individual to download,
+install, run, study, inspect, modify, and self-host non-commercial copies of
+this software, website, emulator, artwork, and documentation ("Buckin La Stash")
+strictly for personal, non-commercial, and educational use, subject to the
+conditions below.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+2. COMMERCIAL MONETIZATION & REVENUE-SHARE CLAUSE (30% TO 50% CUT)
+If any person, developer, team, studio, or company copies, forks, clones,
+rebrands, wraps, embeds, redistributes, or builds derivative works from Buckin
+La Stash — including its Android application code, vault/goal/undo algorithms,
+Living Pear sprites, interactive Phone Emulator, or web portal — and begins
+monetizing or making money off it in any form (including paid app sales, in-app
+purchases, subscriptions, advertisements, sponsorships, client work, commercial
+bundles, SaaS/hosted services, or paid reskins):
+
+  (a) Prior written licensing approval from Preston (the Author / Licensor) is
+      required before commercial launch or monetization.
+  (b) Preston is entitled to claim up to a THIRTY PERCENT (30%) TO FIFTY
+      PERCENT (50%) SHARE OF GROSS COMMERCIAL REVENUE generated from any copied,
+      forked, rebranded, or derivative commercial product (30% standard
+      commercial revenue-share tier for substantially modified derivative works;
+      up to 50% revenue-share tier for direct clones, reskins, rebrands, or
+      commercial entities distributing Buckin La Stash as their own product).
+  (c) Revenue accounting statements and remittances are payable quarterly unless
+      otherwise agreed in writing by Preston.
+
+3. MANDATORY ATTRIBUTION & PRESERVATION OF NOTICES
+All copies, forks, and permitted distributions must preserve this full Licence
+notice, the copyright header above, and clear credit to Preston / Buckin La Stash.
+Original third-party AndroidX, Kotlin, and Apache-2.0 open-source library notices
+remain governed by their respective upstream licences.
+
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.

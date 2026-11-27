@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Buckin La Stash v2.0.0 — Official Android Vault, Emulator, Guide &amp; Downloads</title>
-  <meta name="description" content="Official Obsidian Black &amp; Emerald Green portal for Buckin La Stash v2.0.0 — 100% offline Android cash vault, interactive Phone Emulator, 18-tier Living Pear gallery, algorithm specs, licences, and signed Google Drive + GitHub APK releases." />
+  <title>Buckin La Stash v2.0.0 — Official Android Vault, Phone Emulator &amp; Downloads</title>
+  <meta name="description" content="Official Obsidian Black &amp; Emerald Green portal for Buckin La Stash v2.0.0 — 100% offline Android cash vault, flagship interactive Phone Emulator, 18-tier Living Pear gallery, algorithm specs, Commercial Revenue-Share Licence (30%–50%), and gated signed APK downloads." />
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>
@@ -51,25 +51,25 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <span class="pill">Official Release &middot; Buckin La Stash v2.0.0 &middot; Obsidian Emerald</span>
+            <span class="pill">Sole Official Site &middot; Buckin La Stash v2.0.0 &middot; Obsidian Emerald</span>
             <h1>
               Your cash stays private.<br />
               <span class="gradient-text">Every cent and every Pear adds up.</span>
             </h1>
             <p class="hero-sub">
-              <strong>Buckin La Stash</strong> is a self-contained Android personal treasury built with Jetpack Compose and hardware-backed AES-256-GCM storage. Track spendable checking cash, isolate locked savings goals, run deterministic integer-cents undo math, evolve your Living Pear mascot across 18 unlockable tiers and 20 scenic worlds, and query Buckin Stash Advisor directly against your live balance — without ever connecting a bank account or leaking telemetry to a cloud backend.
+              <strong>Buckin La Stash</strong> is now the single official open-source web portal and flagship Android release (superseding prior online BuckMe web mirrors). Built with native Jetpack Compose and hardware-backed AES-256-GCM encryption, it tracks spendable checking cash, isolates locked savings goals, enforces deterministic integer-cents undo math, evolves your Living Pear across 18 tiers and 20 scenic worlds, and powers Buckin Stash Advisor directly on your device with zero cloud servers.
             </p>
             <div class="hero-ctas">
-              <a class="btn btn-emerald" href="#emulator">Try Live Phone Emulator</a>
+              <a class="btn btn-emerald" href="#emulator">Launch Flagship Emulator</a>
               <a class="btn btn-primary" href="#downloads">Download v2.0.0 APK</a>
-              <a class="btn btn-secondary" href="#how-to-use">Read Complete Walkthrough</a>
-              <a class="btn btn-secondary" href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">Public GitHub Repo</a>
+              <a class="btn btn-secondary" href="#how-to-use">Read Visual Guide</a>
+              <a class="btn btn-secondary" href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">Official GitHub Repo</a>
             </div>
             <div class="hero-meta">
               <span>&check; Hardware AES-256-GCM Storage</span>
               <span>&check; Symmetric Delta Undo Engine</span>
-              <span>&check; Real Signed Android APKs</span>
-              <span>&check; GitHub + Google Drive Mirrors</span>
+              <span>&check; Biometric Lock &amp; Level-Up Cutscenes</span>
+              <span>&check; 30%&ndash;50% Commercial Revenue-Share Licence</span>
             </div>
           </div>
 
@@ -124,25 +124,29 @@
       </div>
     </section>
 
-    <!-- Full Interactive Android Phone Emulator -->
+    <!-- Flagship Interactive Android Phone Emulator -->
     <section id="emulator">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Interactive Live Simulator</span>
-          <h2>Test Buckin La Stash Inside Your Browser</h2>
+          <span class="pill">Flagship Interactive Android Simulator</span>
+          <h2>Experience Every Feature Live Inside the Phone</h2>
           <p>
-            This browser emulator implements the real <code>StashAlgorithmEngine</code> vault mathematics, 6-tab navigation bar, Tap-Card overview popup, Distance-to-Completion Goal Pears, symmetric transaction reversal, and local <strong>Buckin Stash Advisor</strong> engine. Tap around inside the phone or trigger the <code>$168.12 - $92.00</code> proof test on the right.
+            Interact with the full hardware-modeled Obsidian-Emerald Android emulator: press the <strong>side Power button</strong> to engage the Biometric Fingerprint Lock Screen, adjust <strong>Volume + / -</strong> to test real Web Audio chimes, open full <strong>+ Add Cash</strong> &amp; <strong>- Log Spend</strong> dialogs (with live Goal-Overflow alerts), create custom <strong>Distance Goals</strong>, view the dynamic <strong>SVG Spending Donut</strong>, inspect <strong>Wishlist 48h timers</strong>, trigger animated <strong>Pear Level-Up Confetti Cutscenes</strong>, and run the <strong>8-Point Security Shield Audit</strong>.
           </p>
         </div>
 
         <div class="emulator-grid">
-          <!-- Phone Frame -->
+          <!-- Hardware Phone Frame -->
           <div class="emu-chassis">
+            <button id="emu-hw-vol-up" class="emu-hw-vol-up" type="button" title="Hardware Volume Up (SFX +)"></button>
+            <button id="emu-hw-vol-dn" class="emu-hw-vol-dn" type="button" title="Hardware Volume Down (SFX -)"></button>
+            <button id="emu-hw-power" class="emu-hw-power" type="button" title="Hardware Power / Lock Vault Screen"></button>
+
             <div class="emu-bezel">
               <div class="emu-statusbar">
                 <span>21:00</span>
                 <span class="emu-camera-dot" aria-hidden="true"></span>
-                <span>100% &bull; OFFLINE VAULT</span>
+                <span>100% &bull; VAULT</span>
               </div>
 
               <div class="emu-appbar">
@@ -150,7 +154,10 @@
                   <img src="assets/logo-stash.svg" alt="" />
                   <span>Buckin La Stash</span>
                 </div>
-                <button id="emu-currency-btn" class="emu-pill-btn" type="button" title="Toggle AUD / THB currency">AUD</button>
+                <div style="display:flex;gap:5px;align-items:center;">
+                  <button id="emu-sfx-btn" class="emu-pill-btn" type="button" title="Mute or unmute Web Audio SFX">SFX ON</button>
+                  <button id="emu-currency-btn" class="emu-pill-btn" type="button" title="Toggle AUD / THB currency">AUD</button>
+                </div>
               </div>
 
               <div id="emu-banner" class="emu-banner" role="status" aria-live="polite">
@@ -180,7 +187,11 @@
                 </button>
               </nav>
 
-              <!-- In-Phone Modal Dialog (Tap Card Breakdown) -->
+              <div class="emu-gesture-bar" aria-hidden="true">
+                <span class="emu-gesture-pill"></span>
+              </div>
+
+              <!-- In-Phone Modal Dialog (Tap Card, Cash In, Log Spend, New Goal, Audit) -->
               <div id="emu-modal" class="emu-modal" role="dialog" aria-modal="true" aria-labelledby="emu-modal-title">
                 <div class="emu-modal-card">
                   <div class="emu-modal-head">
@@ -189,16 +200,41 @@
                   <div id="emu-modal-body" class="emu-modal-body"></div>
                 </div>
               </div>
+
+              <!-- In-Phone Biometric Lock Screen -->
+              <div id="emu-lockscreen" class="emu-lockscreen" aria-label="Biometric Vault Lock Screen">
+                <img src="assets/logo-stash.svg" width="48" height="48" alt="Buckin La Stash" />
+                <div style="font-size:1.15rem;font-weight:900;color:#ecfdf5;">Vault Sealed (AES-256-GCM)</div>
+                <p style="font-size:0.78rem;color:#93bba7;max-width:250px;">
+                  Hardware Keystore lock is active. Tap the emerald fingerprint sensor below to authenticate back into Buckin La Stash.
+                </p>
+                <button id="emu-unlock-btn" class="emu-fp-btn" type="button" aria-label="Unlock with Biometric Fingerprint">
+                  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4"/>
+                  </svg>
+                </button>
+                <span style="font-size:0.7rem;color:#4ade80;font-weight:800;">TAP SENSOR TO UNLOCK VAULT</span>
+              </div>
+
+              <!-- In-Phone Animated Pear Level-Up Confetti Cutscene -->
+              <div id="emu-cutscene" class="emu-cutscene" aria-label="Pear Level-Up Celebration Cutscene">
+                <div id="emu-confetti-layer" class="emu-confetti-layer"></div>
+                <span class="pill" style="z-index:2;background:rgba(250,204,21,0.2);border-color:#facc15;color:#fef08a;">LEVEL UP CELEBRATION</span>
+                <h3 id="emu-cutscene-title" style="z-index:2;font-size:1.15rem;font-weight:900;color:#fff;">WALLET PEAR RANK UP!</h3>
+                <div id="emu-cutscene-svg" class="pear-svg-wrap" style="z-index:2;"></div>
+                <p id="emu-cutscene-sub" style="z-index:2;font-size:0.8rem;color:#d1fae5;max-width:260px;"></p>
+                <button id="emu-cutscene-close" class="btn btn-emerald btn-sm" type="button" style="z-index:2;margin-top:6px;">Collect New Tier</button>
+              </div>
             </div>
           </div>
 
-          <!-- Emulator Control Deck & Telemetry -->
+          <!-- Emulator Control Deck, Guided Demo & Telemetry -->
           <div class="emu-sidebar">
             <div class="control-card">
               <span class="pill" style="width: fit-content;">1. Load Preset Save Scenario</span>
               <h3>Compare Empty Save, $92 Bug Proof, Rich &amp; Legend Tiers</h3>
               <p style="font-size: 0.9rem; color: var(--muted);">
-                Load any starter dataset below to observe how the Main Wallet Pear, individual Goal Pears, split Checking percentages, and undo ledger behave under real spending pressure. Notice especially the <strong>Overspend &amp; Undo Proof</strong> preset starting at <code>$168.12</code> ($76.00 Checking + $92.12 across Goals).
+                Load any starter dataset below to inspect Checking liquidity, individual Goal Pears, Wishlist impulse cooldowns, Loans, and category Donut breakdowns. Especially test the <strong>$168.12 - $92 Undo Proof</strong> preset to watch goal-overflow math in action.
               </p>
               <div class="preset-grid">
                 <button type="button" class="preset-btn active" data-preset="overspend">
@@ -211,7 +247,7 @@
                 </button>
                 <button type="button" class="preset-btn" data-preset="rich">
                   <strong>Rich Pear ($580.00)</strong><br />
-                  <span style="font-size:0.74rem;color:var(--muted);">Gradients + SVG packs unlocked</span>
+                  <span style="font-size:0.74rem;color:var(--muted);">Multi-spend Donut + Wishlist active</span>
                 </button>
                 <button type="button" class="preset-btn" data-preset="legend">
                   <strong>Vault Legend ($5,250+)</strong><br />
@@ -221,16 +257,20 @@
             </div>
 
             <div class="control-card">
-              <span class="pill" style="width: fit-content;">2. Trigger Real Vault Transactions</span>
-              <h3>Stress-Test Checking Overflow &amp; Symmetric Undo</h3>
+              <span class="pill" style="width: fit-content;">2. Guided Interactive Phone Tour &amp; Cashflow</span>
+              <h3>Trigger Real Dialogs, Cutscenes, Lock Screen &amp; Undo</h3>
               <p style="font-size: 0.9rem; color: var(--muted);">
-                On the <code>$168.12</code> preset, tap <strong>Log -$92.00</strong> and watch Checking drop to <code>$0.00</code> while Goals absorb the remaining <code>-$16.00</code> proportionally (<code>total = $76.12</code>). Now tap <strong>Undo Last Tx</strong>: instead of blindly adding $92 back to Checking and inflating the total to <code>$260.12</code>, Buckin La Stash reverses the exact integer-cent deltas cleanly back to <code>$168.12</code>.
+                Run any shortcut below (or press the green hardware Volume / Power buttons along the right edge of the phone chassis) to hear real synthesized app SFX, lock/unlock biometrics, trigger Pear rank-up confetti, or prove zero-drift reversal on <code>$168.12 - $92.00</code>.
               </p>
               <div class="emu-btn-row">
                 <button type="button" class="btn btn-emerald btn-sm" id="sim-add-100">+ Deposit $100 Cash</button>
                 <button type="button" class="btn btn-secondary btn-sm" id="sim-spend-92" style="border-color: rgba(251,113,133,0.45); color:#fecdd3;">- Log $92.00 Spend</button>
                 <button type="button" class="btn btn-primary btn-sm" id="sim-payday">Run Fortnight Payday</button>
                 <button type="button" class="btn btn-secondary btn-sm" id="sim-undo">Undo Last Transaction</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="sim-tour-levelup">Trigger Pear Cutscene</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="sim-tour-lock">Test Biometric Lock</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="sim-tour-goal">+ Create Custom Goal</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="sim-tour-audit">Run Security Shield</button>
               </div>
             </div>
 
@@ -312,12 +352,12 @@
                 Opening <strong>Buckin La Stash</strong> lands directly on your Home Dashboard, engineered around a deliberate visual hierarchy: your combined <strong>Checking + Locked Goals</strong> total sits largest at the top of the shimmering hero card so you know your full liquid power in half a second, while your spendable Pocket cash and Goal vault slice appear cleanly in the subtitle row underneath.
               </p>
               <p>
-                Tapping anywhere on the Global Card launches the redesigned <strong>Tap Card Overview</strong> dialog. Rather than burying quick actions behind three settings menus, the card popup gives immediate access to your liquidity split, current Investment vault total, active Pear rank badge, one-tap Payday simulation, and instant transfer controls. Because the card obeys Android dark-mode contrast rules and inherits any unlocked App Gradient or SVG Style Pack, your wallet looks distinct from standard purple builds right from your first dollar saved.
+                Tapping anywhere on the Global Card launches the redesigned <strong>Tap Card Overview</strong> dialog. Rather than burying quick actions behind three settings menus, the card popup gives immediate access to your liquidity split, current Investment vault total, active Pear rank badge, one-tap Payday simulation, and instant transfer controls. Because the card obeys Android dark-mode contrast rules and inherits any unlocked App Gradient or SVG Style Pack, your wallet looks distinct in deep emerald black right from your first dollar saved.
               </p>
               <ul class="guide-points">
                 <li>Use the top header currency toggle at any time to switch every card and ledger row between AUD and live-cached THB rates.</li>
-                <li>Pin up to multiple concurrent Savings Goals below the Home Pear and designate any goal as the primary recipient for automated payday splits.</li>
-                <li>Empty Save builds start at zero dollars cleanly with the 4-step Setup Wizard so friends never inherit sample transactions.</li>
+                <li>Pin multiple concurrent Savings Goals below the Home Pear and designate any goal as the primary recipient for automated payday splits.</li>
+                <li>Public builds start cleanly at zero dollars with the 4-step Setup Wizard so every user creates their own private save.</li>
               </ul>
             </div>
           </article>
@@ -328,7 +368,7 @@
               <div class="annotated-screen" aria-label="Annotated Transactions Ledger diagram">
                 <div class="ann-header">
                   <span>TRANSACTIONS LEDGER</span>
-                  <span>TAB 4 OF 6</span>
+                  <span>TAB 2 OF 6</span>
                 </div>
                 <div class="ann-card">
                   <span class="callout-pin">1</span>
@@ -364,7 +404,7 @@
                 </div>
               </div>
               <ol class="callout-legend">
-                <li><span class="callout-pin">1</span><span>Inspect total inflows vs outflows and donut category shares.</span></li>
+                <li><span class="callout-pin">1</span><span>Inspect total inflows vs outflows and live SVG category Donut shares.</span></li>
                 <li><span class="callout-pin">2</span><span>Hardened <code>parseCleanAmount</code> blocks malformed input strings.</span></li>
                 <li><span class="callout-pin">3</span><span>Attach receipt text or camera snapshots without blocking quick logs.</span></li>
                 <li><span class="callout-pin">4</span><span>Tap or swipe-undo any entry to restore exact Checking &amp; Goal cents.</span></li>
@@ -630,7 +670,7 @@
               <ol class="callout-legend">
                 <li><span class="callout-pin">1</span><span>Cert SHA-256 <code>0c23e65c...e108a208</code> pinned inside <code>StashIntegrityShield</code>.</span></li>
                 <li><span class="callout-pin">2</span><span>Optional screenshot blocker &amp; tapjacking guard built in.</span></li>
-                <li><span class="callout-pin">3</span><span>Public Stash edition disables background polling alarms completely.</span></li>
+                <li><span class="callout-pin">3</span><span>Manual-only updates ensure zero background polling alarms.</span></li>
                 <li><span class="callout-pin">4</span><span>Move devices safely via signed JSON vault backups or CSV export.</span></li>
               </ol>
             </div>
@@ -785,10 +825,10 @@ else level = 1 + round(ratio * 16) // Smooth walk Lv.1..Lv.17</pre>
             <span class="pill" style="width:fit-content;">04 &middot; Clean Parsing &amp; Payday Reconciliation</span>
             <h3>Currency Sanitization &amp; Non-Double-Counting Sync</h3>
             <p>
-              User inputs flow through <code>parseCleanAmount</code>, stripping currency glyphs (<code>$</code>, <code>฿</code>), spaces, commas, and rejecting non-positive entries before any dialog commits. Meanwhile, external payday sync reconciles Checking, Goals, and Invest buckets from delta differences against your prior snapshot rather than blindly stacking deposits twice.
+              User inputs flow through <code>parseCleanAmount</code>, stripping currency glyphs (<code>$</code>, <code>&#x0E3F;</code>), spaces, commas, and rejecting non-positive entries before any dialog commits. Meanwhile, external payday sync reconciles Checking, Goals, and Invest buckets from delta differences against your prior snapshot rather than blindly stacking deposits twice.
             </p>
-            <pre class="formula-box">// Clean currency normalization (hardened across v11 &amp; Stash v2.0):
-clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
+            <pre class="formula-box">// Clean currency normalization (hardened across Stash v2.0.0):
+clean = raw.replace("[,$\\s\u0E3F]", "").replace("[^0-9.-]", "")
 // Strictly rejects &lt;= 0.0, NaN, Infinite, or multiple decimal points
 // Fortnight Sync sets Checking + Goals + Invest atomically per message</pre>
           </article>
@@ -796,14 +836,14 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
       </div>
     </section>
 
-    <!-- Downloads & Google Drive + GitHub Archive -->
+    <!-- Downloads & Google Drive + GitHub Archive (Mandatory Licence Agreement Required) -->
     <section id="downloads">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Signed Releases &middot; GitHub &amp; Google Drive</span>
-          <h2>Download Signed Android APKs</h2>
+          <span class="pill">Licence-Gated Signed APKs &middot; GitHub &amp; Google Drive</span>
+          <h2>Download Signed Android Releases</h2>
           <p>
-            Install <strong>Buckin La Stash v2.0.0</strong> for the standalone Obsidian Black &amp; Emerald Green app with its own package ID (<code>com.buckinlastash.app</code>) and manual GitHub updates — or install alongside <strong>BuckMe v11.0.0</strong> (<code>com.buckme.pocket</code>) from Google Drive below.
+            Every APK download below is protected by our <strong>Mandatory Licence Agreement Gate</strong>. Before downloading <strong>Buckin La Stash v2.0.0</strong> or any Google Drive archive build, you must review and agree to the <em>Buckin La Stash Public Source &amp; Commercial Revenue-Share Licence (v1.0)</em> — including the <strong>30% to 50% commercial revenue-share cut</strong> if copied and monetized.
           </p>
         </div>
 
@@ -812,7 +852,7 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
           <div class="dl-card featured">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
               <span class="pill" style="background:rgba(16,185,129,0.24);border-color:var(--neon);color:#ecfdf5;">
-                Official Public Release &middot; Newest
+                Official Flagship Release &middot; v2.0.0
               </span>
               <span style="font-size:0.78rem;color:#a7f3d0;font-weight:700;">1.80 MB &middot; 1,889,365 B</span>
             </div>
@@ -824,50 +864,54 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
               <span class="hash-text">SHA256: 8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011</span>
               <button type="button" class="copy-btn" data-copy="8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011">Copy</button>
             </div>
-            <a class="btn btn-emerald" href="https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.0.0/BuckinLaStash-v2.0.apk" target="_blank" rel="noopener noreferrer">
-              Download via GitHub Release
-            </a>
-            <a class="btn btn-secondary btn-sm" href="https://drive.google.com/uc?export=download&amp;id=1fGnbr81evfrvKcifmgGzPiUtMPcg1Mip" target="_blank" rel="noopener noreferrer">
-              Download Google Drive Mirror
-            </a>
+            <button type="button" class="btn btn-emerald" data-dl-url="https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.0.0/BuckinLaStash-v2.0.apk" data-dl-name="BuckinLaStash-v2.0.apk" data-dl-source="GitHub Release v2.0.0" data-dl-sha="8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011">
+              &#x1F512; Agree &amp; Download (GitHub Release)
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" data-dl-url="https://drive.google.com/uc?export=download&amp;id=1fGnbr81evfrvKcifmgGzPiUtMPcg1Mip" data-dl-name="BuckinLaStash-v2.0.apk" data-dl-source="Google Drive Mirror v2.0.0" data-dl-sha="8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011">
+              &#x1F512; Agree &amp; Download (Google Drive Mirror)
+            </button>
           </div>
 
-          <!-- BuckMe Friends v11.0 -->
+          <!-- Binary & Manifest Verification -->
           <div class="dl-card">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-              <span class="pill">BuckMe Friends &middot; Empty Save</span>
-              <span style="font-size:0.78rem;color:var(--muted);font-weight:700;">1.80 MB &middot; 1,889,356 B</span>
+              <span class="pill">Release Manifest &amp; Cert Pin</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:700;">versionCode 2</span>
             </div>
-            <h3 style="font-size:1.3rem;font-weight:900;">BuckMe Friends v11.0.0</h3>
+            <h3 style="font-size:1.3rem;font-weight:900;">OTA Manifest &amp; Integrity Guide</h3>
             <p style="font-size:0.9rem;color:var(--muted);">
-              Classic BuckMe sibling build starting at <code>$0.00</code> for friends. Includes Drive OTA support (<code>com.buckme.pocket</code>, cert <code>72f60d87...64100923</code>).
+              Inspect the exact JSON release metadata hosted alongside v2.0.0 on GitHub Releases (<code>packageName: com.buckinlastash.app</code>, signer cert <code>0c23e65c...e108a208</code>).
             </p>
-            <div class="hash-box" title="BuckMe-Friends-v11.0-EmptySave.apk SHA-256">
+            <div class="hash-box" title="Stash Signing Cert SHA-256">
+              <span class="hash-text">CERT: 0c23e65c75a9083e26cd872fd726a63d3a4b525eea9f88482680e0a6e108a208</span>
+              <button type="button" class="copy-btn" data-copy="0c23e65c75a9083e26cd872fd726a63d3a4b525eea9f88482680e0a6e108a208">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.0.0/update-manifest.json" target="_blank" rel="noopener noreferrer">
+              View update-manifest.json
+            </a>
+            <a class="btn btn-secondary btn-sm" href="#licences">Review Commercial Licence Terms</a>
+          </div>
+
+          <!-- Legacy Drive Builds Archive Card -->
+          <div class="dl-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill">Legacy Archive &middot; Drive Vault</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:700;">1.80 MB &middot; Build 57</span>
+            </div>
+            <h3 style="font-size:1.3rem;font-weight:900;">Historical Empty Save v11.0</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">
+              Legacy sibling archive stored in Google Drive (<code>com.buckme.pocket</code>) preserved for users upgrading earlier historical installs.
+            </p>
+            <div class="hash-box" title="Legacy Empty Save v11.0 SHA-256">
               <span class="hash-text">SHA256: 8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b</span>
               <button type="button" class="copy-btn" data-copy="8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b">Copy</button>
             </div>
-            <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&amp;id=1Jn-IDtzrTmnBOFcAUSSTALSYwGQIYC3T" target="_blank" rel="noopener noreferrer">
-              Download Friends v11.0 APK
-            </a>
-          </div>
-
-          <!-- BuckMe GTA6 v11.0 -->
-          <div class="dl-card">
-            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-              <span class="pill">BuckMe GTA6 &middot; Build 57</span>
-              <span style="font-size:0.78rem;color:var(--muted);font-weight:700;">1.82 MB &middot; 1,905,740 B</span>
-            </div>
-            <h3 style="font-size:1.3rem;font-weight:900;">BuckMe GTA6 v11.0.0</h3>
-            <p style="font-size:0.9rem;color:var(--muted);">
-              Mainline Drive-manifest edition (<code>versionCode 57</code>). Full clean input validation, 29/29 unit tests green, zero warnings.
-            </p>
-            <div class="hash-box" title="BuckMe-GTA6-v11.0.apk SHA-256">
-              <span class="hash-text">SHA256: 88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c</span>
-              <button type="button" class="copy-btn" data-copy="88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c">Copy</button>
-            </div>
-            <a class="btn btn-secondary" href="https://drive.google.com/uc?export=download&amp;id=1KU-2cY96HtBQdgJxR8UzaTMYpx-oD6wc" target="_blank" rel="noopener noreferrer">
-              Download GTA6 v11.0 APK
-            </a>
+            <button type="button" class="btn btn-secondary" data-dl-url="https://drive.google.com/uc?export=download&amp;id=1Jn-IDtzrTmnBOFcAUSSTALSYwGQIYC3T" data-dl-name="BuckMe-Friends-v11.0-EmptySave.apk" data-dl-source="Google Drive Legacy Empty Save v11.0" data-dl-sha="8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b">
+              &#x1F512; Agree &amp; Download Legacy Empty Save
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" data-dl-url="https://drive.google.com/uc?export=download&amp;id=1KU-2cY96HtBQdgJxR8UzaTMYpx-oD6wc" data-dl-name="BuckMe-GTA6-v11.0.apk" data-dl-source="Google Drive Legacy Preset v11.0" data-dl-sha="88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c">
+              &#x1F512; Agree &amp; Download Legacy Preset v11.0
+            </button>
           </div>
         </div>
 
@@ -875,8 +919,8 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
         <div id="versions" class="archive-panel">
           <div class="archive-head">
             <div>
-              <span class="pill">Complete Archive &middot; Direct Links</span>
-              <h3 style="margin-top: 10px; font-size: 1.35rem; font-weight: 900;">All Versions (Stash v2.0.0 + Drive v11.0 &rarr; v9.5)</h3>
+              <span class="pill">Complete Archive &middot; Licence Agreement Enforced</span>
+              <h3 style="margin-top: 10px; font-size: 1.35rem; font-weight: 900;">All Versions (Buckin La Stash v2.0.0 + Google Drive Archive v11.0 &rarr; v9.5)</h3>
             </div>
             <p id="archive-count" style="font-size: 0.84rem; font-weight: 700; color: var(--mint);">
               Showing 14 releases
@@ -885,10 +929,10 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
 
           <div class="archive-toolbar">
             <div class="archive-filters" role="group" aria-label="Filter APK editions">
-              <button type="button" class="filter-btn active" data-edition="all">All Editions</button>
+              <button type="button" class="filter-btn active" data-edition="all">All Releases</button>
               <button type="button" class="filter-btn" data-edition="stash">Buckin La Stash</button>
-              <button type="button" class="filter-btn" data-edition="friends">Friends Empty Save</button>
-              <button type="button" class="filter-btn" data-edition="preston">GTA6 / Preston</button>
+              <button type="button" class="filter-btn" data-edition="friends">Archive Empty Save</button>
+              <button type="button" class="filter-btn" data-edition="preston">Archive Preset</button>
             </div>
             <input id="version-search" class="archive-search" type="search" placeholder="Search version or changelog (e.g. v2.0, v10.9, advisor)..." aria-label="Search release versions" />
           </div>
@@ -897,12 +941,11 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
 
           <div class="drive-footer-bar">
             <span style="font-size: 0.82rem; color: var(--muted);">
-              Hosted in Google Drive folder <code>Buck_me.version</code> (<code>anyoneWithLink</code> reader) and GitHub Releases.
+              Hosted via GitHub Releases &amp; Google Drive folder <code>Buck_me.version</code> (<code>anyoneWithLink</code> reader).
             </span>
             <div style="display: flex; flex-wrap: wrap; gap: 8px;">
               <a class="btn-drive-sm stash" href="https://github.com/prestonthorne177/buckin-la-stash/releases" target="_blank" rel="noopener noreferrer">GitHub Stash Releases</a>
               <a class="btn-drive-sm" href="https://drive.google.com/drive/folders/1YyTissXht6n_EVvt2-Uo7WfznMTp6Oo0" target="_blank" rel="noopener noreferrer">Open Google Drive Folder</a>
-              <a class="btn-drive-sm" href="https://drive.google.com/uc?export=download&amp;id=13lp9wA3EKBZbQzzxVZvffkTYwyxJSPv-" target="_blank" rel="noopener noreferrer">OTA update-manifest.json</a>
               <a class="btn-drive-sm" href="https://drive.google.com/file/d/1eqvdottJailbO2XRaPKLUZZoZuVEvecD/view" target="_blank" rel="noopener noreferrer">Read README-Friends.md</a>
             </div>
           </div>
@@ -910,17 +953,17 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
 
         <div class="steps-strip">
           <div class="step-box">
-            <span class="step-num">Step 1 &middot; Download APK</span>
-            <h4 style="margin: 6px 0 4px;">Pick Stash v2.0.0 or Friends v11.0</h4>
+            <span class="step-num">Step 1 &middot; Agree to Licence</span>
+            <h4 style="margin: 6px 0 4px;">Review &amp; Accept Terms</h4>
             <p style="font-size: 0.85rem; color: var(--muted);">
-              Tap the <strong>Buckin La Stash v2.0.0</strong> button for the latest black-and-emerald standalone edition. Both apps install cleanly side by side.
+              Clicking any APK button opens the mandatory agreement modal covering personal use and the 30%&ndash;50% commercial revenue-share clause.
             </p>
           </div>
           <div class="step-box">
             <span class="step-num">Step 2 &middot; Android Install</span>
             <h4 style="margin: 6px 0 4px;">Approve Sideload Prompt</h4>
             <p style="font-size: 0.85rem; color: var(--muted);">
-              Open the downloaded <code>.apk</code> from your browser or Files app and grant your system installer permission. Supports Android 8.0 through Android 16.
+              Open <code>BuckinLaStash-v2.0.apk</code> from your browser or Files app and grant your installer permission. Supports Android 8.0 through Android 16.
             </p>
           </div>
           <div class="step-box">
@@ -941,7 +984,7 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
           <span class="pill">About Buckin La Stash &middot; Architecture &amp; Philosophy</span>
           <h2>Why Buckin La Stash Exists</h2>
           <p>
-            Modern finance tools almost always demand bank credentials, push monthly subscription paywalls, harvest spending telemetry for credit ads, or leave goals and pocket money tangled together so one careless purchase quietly breaks savings plans. <strong>Buckin La Stash</strong> strips away all external dependencies and keeps every number deterministic, auditable, and strictly on your device.
+            Modern finance tools almost always demand bank credentials, push monthly subscription paywalls, harvest spending telemetry for credit ads, or leave goals and pocket money tangled together so one careless purchase quietly breaks savings plans. <strong>Buckin La Stash</strong> replaces prior prototypes as the consolidated, self-contained personal treasury kept deterministic, auditable, and strictly on your device.
           </p>
         </div>
 
@@ -953,15 +996,15 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
             </p>
           </article>
           <article class="about-card">
-            <h3>Isolated Multi-Vault Design</h3>
+            <h3>Isolated Obsidian Vault</h3>
             <p>
-              <code>com.buckinlastash.app</code> ships with its own package namespace, emerald Green B emblem, standalone keystore signature, and clean empty starter save so users can test updates alongside BuckMe builds effortlessly.
+              <code>com.buckinlastash.app</code> ships with its own package namespace, emerald Green B emblem, standalone keystore signature, and clean empty starter save so users maintain clear personal boundaries.
             </p>
           </article>
           <article class="about-card">
             <h3>Honest Privacy Scope</h3>
             <p>
-              Zero backend servers operate anywhere for this app. Network requests occur strictly when you manually check GitHub Releases for signed APK updates, refresh daily FX rates, or optionally invoke a BYOK AI endpoint in BuckAdvisor.
+              Zero backend servers operate anywhere for this app. Network requests occur strictly when you manually check GitHub Releases for signed APK updates, refresh daily FX rates, or optionally invoke a BYOK AI endpoint in Buckin Stash Advisor.
             </p>
           </article>
         </div>
@@ -1001,34 +1044,40 @@ clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
       </div>
     </section>
 
-    <!-- Full Licences, Privacy & Checksum Verification Section -->
+    <!-- Full Licences, Commercial Revenue-Share Clause (30%-50%), & Binary Attestation -->
     <section id="licences">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Open-Source Licences &amp; Binary Attestation</span>
-          <h2>Licences, Dependencies &amp; Signing Verification</h2>
+          <span class="pill">Commercial Revenue-Share &amp; Open Source Terms</span>
+          <h2>Licences, Commercial 30%&ndash;50% Cut &amp; Attestation</h2>
           <p>
-            Full transparency on open-source licensing, upstream Android Jetpack libraries compiled inside the APK, and exact command-line checks anyone can run to verify APK authenticity before sideloading.
+            Free for personal, educational, and non-commercial use. Any person, team, or entity that copies, forks, or rebrands Buckin La Stash to make money off it is subject to the mandatory Commercial Revenue-Share clause below and must agree before downloading any APK.
           </p>
         </div>
 
         <div class="licence-grid">
           <div class="licence-box">
-            <span class="pill" style="width:fit-content;">MIT License &middot; Web Hub &amp; Assets</span>
-            <h3>Open-Source Software Licence</h3>
+            <span class="pill" style="width:fit-content;background:rgba(250,204,21,0.14);border-color:rgba(250,204,21,0.45);color:#fef08a;">
+              Buckin La Stash Licence v1.0 &middot; 30%&ndash;50% Commercial Cut
+            </span>
+            <h3>Public Source &amp; Commercial Revenue-Share Licence</h3>
             <p style="font-size:0.9rem;color:var(--muted);">
-              This official website portal, Phone Emulator JavaScript engine, exported vector SVGs, and documentation are released under the permissive <strong>MIT License</strong> (<code>Copyright &copy; 2026 Preston / Buckin La Stash</code>). Permission is granted free of charge to copy, modify, publish, distribute, or host forks openly provided copyright and licence notices remain intact.
+              <strong>1. Free Personal Use:</strong> Downloading, installing, studying, and self-hosting unmodified or personal forks without revenue generation is completely free.<br /><br />
+              <strong>2. Commercial Revenue-Share Clause (30% to 50% Cut):</strong> If you copy, fork, clone, rebrand, or build derivative works from Buckin La Stash (application, algorithms, Living Pear art, interactive emulator, or web hub) and begin making money off it (sales, subscriptions, ads, IAP, commercial bundles, or SaaS), Preston (Author / Licensor) is entitled to claim <strong>up to a 30% to 50% cut of gross commercial revenue</strong> (30% standard derivative tier; up to 50% for direct clones/rebrands), subject to prior written licensing agreement.
             </p>
-            <pre class="formula-box">MIT License — Copyright (c) 2026 Preston (Buckin La Stash)
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.</pre>
+            <pre class="formula-box">Buckin La Stash Public Source &amp; Commercial Revenue-Share Licence (v1.0)
+Copyright (c) 2026 Preston (Buckin La Stash)
+
+- Personal / Non-Commercial Use: Free with attribution intact.
+- Commercial Monetization / Copying to Make Money:
+  Author (Preston) may claim up to a 30% to 50% share of gross commercial revenue.
+  Written commercial clearance required prior to monetization.</pre>
             <a class="btn btn-secondary btn-sm" style="width:fit-content;" href="https://github.com/prestonthorne177/buckin-la-stash/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">View Full LICENSE File on GitHub</a>
           </div>
 
           <div class="licence-box">
-            <span class="pill" style="width:fit-content;">Upstream Android Attributions</span>
-            <h3>Core Libraries &amp; Verify Commands</h3>
+            <span class="pill" style="width:fit-content;">Upstream Android Attributions &amp; Binary Verification</span>
+            <h3>Open-Source Libraries &amp; Verify Commands</h3>
             <table class="attrib-table">
               <thead>
                 <tr>
@@ -1054,9 +1103,9 @@ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.</pre>
                   <td>Apache-2.0</td>
                 </tr>
                 <tr>
-                  <td>Custom Buckin La Stash Art &amp; SFX</td>
-                  <td>Pear Vectors, B Emblem &amp; Audio</td>
-                  <td>Original / MIT</td>
+                  <td>Buckin La Stash Emulator, Artwork &amp; Code</td>
+                  <td>Vault Math, Living Pears, Web Portal</td>
+                  <td>Stash v1.0 (30%&ndash;50% Comm.)</td>
                 </tr>
               </tbody>
             </table>
@@ -1074,10 +1123,10 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
     <section id="donate">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Free Forever &middot; Zero Ads &middot; Community Backed</span>
+          <span class="pill">Free Personal Editions &middot; Zero Ads &middot; Community Backed</span>
           <h2>Donate &amp; Support Buckin La Stash</h2>
           <p>
-            Buckin La Stash never puts Paywalls, subscriptions, banner ads, or data brokers between you and your pocket money. If this tool helps you hit savings goals cleanly, you can back open-source development on GitHub or contribute feedback directly.
+            Buckin La Stash keeps personal budgets 100% free with zero ads, subscriptions, or data tracking. If the app or open-source web portal helps you save cleanly, back future Android releases or report device improvements directly on GitHub.
           </p>
         </div>
 
@@ -1088,7 +1137,7 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
             </span>
             <h3 style="font-size: 1.35rem; font-weight: 900;">Sponsor or Star on GitHub</h3>
             <p style="font-size: 0.92rem; color: var(--muted);">
-              Starring the public repository boosts discoverability for other Android users looking for true offline budgeting tools, and GitHub Sponsors directly supports ongoing UI polish, new Pear tiers, and device compatibility testing.
+              Starring the sole public repository boosts discoverability for other Android users looking for private offline budgeting tools, and GitHub Sponsors supports ongoing UI upgrades, new Pear tiers, and device verification.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
               <a class="btn btn-emerald" href="https://github.com/sponsors/prestonthorne177" target="_blank" rel="noopener noreferrer">
@@ -1104,10 +1153,10 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
             <span class="pill" style="width: fit-content;">Community &amp; Issue Reporting</span>
             <h3 style="font-size: 1.35rem; font-weight: 900;">Suggest Ideas &amp; Report Device Bugs</h3>
             <p style="font-size: 0.92rem; color: var(--muted);">
-              Found an edge case on a specific Samsung, Pixel, Xiaomi, or Oppo display size? Open an issue directly on GitHub or compare checksums cleanly across releases.
+              Found an edge case on a specific Samsung, Pixel, Xiaomi, or Oppo display size, or want to request commercial licensing terms? Open an issue directly on GitHub.
             </p>
             <div class="oss-badges">
-              <span class="pill">MIT License</span>
+              <span class="pill">30%&ndash;50% Comm. Terms</span>
               <span class="pill">Zero Trackers</span>
               <span class="pill">Android 8.0&ndash;16</span>
             </div>
@@ -1132,11 +1181,21 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
         <div class="faq-list">
           <div class="faq-item">
             <button type="button" class="faq-q">
-              <span>What is the difference between Buckin La Stash v2.0.0 and BuckMe v11.0.0?</span>
+              <span>Why did Buckin La Stash replace BuckMe online?</span>
               <span class="faq-toggle">+</span>
             </button>
             <div class="faq-a">
-              Both share the latest v11 vault mathematics, 18 Distance Goal Pears, upgraded Transactions UI, and BuckAdvisor AI engine. <strong>Buckin La Stash v2.0.0</strong> (<code>com.buckinlastash.app</code>) features the Obsidian Black &amp; Emerald Green branding, clean empty starter save, manual-only GitHub Releases updates, and its own signing keystore so it installs cleanly alongside BuckMe without conflicts.
+              <strong>Buckin La Stash</strong> (<code>com.buckinlastash.app</code>) consolidates everything onto one clean public open-source portal featuring the Obsidian Black &amp; Emerald Green visual system, manual GitHub Releases updates, interactive phone emulation, and enforceable public commercial revenue-share terms. Legacy Google Drive archive builds remain accessible inside the Downloads archive behind the mandatory agreement gate.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Does the 30% to 50% revenue cut affect regular personal users?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              No. Using the app to track your personal pocket money, goals, and budget is 100% free forever. The <strong>30% to 50% commercial revenue-share cut</strong> applies strictly if someone copies, forks, clones, or rebrands Buckin La Stash to sell it or make money commercially off derivative works.
             </div>
           </div>
 
@@ -1146,33 +1205,72 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
               <span class="faq-toggle">+</span>
             </button>
             <div class="faq-a">
-              No. Everything writes strictly to encrypted hardware Keystore preferences on your phone (<code>usesCleartextTraffic="false"</code> and <code>allowBackup="false"</code>). The only optional outbound prompts occur if you enter your own BYOK AI key inside BuckAdvisor or manually tap Check Updates.
+              No. Everything writes strictly to encrypted hardware Keystore preferences on your phone (<code>usesCleartextTraffic="false"</code> and <code>allowBackup="false"</code>). Outbound requests happen only when you manually tap Check Updates or configure an optional BYOK API key inside Buckin Stash Advisor.
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-q">
-              <span>How can I verify that an APK downloaded from Google Drive or GitHub was not tampered with?</span>
+              <span>How did v2.0.0 fix the -$92 undo bug from earlier versions?</span>
               <span class="faq-toggle">+</span>
             </button>
             <div class="faq-a">
-              Run <code>sha256sum BuckinLaStash-v2.0.apk</code> and verify it equals <code>8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011</code>, or check <strong>Settings &rarr; Security Shield</strong> inside the app to inspect the live runtime certificate pin (<code>0c23e65c...e108a208</code>).
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-q">
-              <span>How did v2.0.0 / v11.0.0 fix the -$92 undo bug from earlier versions?</span>
-              <span class="faq-toggle">+</span>
-            </button>
-            <div class="faq-a">
-              You can test this directly inside the live Phone Emulator at the top of this page: spending <code>$92.00</code> when Checking holds <code>$76.00</code> records <code>appliedCheckingDeltaAud = -76.00</code> and <code>appliedGoalDeltas = -16.00</code> in integer cents. Undoing restores those exact bucket offsets so <code>$76.12</code> always returns precisely to <code>$168.12</code>.
+              You can test this directly inside the Flagship Phone Emulator above: spending <code>$92.00</code> when Checking holds <code>$76.00</code> records <code>appliedCheckingDeltaAud = -76.00</code> and <code>appliedGoalDeltas = -16.00</code> in integer cents. Undoing subtracts those exact negative deltas so <code>$76.12</code> always returns precisely to <code>$168.12</code>.
             </div>
           </div>
         </div>
       </div>
     </section>
   </main>
+
+  <!-- Mandatory Pre-Download Licence Agreement Gate Modal -->
+  <div id="licence-gate-modal" class="gate-backdrop" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-modal">
+      <div class="gate-head">
+        <div>
+          <span style="font-size:0.72rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#a7f3d0;">Mandatory Licence Agreement</span>
+          <h3 id="gate-title" style="font-size:1.2rem;font-weight:900;color:#ecfdf5;margin-top:2px;">Agree Before Downloading Application</h3>
+        </div>
+        <button id="gate-close-x" type="button" class="emu-pill-btn" aria-label="Close download agreement">Close &times;</button>
+      </div>
+
+      <div class="gate-body">
+        <div class="gate-file-bar">
+          <div><strong>Selected Download:</strong> <code id="gate-file-name">BuckinLaStash-v2.0.apk</code></div>
+          <div id="gate-file-meta" style="font-size:0.74rem;color:var(--muted);margin-top:4px;word-break:break-all;"></div>
+        </div>
+
+        <div class="gate-clause-alert">
+          <strong>Commercial Monetization Notice (30% to 50% Revenue Cut):</strong> Personal non-commercial use is completely free. However, under the <em>Buckin La Stash Public Source &amp; Commercial Revenue-Share Licence (v1.0)</em>, if you copy, fork, clone, rebrand, or derive from this application or web code and begin <strong>making money off of it</strong> (sales, ads, IAP, subscriptions, sponsorships, or paid reskins), <strong>Preston (Author) is entitled to claim up to a 30% to 50% cut of gross commercial revenue</strong>.
+        </div>
+
+        <div class="gate-scroll-terms">Buckin La Stash Public Source &amp; Commercial Revenue-Share Licence (v1.0)
+Copyright (c) 2026 Preston (Buckin La Stash)
+
+1. PERSONAL USE: Free for personal, private, and non-commercial Android budgeting use.
+2. COMMERCIAL REVENUE-SHARE (30%–50% CUT): Any copying, forking, rebranding, or derivative commercialization that generates revenue entitles Preston to claim up to 30% to 50% of gross commercial revenue (30% derivative tier; up to 50% for direct clones/rebrands). Written clearance required prior to launch.
+3. ATTRIBUTION: Retain copyright and licence notices in all redistributions.
+4. WARRANTY: Provided "AS IS" without warranty of any kind.</div>
+
+        <label class="gate-check-row">
+          <input id="gate-check-terms" type="checkbox" />
+          <span>I have read and agree to the <strong>Buckin La Stash Licence (v1.0)</strong> for personal use and attribution preservation.</span>
+        </label>
+
+        <label class="gate-check-row">
+          <input id="gate-check-revenue" type="checkbox" />
+          <span>I explicitly agree that if I copy, fork, or rebrand Buckin La Stash and begin making money off it, <strong>Preston can claim up to a 30% to 50% revenue cut</strong>.</span>
+        </label>
+
+        <div class="gate-actions">
+          <button id="gate-cancel-btn" type="button" class="btn btn-secondary btn-sm">Cancel</button>
+          <button id="gate-confirm-btn" type="button" class="btn btn-emerald btn-gate-confirm" disabled>
+            Agree &amp; Start APK Download
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <footer>
     <div class="container">
@@ -1182,20 +1280,17 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
         <a href="#how-to-use">How-To Guide</a>
         <a href="#pears">18 Pears &amp; Gradients</a>
         <a href="#algorithms">Algorithms</a>
-        <a href="#downloads">Downloads &amp; Drive</a>
-        <a href="#licences">Licences</a>
+        <a href="#downloads">Gated Downloads</a>
+        <a href="#licences">Licences (30%&ndash;50%)</a>
         <a href="#donate">Donate</a>
-        <a href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
-        <a href="https://prestonthorne177.github.io/buckin-la-stash/" target="_blank" rel="noopener noreferrer">Live Stash Site</a>
+        <a href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">Public GitHub Repo</a>
+        <a href="https://prestonthorne177.github.io/buckin-la-stash/" target="_blank" rel="noopener noreferrer">Official Site</a>
       </div>
       <p>
         <strong>Buckin La Stash v2.0.0</strong> (<code>com.buckinlastash.app</code>, <code>versionCode 2</code>) &middot; Signing Cert SHA-256: <code>0c23e65c75a9083e26cd872fd726a63d3a4b525eea9f88482680e0a6e108a208</code>
       </p>
       <p style="margin-top: 6px;">
-        <strong>BuckMe v11.0.0</strong> (<code>com.buckme.pocket</code>, <code>versionCode 57</code>) &middot; Signing Cert SHA-256: <code>72f60d8754c3e859522a0d1236d33b74f43ee915582b7e6d9efc233a64100923</code>
-      </p>
-      <p style="margin-top: 6px;">
-        Obsidian Black &amp; Emerald Green Edition &middot; MIT Licensed Open-Source Portal &middot; 100% Offline Vault Storage
+        Obsidian Black &amp; Emerald Green Official Portal &middot; Buckin La Stash Commercial Revenue-Share Licence (v1.0) &middot; 100% Offline Vault Storage
       </p>
     </div>
   </footer>
