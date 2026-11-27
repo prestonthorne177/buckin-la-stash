@@ -1,7 +1,7 @@
 // Buckin La Stash — Interactive Test Emulator, 8-Test QA Runner, How-Everything-Works, Feedback & Discord
 
 // Configure your Discord server invite URL here when ready (e.g. "https://discord.gg/yourcode")
-const DISCORD_INVITE_URL = "";
+const DISCORD_INVITE_URL = "https://discord.gg/NjwvaUxDzr";
 
 const PEAR_TIERS = [
   { lv: 1, name: "Rock Bottom", label: "$50 or under", min: 0, accent: "#DC2626", svg: "assets/pear-broke.svg", badge: "Broke Arc", perk: "Starter Mode: Burn Guard active. Pass $50 to climb off Rock Bottom." },
