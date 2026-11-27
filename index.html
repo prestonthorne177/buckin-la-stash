@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buckin La Stash v2.0.0 — Official Android Vault, Emulator, Guide &amp; Downloads</title>
+  <meta name="description" content="Official Obsidian Black &amp; Emerald Green portal for Buckin La Stash v2.0.0 — 100% offline Android cash vault, interactive Phone Emulator, 18-tier Living Pear gallery, algorithm specs, licences, and signed Google Drive + GitHub APK releases." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <!-- Top Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="#home">
+        <span class="brand-mark">
+          <img src="assets/logo-stash.svg" alt="Buckin La Stash Logo" />
+        </span>
+        <span>Buckin La Stash</span>
+        <span class="brand-sub">v2.0</span>
+      </a>
+
+      <nav id="nav-links" class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#emulator">Emulator</a>
+        <a href="#how-to-use">Guide</a>
+        <a href="#pears">Pears</a>
+        <a href="#algorithms">Math</a>
+        <a href="#downloads">Downloads</a>
+        <a href="#about">About</a>
+        <a href="#licences">Licences</a>
+        <a href="#donate">Donate</a>
+        <a class="nav-gh" href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-primary btn-sm" href="#downloads">Get v2.0</a>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Showcase -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="pill">Official Release &middot; Buckin La Stash v2.0.0 &middot; Obsidian Emerald</span>
+            <h1>
+              Your cash stays private.<br />
+              <span class="gradient-text">Every cent and every Pear adds up.</span>
+            </h1>
+            <p class="hero-sub">
+              <strong>Buckin La Stash</strong> is a self-contained Android personal treasury built with Jetpack Compose and hardware-backed AES-256-GCM storage. Track spendable checking cash, isolate locked savings goals, run deterministic integer-cents undo math, evolve your Living Pear mascot across 18 unlockable tiers and 20 scenic worlds, and query Buckin Stash Advisor directly against your live balance — without ever connecting a bank account or leaking telemetry to a cloud backend.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-emerald" href="#emulator">Try Live Phone Emulator</a>
+              <a class="btn btn-primary" href="#downloads">Download v2.0.0 APK</a>
+              <a class="btn btn-secondary" href="#how-to-use">Read Complete Walkthrough</a>
+              <a class="btn btn-secondary" href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">Public GitHub Repo</a>
+            </div>
+            <div class="hero-meta">
+              <span>&check; Hardware AES-256-GCM Storage</span>
+              <span>&check; Symmetric Delta Undo Engine</span>
+              <span>&check; Real Signed Android APKs</span>
+              <span>&check; GitHub + Google Drive Mirrors</span>
+            </div>
+          </div>
+
+          <div class="hero-showcase" aria-label="Buckin La Stash visual card and mascot preview">
+            <div class="stash-card">
+              <div class="stash-card-top">
+                <span>BUCKIN LA STASH // OBSIDIAN VAULT</span>
+                <span>AUD &bull; CHECKING + GOALS</span>
+              </div>
+              <div class="stash-balance">$1,480.00</div>
+              <div class="stash-split">Pocket $320.00 &middot; Goals $1,160.00 &middot; Invest $3,573.91</div>
+              <div class="stash-pill">
+                <span>Active Split Rule: 25% Goals</span>
+                <span>Lv.16 Suit Pear Unlocked</span>
+              </div>
+            </div>
+
+            <div id="hero-pear-stage" class="pear-stage-mini" role="button" tabindex="0" aria-label="Tap hero Living Pear to bounce">
+              <div id="hero-pear-svg" class="pear-svg-wrap"></div>
+              <p id="hero-pear-quip" style="margin-top: 8px; font-size: 0.8rem; font-weight: 700; color: #a7f3d0;">
+                Pocket + Goals synced cleanly in Obsidian Emerald!
+              </p>
+            </div>
+
+            <div class="mini-tiles">
+              <div class="mini-tile"><img src="assets/nav-buck.svg" alt="" /><span>Goal Distance Pears</span></div>
+              <div class="mini-tile"><img src="assets/nav-txns.svg" alt="" /><span>Zero-Drift Undo</span></div>
+              <div class="mini-tile"><img src="assets/nav-ai.svg" alt="" /><span>Local + BYOK Advisor</span></div>
+              <div class="mini-tile"><img src="assets/nav-algo.svg" alt="" /><span>Exact Cents Math</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats-strip">
+          <div class="stat-card">
+            <div class="stat-val">18 Tiers</div>
+            <div class="stat-lbl">Living Pear evolution from Rock Bottom ($0) to Vault Legend ($5,000+), running independently per goal.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">20 Worlds</div>
+            <div class="stat-lbl">Auto-advancing vector scenes plus 6 app-wide gradients &amp; 5 SVG icon packs unlockable as you save.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">1.80 MB</div>
+            <div class="stat-lbl">R8-minified, resource-shrunk Kotlin APK verified with pinned SHA-256 release signing certificates.</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-val">0 Servers</div>
+            <div class="stat-lbl">Your save stays 100% offline inside Android Keystore encrypted preferences with biometric + password locks.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Interactive Android Phone Emulator -->
+    <section id="emulator">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Interactive Live Simulator</span>
+          <h2>Test Buckin La Stash Inside Your Browser</h2>
+          <p>
+            This browser emulator implements the real <code>StashAlgorithmEngine</code> vault mathematics, 6-tab navigation bar, Tap-Card overview popup, Distance-to-Completion Goal Pears, symmetric transaction reversal, and local <strong>Buckin Stash Advisor</strong> engine. Tap around inside the phone or trigger the <code>$168.12 - $92.00</code> proof test on the right.
+          </p>
+        </div>
+
+        <div class="emulator-grid">
+          <!-- Phone Frame -->
+          <div class="emu-chassis">
+            <div class="emu-bezel">
+              <div class="emu-statusbar">
+                <span>21:00</span>
+                <span class="emu-camera-dot" aria-hidden="true"></span>
+                <span>100% &bull; OFFLINE VAULT</span>
+              </div>
+
+              <div class="emu-appbar">
+                <div class="emu-app-title">
+                  <img src="assets/logo-stash.svg" alt="" />
+                  <span>Buckin La Stash</span>
+                </div>
+                <button id="emu-currency-btn" class="emu-pill-btn" type="button" title="Toggle AUD / THB currency">AUD</button>
+              </div>
+
+              <div id="emu-banner" class="emu-banner" role="status" aria-live="polite">
+                <span id="emu-banner-text">Ready</span>
+              </div>
+
+              <div id="emu-viewport" class="emu-viewport"></div>
+
+              <nav class="emu-bottom-nav" aria-label="Phone emulator tabs">
+                <button type="button" class="emu-tab-btn active" data-emutab="home">
+                  <img src="assets/nav-home.svg" alt="" /><span>Home</span>
+                </button>
+                <button type="button" class="emu-tab-btn" data-emutab="txns">
+                  <img src="assets/nav-txns.svg" alt="" /><span>Txns</span>
+                </button>
+                <button type="button" class="emu-tab-btn" data-emutab="goals">
+                  <img src="assets/nav-buck.svg" alt="" /><span>Goals</span>
+                </button>
+                <button type="button" class="emu-tab-btn" data-emutab="advisor">
+                  <img src="assets/nav-ai.svg" alt="" /><span>Advisor</span>
+                </button>
+                <button type="button" class="emu-tab-btn" data-emutab="networth">
+                  <img src="assets/nav-networth.svg" alt="" /><span>Wealth</span>
+                </button>
+                <button type="button" class="emu-tab-btn" data-emutab="settings">
+                  <img src="assets/nav-algo.svg" alt="" /><span>Themes</span>
+                </button>
+              </nav>
+
+              <!-- In-Phone Modal Dialog (Tap Card Breakdown) -->
+              <div id="emu-modal" class="emu-modal" role="dialog" aria-modal="true" aria-labelledby="emu-modal-title">
+                <div class="emu-modal-card">
+                  <div class="emu-modal-head">
+                    <span id="emu-modal-title">Buckin La Stash Card</span>
+                  </div>
+                  <div id="emu-modal-body" class="emu-modal-body"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Emulator Control Deck & Telemetry -->
+          <div class="emu-sidebar">
+            <div class="control-card">
+              <span class="pill" style="width: fit-content;">1. Load Preset Save Scenario</span>
+              <h3>Compare Empty Save, $92 Bug Proof, Rich &amp; Legend Tiers</h3>
+              <p style="font-size: 0.9rem; color: var(--muted);">
+                Load any starter dataset below to observe how the Main Wallet Pear, individual Goal Pears, split Checking percentages, and undo ledger behave under real spending pressure. Notice especially the <strong>Overspend &amp; Undo Proof</strong> preset starting at <code>$168.12</code> ($76.00 Checking + $92.12 across Goals).
+              </p>
+              <div class="preset-grid">
+                <button type="button" class="preset-btn active" data-preset="overspend">
+                  <strong>$168.12 - $92 Undo Proof</strong><br />
+                  <span style="font-size:0.74rem;color:var(--muted);">Reproduces old overspend bug safely</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="empty">
+                  <strong>Empty Clean Save ($0.00)</strong><br />
+                  <span style="font-size:0.74rem;color:var(--muted);">Identical to public v2.0.0 APK start</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="rich">
+                  <strong>Rich Pear ($580.00)</strong><br />
+                  <span style="font-size:0.74rem;color:var(--muted);">Gradients + SVG packs unlocked</span>
+                </button>
+                <button type="button" class="preset-btn" data-preset="legend">
+                  <strong>Vault Legend ($5,250+)</strong><br />
+                  <span style="font-size:0.74rem;color:var(--muted);">Lv.18 Crowned Tycoon status</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-card">
+              <span class="pill" style="width: fit-content;">2. Trigger Real Vault Transactions</span>
+              <h3>Stress-Test Checking Overflow &amp; Symmetric Undo</h3>
+              <p style="font-size: 0.9rem; color: var(--muted);">
+                On the <code>$168.12</code> preset, tap <strong>Log -$92.00</strong> and watch Checking drop to <code>$0.00</code> while Goals absorb the remaining <code>-$16.00</code> proportionally (<code>total = $76.12</code>). Now tap <strong>Undo Last Tx</strong>: instead of blindly adding $92 back to Checking and inflating the total to <code>$260.12</code>, Buckin La Stash reverses the exact integer-cent deltas cleanly back to <code>$168.12</code>.
+              </p>
+              <div class="emu-btn-row">
+                <button type="button" class="btn btn-emerald btn-sm" id="sim-add-100">+ Deposit $100 Cash</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="sim-spend-92" style="border-color: rgba(251,113,133,0.45); color:#fecdd3;">- Log $92.00 Spend</button>
+                <button type="button" class="btn btn-primary btn-sm" id="sim-payday">Run Fortnight Payday</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="sim-undo">Undo Last Transaction</button>
+              </div>
+            </div>
+
+            <div class="control-card">
+              <span class="pill" style="width: fit-content;">3. Live Engine Telemetry</span>
+              <h3>Real-Time Ledger State &amp; Recorded Deltas</h3>
+              <pre id="emu-telemetry" class="telemetry-box"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Long-Form Alternating How-To-Use Walkthrough Chapters -->
+    <section id="how-to-use">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Complete Visual Manual &middot; Screen-by-Screen</span>
+          <h2>How Every Screen &amp; Tab Works</h2>
+          <p>
+            Every core workflow in <strong>Buckin La Stash v2.0.0</strong> follows a consistent visual grammar: Obsidian Black containers prevent eye fatigue during night balance checks, while Emerald Mint indicators confirm safe pocket liquidity and Ruby markers highlight overspend overflows. Below is the complete annotated field guide pairing each labeled Android screen layout with full operating instructions.
+          </p>
+        </div>
+
+        <div class="guide-stack">
+          <!-- Chapter 1: Image Left, Text Right -->
+          <article class="guide-row">
+            <div class="guide-visual">
+              <div class="annotated-screen" aria-label="Annotated Home Dashboard diagram">
+                <div class="ann-header">
+                  <span>HOME SCREEN LAYOUT</span>
+                  <span>TAB 1 OF 6</span>
+                </div>
+                <div class="ann-card" style="background:linear-gradient(135deg,#022c22,#047857);">
+                  <span class="callout-pin">1</span>
+                  <img src="assets/card-icon.svg" width="34" height="34" alt="Global Balance Card" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.74rem;font-weight:800;opacity:0.85;">Global Vault Balance Card</div>
+                    <strong style="font-size:1.1rem;">$1,480.00 AUD</strong>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">2</span>
+                  <img src="assets/pear-rich.svg" width="44" height="44" alt="Living Pear Mascot" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Living Pear World Stage</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Interactive sprite + floating sparkle motes + tap boop</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">3</span>
+                  <img src="assets/cash-bill.svg" width="32" height="32" alt="Quick Cash Actions" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">+ Add Cash / - Log Spend Bar</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">One-tap dialogs with live AUD &harr; THB preview</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">4</span>
+                  <img src="assets/savings-arrows.svg" width="32" height="32" alt="Active Goal Progress" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Pinned Goal Card + Individual Goal Pear</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Tracks 0%&ndash;100% distance to completion independently</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="callout-legend">
+                <li><span class="callout-pin">1</span><span>Tap anywhere on the hero card to open the Quick Breakdown Modal.</span></li>
+                <li><span class="callout-pin">2</span><span>Tap your Pear to bounce it and inspect unlock thresholds.</span></li>
+                <li><span class="callout-pin">3</span><span>Instant cash in/out dialogs validate currency cleanly.</span></li>
+                <li><span class="callout-pin">4</span><span>Goal cards evolve across all 18 Pear tiers individually.</span></li>
+              </ol>
+            </div>
+
+            <div class="guide-copy">
+              <span class="pill">Chapter 01 &middot; Home &amp; Tap Card</span>
+              <h3>Mastering the Global Vault Card &amp; Daily Pocket Split</h3>
+              <p>
+                Opening <strong>Buckin La Stash</strong> lands directly on your Home Dashboard, engineered around a deliberate visual hierarchy: your combined <strong>Checking + Locked Goals</strong> total sits largest at the top of the shimmering hero card so you know your full liquid power in half a second, while your spendable Pocket cash and Goal vault slice appear cleanly in the subtitle row underneath.
+              </p>
+              <p>
+                Tapping anywhere on the Global Card launches the redesigned <strong>Tap Card Overview</strong> dialog. Rather than burying quick actions behind three settings menus, the card popup gives immediate access to your liquidity split, current Investment vault total, active Pear rank badge, one-tap Payday simulation, and instant transfer controls. Because the card obeys Android dark-mode contrast rules and inherits any unlocked App Gradient or SVG Style Pack, your wallet looks distinct from standard purple builds right from your first dollar saved.
+              </p>
+              <ul class="guide-points">
+                <li>Use the top header currency toggle at any time to switch every card and ledger row between AUD and live-cached THB rates.</li>
+                <li>Pin up to multiple concurrent Savings Goals below the Home Pear and designate any goal as the primary recipient for automated payday splits.</li>
+                <li>Empty Save builds start at zero dollars cleanly with the 4-step Setup Wizard so friends never inherit sample transactions.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Chapter 2: Text Left, Image Right -->
+          <article class="guide-row reverse">
+            <div class="guide-visual">
+              <div class="annotated-screen" aria-label="Annotated Transactions Ledger diagram">
+                <div class="ann-header">
+                  <span>TRANSACTIONS LEDGER</span>
+                  <span>TAB 4 OF 6</span>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">1</span>
+                  <img src="assets/nav-txns.svg" width="30" height="30" alt="Net Cashflow Header" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Cashflow Gradient Card + Filter Pills</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Filter All / Income / Expenses / Goal Sync entries</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">2</span>
+                  <img src="assets/cash-bill.svg" width="30" height="30" alt="Segmented Composer" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Segmented - Spend / + Money In Bar</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Sanitizes currency symbols, commas &amp; leading signs</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">3</span>
+                  <img src="assets/card-mini.svg" width="30" height="30" alt="Spend Proof Guard" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Optional Receipt &amp; Camera Spend Proof</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Null-safe proof validation eliminates crash assertions</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">4</span>
+                  <img src="assets/savings-arrows.svg" width="30" height="30" alt="Delta Undo Snapshot" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">6-Second Undo Bar &amp; Edit Dialog</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Stores per-vault cents deltas for symmetric reversal</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="callout-legend">
+                <li><span class="callout-pin">1</span><span>Inspect total inflows vs outflows and donut category shares.</span></li>
+                <li><span class="callout-pin">2</span><span>Hardened <code>parseCleanAmount</code> blocks malformed input strings.</span></li>
+                <li><span class="callout-pin">3</span><span>Attach receipt text or camera snapshots without blocking quick logs.</span></li>
+                <li><span class="callout-pin">4</span><span>Tap or swipe-undo any entry to restore exact Checking &amp; Goal cents.</span></li>
+              </ol>
+            </div>
+
+            <div class="guide-copy">
+              <span class="pill">Chapter 02 &middot; Transactions &amp; Exact Undo</span>
+              <h3>Preventing Phantom Balance Drift on Goal-Synced Ledgers</h3>
+              <p>
+                A notorious failure mode in percentage-linked budgeting apps occurs when a spend exceeds liquid checking cash. Suppose your combined balance is <code>$168.12</code>, split into <code>$76.00</code> pocket checking and <code>$92.12</code> reserved inside savings goals. Logging a <code>$92.00</code> purchase exhausts checking down to zero and pulls the remaining <code>$16.00</code> proportionally out of goals, leaving <code>$76.12</code> total.
+              </p>
+              <p>
+                In naive ledgers, hitting Undo blindly adds <code>+$92.00</code> back to checking without inspecting the goal deduction, or fails to recalculate a zero-delta clamp when Checking had no money left — manufacturing phantom cash out of thin air. <strong>Buckin La Stash v2.0.0</strong> fixes this structurally inside <code>StashAlgorithmEngine</code>: every single transaction record stores immutable <code>appliedCheckingDeltaAud</code> and per-goal <code>appliedGoalDeltas</code> maps computed in 64-bit integer cents. Deleting, editing, or restoring a transaction simply negates those exact recorded cents deltas, guaranteeing bit-identical round-trip restoration even across mixed multi-goal spends.
+              </p>
+              <ul class="guide-points">
+                <li>Supports optional camera photos or scanned Gmail/Outlook receipt validation via <code>SpendProofValidator</code> with null-safe Kotlin checks.</li>
+                <li>Exports full transaction history directly to RFC-4180 escaped CSV spreadsheets under <strong>Settings &rarr; Updates</strong>.</li>
+                <li>6-second toast Snackbar lets you recover accidentally deleted entries cleanly without losing recorded vault deltas.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Chapter 3: Image Left, Text Right -->
+          <article class="guide-row">
+            <div class="guide-visual">
+              <div class="annotated-screen" aria-label="Annotated Goal Pears Screen diagram">
+                <div class="ann-header">
+                  <span>GOAL VAULTS &amp; PEAR ENGINE</span>
+                  <span>18 LEVELS PER GOAL</span>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">1</span>
+                  <img src="assets/pear-comeback.svg" width="40" height="40" alt="25% Goal Pear" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Goal Pear 1: Gaming Monitor (25%)</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Level 5 Better Pear &bull; Scales linearly by completion ratio</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">2</span>
+                  <img src="assets/pear-suit.svg" width="40" height="40" alt="94% Goal Pear" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Goal Pear 2: Car Fund (94%)</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Level 17 Baron Pear &bull; Independent from Main Wallet tier</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">3</span>
+                  <img src="assets/pear-tycoon.svg" width="40" height="40" alt="100% Goal Complete" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Completed Target (100% Funded)</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Hits Tier 18 Vault Legend + Legend Mansion backdrop</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">4</span>
+                  <img src="assets/nav-buck.svg" width="32" height="32" alt="Two-Way Goal Transfer" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Buck In &amp; Pull Out Transfers</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Move cash either direction back to Checking with zero penalty</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="callout-legend">
+                <li><span class="callout-pin">1</span><span>Small $100 goals pass all 18 Pears rather than stalling at Lv.3.</span></li>
+                <li><span class="callout-pin">2</span><span>Large $3,000 goals show continuous incremental rank growth.</span></li>
+                <li><span class="callout-pin">3</span><span>Hitting 100% triggers Crowned Vault Legend confetti celebrations.</span></li>
+                <li><span class="callout-pin">4</span><span>Two-way Buck transfers let you withdraw emergency goal cash anytime.</span></li>
+              </ol>
+            </div>
+
+            <div class="guide-copy">
+              <span class="pill">Chapter 03 &middot; Distance-Based Goal Pears</span>
+              <h3>Why Every Goal Walks Through All 18 Pears Independently</h3>
+              <p>
+                When Pear levels were originally tied solely to raw dollar thresholds, saving for a <code>$100</code> pair of headphones topped out at Level 3 Seedling Pear even at 100% goal completion — while buying a <code>$12,000</code> vehicle instantly hit max level at 42% progress. <strong>Buckin La Stash</strong> separates those two progression curves cleanly inside <code>PearProgression.goalTierForProgress(savedAud, targetAud)</code>.
+              </p>
+              <p>
+                Your primary Wallet Pear continues reflecting cumulative liquid net savings against standard dollar milestones up to <code>$5,000+</code>, giving you an enduring macro benchmark. Simultaneously, each individual Savings Goal evaluates its normalized distance to completion ratio (<code>savedAud / targetAud</code> in <code>0.0..1.0</code>) and maps linearly across Levels 1 through 18. That means a completely funded <code>$80</code> gadget goal celebrates arriving at Level 18 Vault Legend inside the golden mansion backdrop, while a partially funded apartment deposit steadily climbs every percentage point without stalling.
+              </p>
+              <ul class="guide-points">
+                <li>Auto-Scene mode adapts each Goal Pear's scenic gradient backdrop continuously as percentage funding climbs from 0% to 100%.</li>
+                <li>Attach personal target images or smart category badges to each goal card without modifying global wallet totals.</li>
+                <li>Fortnightly auto-pay can split incoming income dynamically across one primary goal or across all active goals proportionally.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Chapter 4: Text Left, Image Right -->
+          <article class="guide-row reverse">
+            <div class="guide-visual">
+              <div class="annotated-screen" aria-label="Annotated Buckin Stash Advisor AI screen">
+                <div class="ann-header">
+                  <span>BUCKIN STASH ADVISOR AI</span>
+                  <span>LOCAL + BYOK ROUTER</span>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">1</span>
+                  <img src="assets/nav-ai.svg" width="32" height="32" alt="Local Budget Reader" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Live Save Context Injection</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Reads Pocket, Goals, Invest, Loans, Wishlist &amp; Payday cycle</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">2</span>
+                  <img src="assets/mascot-boss.svg" width="36" height="36" alt="Actionable Chat Chips" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">1-Tap Budget &amp; Goal Action Chips</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Execute suggested goal transfers or park items straight from chat</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">3</span>
+                  <img src="assets/nav-algo.svg" width="32" height="32" alt="Offline Heuristic Fallback" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Zero-Network Offline Advisor Engine</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Answers ETA, safe spend &amp; rank gap questions on Airplane Mode</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">4</span>
+                  <img src="assets/logo-stash.svg" width="30" height="30" alt="BYOK Provider Cascade" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Optional Multi-Provider AI Router</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Detects Vertex AI Express, AI Studio, Groq &amp; OpenRouter keys cleanly</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="callout-legend">
+                <li><span class="callout-pin">1</span><span>No personal spreadsheets leave the phone unless BYOK mode is enabled.</span></li>
+                <li><span class="callout-pin">2</span><span>Gemini-inspired unboxed layout with floating composer bar.</span></li>
+                <li><span class="callout-pin">3</span><span>Instant heuristic calculations respond in under 15 milliseconds offline.</span></li>
+                <li><span class="callout-pin">4</span><span>Live Test Connection validates API keys and cascades models automatically.</span></li>
+              </ol>
+            </div>
+
+            <div class="guide-copy">
+              <span class="pill">Chapter 04 &middot; Buckin Stash Advisor</span>
+              <h3>Conversational Budget Intelligence That Works Completely Offline</h3>
+              <p>
+                Open the <strong>Advisor</strong> tab whenever you want concrete answers about an upcoming purchase, how long until a goal completes, or how a deposit impacts your Pear rank. Unlike generic chatbots that know nothing about your finances, <code>BudgetAdvisorEngine</code> builds a structured snapshot straight out of your encrypted local state — evaluating Checking liquidity, fortnightly allowance, active loans, recurring category budgets, and wishlist cooldown timers.
+              </p>
+              <p>
+                Even with Wi-Fi and mobile data switched completely off, the built-in local advisor computes exact safe daily spend ceilings, bills reserves, and Goal Pear progression projections inside milliseconds. If you choose to paste your own Bring-Your-Own-Key (BYOK) token inside the optional AI settings sheet, <code>GeminiAdvisorClient</code> automatically identifies key prefixes for Google AI Studio, Vertex AI Express, Groq, and OpenRouter, verifies connectivity with a live test ping, and falls back gracefully to the on-device advisor whenever free-tier rate limits trigger.
+              </p>
+              <ul class="guide-points">
+                <li>Zero hardcoded API keys shipped inside any release APK — BYOK tokens live strictly inside your private encrypted device storage.</li>
+                <li>Interactive 1-tap action chips in chat let you apply recommended goal splits or park impulse purchases onto your Wishlist timer directly.</li>
+                <li>Clean, airy Gemini-style message typography eliminates heavy nested dialog boxes while keeping numeric advice front and center.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Chapter 5: Image Left, Text Right -->
+          <article class="guide-row">
+            <div class="guide-visual">
+              <div class="annotated-screen" aria-label="Annotated Wealth, Loans and Wishlist tab">
+                <div class="ann-header">
+                  <span>NET WORTH, LOANS &amp; COOLDOWN</span>
+                  <span>LONG-TERM DISCIPLINE</span>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">1</span>
+                  <img src="assets/nav-invest.svg" width="32" height="32" alt="Invest Bucket" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Dedicated Investment Vault (ETF / Savings)</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Tracks fortnightly compounding at 3m / 6m / 12m horizons</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">2</span>
+                  <img src="assets/nav-loans.svg" width="32" height="32" alt="Loans Tracker" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Friend &amp; Family Loans Tracker</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Optional auto-deduct repayment on fortnightly paydays</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">3</span>
+                  <img src="assets/mascot-saving.svg" width="36" height="36" alt="Wishlist Cooldown" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Wishlist 24h&ndash;72h Impulse Cooldown</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Displays real purchase cost measured in fortnights of allowance</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">4</span>
+                  <img src="assets/nav-networth.svg" width="32" height="32" alt="WhatsApp & Email Connector" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">WhatsApp Payday &amp; Receipt Bridge</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">One-tap reconciliation with zero double counting</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="callout-legend">
+                <li><span class="callout-pin">1</span><span>Isolate long-term ETFs from impulse pocket cash cleanly.</span></li>
+                <li><span class="callout-pin">2</span><span>Never forget money lent out or borrowed across mates.</span></li>
+                <li><span class="callout-pin">3</span><span>Park shiny wants for 48 hours before spending goal money.</span></li>
+                <li><span class="callout-pin">4</span><span>Reconcile bank/payday alerts automatically or via copy-paste.</span></li>
+              </ol>
+            </div>
+
+            <div class="guide-copy">
+              <span class="pill">Chapter 05 &middot; Wealth, Loans &amp; Impulse Guard</span>
+              <h3>Payday Automation, ETF Projections &amp; Wishlist Cooldowns</h3>
+              <p>
+                Short-term budgeting only solves half the puzzle; building durable savings requires isolating long-term investment deposits from day-to-day spending cash and adding friction to impulse purchases. Inside the <strong>Net Worth</strong> and <strong>Loans</strong> tabs, <strong>Buckin La Stash</strong> separates your Checking Pocket and Savings Goals cleanly from your long-term Invest Bucket, projecting 3-month, 6-month, and 12-month compounding curves directly from your customizable weekly or fortnightly deposit schedule.
+              </p>
+              <p>
+                Before pulling cash out for a spontaneous buy, park the item on the <strong>Wishlist Cooldown Card</strong> with a 24-hour, 48-hour, or 72-hour waiting timer. Seeing a purchase translated into how many fortnights of earned allowance it costs changes impulse behavior quickly. Meanwhile, the Loans ledger tracks both borrowed and lent cash with exact vault delta bookkeeping so settling a debt updates Checking cleanly without corrupting goals.
+              </p>
+              <ul class="guide-points">
+                <li>Notification listener &amp; Copy/Paste parser extracts payday and balance updates cleanly with double-count protection.</li>
+                <li>Smart affordability verdicts return <code>SAFE</code>, <code>CAUTION</code>, or <code>BLOCKED</code> ratings before a major spend drains your cushion.</li>
+                <li>Home Screen Widget renders an identical emerald gradient Stash Card right alongside Android Quick Shortcuts.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Chapter 6: Text Left, Image Right -->
+          <article class="guide-row reverse">
+            <div class="guide-visual">
+              <div class="annotated-screen" aria-label="Annotated Security Shield and Updates screen">
+                <div class="ann-header">
+                  <span>SECURITY SHIELD &amp; UPDATES</span>
+                  <span>10/10 OFFLINE AUDIT</span>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">1</span>
+                  <img src="assets/logo-stash.svg" width="32" height="32" alt="APK Cert Pinning" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Pinned Release Certificate Verification</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Rejects any unsigned or swapped update APK before install</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">2</span>
+                  <img src="assets/card-icon.svg" width="32" height="32" alt="Biometric & PBKDF2 Lock" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">PBKDF2 120k Password + Biometrics</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Hardware Keystore sealing + Android FLAG_SECURE toggle</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">3</span>
+                  <img src="assets/nav-home.svg" width="32" height="32" alt="Zero Cleartext Network" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">HTTPS-Only &amp; Manual Update Check</div>
+                    <div style="font-size:0.74rem;color:var(--muted);"><code>usesCleartextTraffic="false"</code> &middot; Queries GitHub only when tapped</div>
+                  </div>
+                </div>
+                <div class="ann-card">
+                  <span class="callout-pin">4</span>
+                  <img src="assets/nav-txns.svg" width="32" height="32" alt="Encrypted Backup Restore" />
+                  <div style="flex:1;">
+                    <div style="font-size:0.84rem;font-weight:800;">Portable Vault Backup &amp; Restore</div>
+                    <div style="font-size:0.74rem;color:var(--muted);">Export envelope-checked <code>.stashvault</code> backups anytime</div>
+                  </div>
+                </div>
+              </div>
+              <ol class="callout-legend">
+                <li><span class="callout-pin">1</span><span>Cert SHA-256 <code>0c23e65c...e108a208</code> pinned inside <code>StashIntegrityShield</code>.</span></li>
+                <li><span class="callout-pin">2</span><span>Optional screenshot blocker &amp; tapjacking guard built in.</span></li>
+                <li><span class="callout-pin">3</span><span>Public Stash edition disables background polling alarms completely.</span></li>
+                <li><span class="callout-pin">4</span><span>Move devices safely via signed JSON vault backups or CSV export.</span></li>
+              </ol>
+            </div>
+
+            <div class="guide-copy">
+              <span class="pill">Chapter 06 &middot; Security Shield &amp; Backups</span>
+              <h3>Zero Background Polling, Hardware Encryption &amp; Signed Updates</h3>
+              <p>
+                <strong>Buckin La Stash</strong> was purpose-built for public open-source distribution with zero surprises running behind your back. In <code>AndroidManifest.xml</code>, cloud backups and cleartext HTTP traffic are explicitly disabled (<code>usesCleartextTraffic="false"</code> and <code>allowBackup="false"</code>), preventing third-party sniffers or inadvertent cloud sync backups from capturing your private vault state. Local save data seals through Android Keystore AES-256-GCM encryption inside isolated storage, backed by optional Fingerprint/Biometric unlock and 120,000-iteration PBKDF2 password hashing.
+              </p>
+              <p>
+                Unlike builds with scheduled background poll alarms, <code>Buckin La Stash v2.0.0</code> enforces <strong>manual-only updates</strong>: zero update checks occur on boot, launch, or timers. Whenever you want to check for a new version inside <strong>Settings &rarr; Updates</strong>, tapping <strong>Check GitHub Updates</strong> queries the public GitHub Releases API for <code>prestonthorne177/buckin-la-stash</code> and verifies both the APK's SHA-256 digest and its release signing certificate against <code>0c23e65c...e108a208</code> before launching the Android package installer.
+              </p>
+              <ul class="guide-points">
+                <li>Runs 8 self-audit checks inside Security Shield including debugger detection, release flag check, and <code>su</code> / root binary checks.</li>
+                <li>Exports full portable vault envelopes with schema validation so restoring backups onto a new Android phone rejects corrupted files cleanly.</li>
+                <li>Includes 4 synthesized sound themes with Android Media/Game audio routing and custom pitch/volume sliders in Sound Studio.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18 Living Pears, Gradients, SVG Packs & 20 Scenic Worlds Showcase -->
+    <section id="pears">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">App Visual Showcase &middot; Real Exported Assets</span>
+          <h2>18 Living Pears, 6 Gradients &amp; 20 Scenic Worlds</h2>
+          <p>
+            Every Pear icon rendered below comes straight out of the Android application's vector drawables (<code>res/drawable/ic_stash_pear_*.xml</code>). Click any Pear card below to inspect its exact unlock threshold, perk summary, and auto-assigned World backdrop — or tap any Gradient card to apply its live color palette directly into the Phone Emulator above.
+          </p>
+        </div>
+
+        <h3 style="font-size:1.15rem;font-weight:900;margin-bottom:14px;">All 18 Progression Tiers (Main Wallet &amp; Per-Goal Distance Engine)</h3>
+        <div id="pear-gallery-grid" class="pear-gallery-grid"></div>
+
+        <!-- Interactive Pear & World Lab -->
+        <div id="pear-lab" class="lab-panel">
+          <div id="lab-stage" class="lab-stage" title="Click to boop the Pear!">
+            <span id="lab-tier-badge" class="lab-badge">Lv.11 / 18 &middot; Rich Pear</span>
+            <div style="margin: 18px 0 10px;">
+              <div id="lab-pear-svg" class="pear-svg-wrap"></div>
+            </div>
+            <div id="lab-amount" class="lab-amount">$500 AUD</div>
+            <div id="lab-world-name" style="margin-top: 4px; font-size: 0.84rem; font-weight: 800; color: var(--mint);">
+              Auto World -&gt; Arcade Lounge
+            </div>
+            <p id="lab-perk" class="lab-perk"></p>
+            <p style="font-size: 0.72rem; color: rgba(255,255,255,0.72); margin-top: 6px;">
+              Click Pear to bounce &bull; Slide balance or % below
+            </p>
+          </div>
+
+          <div class="lab-controls">
+            <div>
+              <div style="font-size: 0.8rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px;">
+                Progression Mode
+              </div>
+              <div class="mode-switch" role="tablist" aria-label="Pear progression mode">
+                <button type="button" class="mode-btn active" data-mode="wallet">Main Wallet ($ AUD)</button>
+                <button type="button" class="mode-btn" data-mode="goal">Goal Progress (%)</button>
+              </div>
+            </div>
+
+            <div>
+              <label for="lab-slider" style="display: block; font-size: 0.8rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px;">
+                Slide Balance ($0 &ndash; $5,200) or Goal Completion (0% &ndash; 100%)
+              </label>
+              <input id="lab-slider" type="range" min="0" max="5200" step="25" value="500" />
+            </div>
+
+            <div>
+              <div style="font-size: 0.8rem; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px;">
+                20 Scenic Worlds (Auto Evolving or Pinned)
+              </div>
+              <div id="worlds-grid" class="worlds-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:42px;">
+          <h3 style="font-size:1.25rem;font-weight:900;margin-bottom:6px;">6 Signature App Gradients (Click Any Card to Theme Emulator)</h3>
+          <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px;">
+            In <strong>Buckin La Stash</strong>, <em>Buckin Stash Green</em> is unlocked immediately at <code>$0.00</code>, while crossing Level 4 Good Pear (<code>$150</code>) unlocks every alternate luxury gradient across Home, Splash, Dialogs, and Home Widgets.
+          </p>
+          <div id="gradient-showcase" class="theme-cards-grid"></div>
+        </div>
+
+        <div style="margin-top:38px;">
+          <h3 style="font-size:1.25rem;font-weight:900;margin-bottom:6px;">5 Vector SVG Style Packs (Unlocked at Level 5 Better Pear &bull; $200+)</h3>
+          <p style="color:var(--muted);font-size:0.92rem;margin-bottom:14px;">
+            Recolor vector icons, card borders, navigation indicators, and celebration splash badges without blurring bitmaps.
+          </p>
+          <div id="svg-styles-grid" class="about-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Algorithms & Architecture Deep Dive -->
+    <section id="algorithms">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Under the Hood &middot; StashAlgorithmEngine.kt &amp; PearProgression.kt</span>
+          <h2>Exact Vault Algorithms &amp; Formulas</h2>
+          <p>
+            No floating-point penny leaks, no stale percentages, and no heuristic guesswork. Every balance update passes through deterministic unit-tested Kotlin math (<code>29/29</code> unit tests green in both <code>StashUnitTest</code> and <code>StashUpdateManagerTest</code>).
+          </p>
+        </div>
+
+        <div class="algo-grid">
+          <article class="algo-card">
+            <span class="pill" style="width:fit-content;">01 &middot; Integer-Cents Proportional Deduction</span>
+            <h3>Overspend Checking &rarr; Largest-Remainder Goal Cover</h3>
+            <p>
+              Floating-point IEEE-754 subtraction introduces cumulative rounding drift whenever multiple goals absorb a fractional deficit. <code>applySpendToVault</code> multiplies all balances into exact 64-bit integer cents before computing checking exhaustion and distributing any overflow across funded goals using remainder allocation so total vault conservation holds strictly invariant.
+            </p>
+            <pre class="formula-box">spendCents = min(round(spend * 100), checkingCents + sum(goalCents))
+fromCheck  = min(oldCheckCents, spendCents)
+overflow   = spendCents - fromCheck
+// Each goal i contributes share_i = floor(goal_i * overflow / sumGoals)
+// Remaining sub-cent pennies assigned sequentially -> exact cent sum == spendCents</pre>
+          </article>
+
+          <article class="algo-card">
+            <span class="pill" style="width:fit-content;">02 &middot; Immutable Vault Delta Undo</span>
+            <h3>Symmetric Reversal Without Phantom Balance Inflation</h3>
+            <p>
+              Each <code>StashTransaction</code> permanently stores its exact <code>appliedCheckingDeltaAud</code> alongside a map of <code>appliedGoalDeltas</code>. Reverting a transaction — or deleting and tapping the 6-second Undo bar — reverses exact signed cent offsets per bucket instead of guessing after the fact. Even if a goal is deleted before undo, any orphaned goal credit falls back safely to Checking cleanly.
+            </p>
+            <pre class="formula-box">// Proof Example ($168.12 total: $76.00 Checking + $92.12 Goals):
+Spend -$92.00  -> checkingDelta = -76.00, goalDeltas = {g1:-10.42, g2:-5.58}
+Resulting sum  = $0.00 Checking + $76.12 Goals = $76.12 Total
+Tap UNDO       -> Subtract (-76.00) Checking, Subtract (-16.00) Goals
+Restored Total = $76.00 + $92.12 = $168.12 (Zero phantom +$92 inflation!)</pre>
+          </article>
+
+          <article class="algo-card">
+            <span class="pill" style="width:fit-content;">03 &middot; Distance-to-Completion Goal Pears</span>
+            <h3>Linear Completion Ratio Across All 18 Tiers</h3>
+            <p>
+              Instead of forcing a <code>$100</code> goal and a <code>$5,000</code> goal onto identical dollar milestones, <code>goalTierForProgress</code> computes normalized completion distance and maps smoothly across Levels 1 to 18. A <code>$0</code> goal always begins at Rock Bottom (Level 1), fractional progress scales proportionally across Levels 1 through 17, and reaching 100% target completion unlocks Level 18 Vault Legend.
+            </p>
+            <pre class="formula-box">ratio = (savedAud / max(targetAud, 1.0)).coerceIn(0.0, 1.0)
+if (savedAud &lt;= 0) tier = Lv.1 (Rock Bottom)
+else if (ratio &gt;= 1.0) tier = Lv.18 (Vault Legend)
+else level = 1 + round(ratio * 16) // Smooth walk Lv.1..Lv.17</pre>
+          </article>
+
+          <article class="algo-card">
+            <span class="pill" style="width:fit-content;">04 &middot; Clean Parsing &amp; Payday Reconciliation</span>
+            <h3>Currency Sanitization &amp; Non-Double-Counting Sync</h3>
+            <p>
+              User inputs flow through <code>parseCleanAmount</code>, stripping currency glyphs (<code>$</code>, <code>฿</code>), spaces, commas, and rejecting non-positive entries before any dialog commits. Meanwhile, external payday sync reconciles Checking, Goals, and Invest buckets from delta differences against your prior snapshot rather than blindly stacking deposits twice.
+            </p>
+            <pre class="formula-box">// Clean currency normalization (hardened across v11 &amp; Stash v2.0):
+clean = raw.replace("[,$\\s฿]", "").replace("[^0-9.-]", "")
+// Strictly rejects &lt;= 0.0, NaN, Infinite, or multiple decimal points
+// Fortnight Sync sets Checking + Goals + Invest atomically per message</pre>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Downloads & Google Drive + GitHub Archive -->
+    <section id="downloads">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Signed Releases &middot; GitHub &amp; Google Drive</span>
+          <h2>Download Signed Android APKs</h2>
+          <p>
+            Install <strong>Buckin La Stash v2.0.0</strong> for the standalone Obsidian Black &amp; Emerald Green app with its own package ID (<code>com.buckinlastash.app</code>) and manual GitHub updates — or install alongside <strong>BuckMe v11.0.0</strong> (<code>com.buckme.pocket</code>) from Google Drive below.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <!-- Featured: Buckin La Stash v2.0.0 -->
+          <div class="dl-card featured">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill" style="background:rgba(16,185,129,0.24);border-color:var(--neon);color:#ecfdf5;">
+                Official Public Release &middot; Newest
+              </span>
+              <span style="font-size:0.78rem;color:#a7f3d0;font-weight:700;">1.80 MB &middot; 1,889,365 B</span>
+            </div>
+            <h3 style="font-size:1.3rem;font-weight:900;">Buckin La Stash v2.0.0</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">
+              Clean empty save (<code>$0.00</code>), Obsidian Black &amp; Emerald Green UI, synced v11 engine, zero background polling, pinned cert <code>0c23e65c...e108a208</code>.
+            </p>
+            <div class="hash-box" title="BuckinLaStash-v2.0.apk SHA-256">
+              <span class="hash-text">SHA256: 8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011</span>
+              <button type="button" class="copy-btn" data-copy="8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011">Copy</button>
+            </div>
+            <a class="btn btn-emerald" href="https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.0.0/BuckinLaStash-v2.0.apk" target="_blank" rel="noopener noreferrer">
+              Download via GitHub Release
+            </a>
+            <a class="btn btn-secondary btn-sm" href="https://drive.google.com/uc?export=download&amp;id=1fGnbr81evfrvKcifmgGzPiUtMPcg1Mip" target="_blank" rel="noopener noreferrer">
+              Download Google Drive Mirror
+            </a>
+          </div>
+
+          <!-- BuckMe Friends v11.0 -->
+          <div class="dl-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill">BuckMe Friends &middot; Empty Save</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:700;">1.80 MB &middot; 1,889,356 B</span>
+            </div>
+            <h3 style="font-size:1.3rem;font-weight:900;">BuckMe Friends v11.0.0</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">
+              Classic BuckMe sibling build starting at <code>$0.00</code> for friends. Includes Drive OTA support (<code>com.buckme.pocket</code>, cert <code>72f60d87...64100923</code>).
+            </p>
+            <div class="hash-box" title="BuckMe-Friends-v11.0-EmptySave.apk SHA-256">
+              <span class="hash-text">SHA256: 8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b</span>
+              <button type="button" class="copy-btn" data-copy="8fee9947b4e0b95aa3e53f7eb5e2d0ce5fbffff27ef42401ee8750a0d09a413b">Copy</button>
+            </div>
+            <a class="btn btn-primary" href="https://drive.google.com/uc?export=download&amp;id=1Jn-IDtzrTmnBOFcAUSSTALSYwGQIYC3T" target="_blank" rel="noopener noreferrer">
+              Download Friends v11.0 APK
+            </a>
+          </div>
+
+          <!-- BuckMe GTA6 v11.0 -->
+          <div class="dl-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="pill">BuckMe GTA6 &middot; Build 57</span>
+              <span style="font-size:0.78rem;color:var(--muted);font-weight:700;">1.82 MB &middot; 1,905,740 B</span>
+            </div>
+            <h3 style="font-size:1.3rem;font-weight:900;">BuckMe GTA6 v11.0.0</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">
+              Mainline Drive-manifest edition (<code>versionCode 57</code>). Full clean input validation, 29/29 unit tests green, zero warnings.
+            </p>
+            <div class="hash-box" title="BuckMe-GTA6-v11.0.apk SHA-256">
+              <span class="hash-text">SHA256: 88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c</span>
+              <button type="button" class="copy-btn" data-copy="88cbf1939933b70ccce1fa408e24ba715705f219da7ff637f9ca455759c1807c">Copy</button>
+            </div>
+            <a class="btn btn-secondary" href="https://drive.google.com/uc?export=download&amp;id=1KU-2cY96HtBQdgJxR8UzaTMYpx-oD6wc" target="_blank" rel="noopener noreferrer">
+              Download GTA6 v11.0 APK
+            </a>
+          </div>
+        </div>
+
+        <!-- Complete Google Drive & GitHub Release History -->
+        <div id="versions" class="archive-panel">
+          <div class="archive-head">
+            <div>
+              <span class="pill">Complete Archive &middot; Direct Links</span>
+              <h3 style="margin-top: 10px; font-size: 1.35rem; font-weight: 900;">All Versions (Stash v2.0.0 + Drive v11.0 &rarr; v9.5)</h3>
+            </div>
+            <p id="archive-count" style="font-size: 0.84rem; font-weight: 700; color: var(--mint);">
+              Showing 14 releases
+            </p>
+          </div>
+
+          <div class="archive-toolbar">
+            <div class="archive-filters" role="group" aria-label="Filter APK editions">
+              <button type="button" class="filter-btn active" data-edition="all">All Editions</button>
+              <button type="button" class="filter-btn" data-edition="stash">Buckin La Stash</button>
+              <button type="button" class="filter-btn" data-edition="friends">Friends Empty Save</button>
+              <button type="button" class="filter-btn" data-edition="preston">GTA6 / Preston</button>
+            </div>
+            <input id="version-search" class="archive-search" type="search" placeholder="Search version or changelog (e.g. v2.0, v10.9, advisor)..." aria-label="Search release versions" />
+          </div>
+
+          <div id="release-archive-list" class="archive-list"></div>
+
+          <div class="drive-footer-bar">
+            <span style="font-size: 0.82rem; color: var(--muted);">
+              Hosted in Google Drive folder <code>Buck_me.version</code> (<code>anyoneWithLink</code> reader) and GitHub Releases.
+            </span>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <a class="btn-drive-sm stash" href="https://github.com/prestonthorne177/buckin-la-stash/releases" target="_blank" rel="noopener noreferrer">GitHub Stash Releases</a>
+              <a class="btn-drive-sm" href="https://drive.google.com/drive/folders/1YyTissXht6n_EVvt2-Uo7WfznMTp6Oo0" target="_blank" rel="noopener noreferrer">Open Google Drive Folder</a>
+              <a class="btn-drive-sm" href="https://drive.google.com/uc?export=download&amp;id=13lp9wA3EKBZbQzzxVZvffkTYwyxJSPv-" target="_blank" rel="noopener noreferrer">OTA update-manifest.json</a>
+              <a class="btn-drive-sm" href="https://drive.google.com/file/d/1eqvdottJailbO2XRaPKLUZZoZuVEvecD/view" target="_blank" rel="noopener noreferrer">Read README-Friends.md</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="steps-strip">
+          <div class="step-box">
+            <span class="step-num">Step 1 &middot; Download APK</span>
+            <h4 style="margin: 6px 0 4px;">Pick Stash v2.0.0 or Friends v11.0</h4>
+            <p style="font-size: 0.85rem; color: var(--muted);">
+              Tap the <strong>Buckin La Stash v2.0.0</strong> button for the latest black-and-emerald standalone edition. Both apps install cleanly side by side.
+            </p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">Step 2 &middot; Android Install</span>
+            <h4 style="margin: 6px 0 4px;">Approve Sideload Prompt</h4>
+            <p style="font-size: 0.85rem; color: var(--muted);">
+              Open the downloaded <code>.apk</code> from your browser or Files app and grant your system installer permission. Supports Android 8.0 through Android 16.
+            </p>
+          </div>
+          <div class="step-box">
+            <span class="step-num">Step 3 &middot; Verify Digest</span>
+            <h4 style="margin: 6px 0 4px;">Confirm Checksum &amp; Signature</h4>
+            <p style="font-size: 0.85rem; color: var(--muted);">
+              Verify the SHA-256 digest matches the card above, and inside the app open <strong>Settings &rarr; Security Shield</strong> to verify pinned certs (<code>10/10</code> audit).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">About Buckin La Stash &middot; Architecture &amp; Philosophy</span>
+          <h2>Why Buckin La Stash Exists</h2>
+          <p>
+            Modern finance tools almost always demand bank credentials, push monthly subscription paywalls, harvest spending telemetry for credit ads, or leave goals and pocket money tangled together so one careless purchase quietly breaks savings plans. <strong>Buckin La Stash</strong> strips away all external dependencies and keeps every number deterministic, auditable, and strictly on your device.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card">
+            <h3>Native Kotlin &amp; Jetpack Compose</h3>
+            <p>
+              Compiled directly to lean ARM/Android bytecode under 2 MB with R8 tree shaking enabled. Cold startups take fractions of a second without heavyweight JavaScript bridges, third-party ad SDKs, or analytics libraries.
+            </p>
+          </article>
+          <article class="about-card">
+            <h3>Isolated Multi-Vault Design</h3>
+            <p>
+              <code>com.buckinlastash.app</code> ships with its own package namespace, emerald Green B emblem, standalone keystore signature, and clean empty starter save so users can test updates alongside BuckMe builds effortlessly.
+            </p>
+          </article>
+          <article class="about-card">
+            <h3>Honest Privacy Scope</h3>
+            <p>
+              Zero backend servers operate anywhere for this app. Network requests occur strictly when you manually check GitHub Releases for signed APK updates, refresh daily FX rates, or optionally invoke a BYOK AI endpoint in BuckAdvisor.
+            </p>
+          </article>
+        </div>
+
+        <div class="bento">
+          <article class="bento-card">
+            <div class="bento-icon"><img src="assets/nav-buck.svg" alt="" /></div>
+            <h3>Distance-Based Goal Pears</h3>
+            <p>Each savings goal runs its own 18-level Pear tier and scenic world progression driven by percentage completion rather than flat dollar amounts.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-icon"><img src="assets/nav-txns.svg" alt="" /></div>
+            <h3>Integer-Cents Undo Safety</h3>
+            <p>Checking shortfalls split across goals proportionally in integer cents and undo symmetrically to zero drift.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-icon"><img src="assets/nav-ai.svg" alt="" /></div>
+            <h3>Local + BYOK Advisor</h3>
+            <p>Reads local save state directly offline and optionally connects to Gemini AI Studio, Vertex Express, Groq, or OpenRouter.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-icon"><img src="assets/nav-loans.svg" alt="" /></div>
+            <h3>Loans &amp; Wishlist Timers</h3>
+            <p>Track friend IOU balances with auto-deduct toggles and pause impulse spending with 24h&ndash;72h countdowns.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-icon"><img src="assets/nav-networth.svg" alt="" /></div>
+            <h3>Payday &amp; Receipt Sync</h3>
+            <p>Reconciles fortnightly allowance, investment splits, and receipt text safely without double-counting prior entries.</p>
+          </article>
+          <article class="bento-card">
+            <div class="bento-icon"><img src="assets/logo-stash.svg" alt="" /></div>
+            <h3>Hardware Keystore Shield</h3>
+            <p>AES-256-GCM encrypted preferences, optional biometrics, PBKDF2 passwords, tapjacking guard, and cert verification.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Licences, Privacy & Checksum Verification Section -->
+    <section id="licences">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Open-Source Licences &amp; Binary Attestation</span>
+          <h2>Licences, Dependencies &amp; Signing Verification</h2>
+          <p>
+            Full transparency on open-source licensing, upstream Android Jetpack libraries compiled inside the APK, and exact command-line checks anyone can run to verify APK authenticity before sideloading.
+          </p>
+        </div>
+
+        <div class="licence-grid">
+          <div class="licence-box">
+            <span class="pill" style="width:fit-content;">MIT License &middot; Web Hub &amp; Assets</span>
+            <h3>Open-Source Software Licence</h3>
+            <p style="font-size:0.9rem;color:var(--muted);">
+              This official website portal, Phone Emulator JavaScript engine, exported vector SVGs, and documentation are released under the permissive <strong>MIT License</strong> (<code>Copyright &copy; 2026 Preston / Buckin La Stash</code>). Permission is granted free of charge to copy, modify, publish, distribute, or host forks openly provided copyright and licence notices remain intact.
+            </p>
+            <pre class="formula-box">MIT License — Copyright (c) 2026 Preston (Buckin La Stash)
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.</pre>
+            <a class="btn btn-secondary btn-sm" style="width:fit-content;" href="https://github.com/prestonthorne177/buckin-la-stash/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">View Full LICENSE File on GitHub</a>
+          </div>
+
+          <div class="licence-box">
+            <span class="pill" style="width:fit-content;">Upstream Android Attributions</span>
+            <h3>Core Libraries &amp; Verify Commands</h3>
+            <table class="attrib-table">
+              <thead>
+                <tr>
+                  <th>Component</th>
+                  <th>Scope</th>
+                  <th>Licence</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>AndroidX Compose &amp; Material 3</td>
+                  <td>Adaptive UI, Canvas &amp; Animations</td>
+                  <td>Apache-2.0</td>
+                </tr>
+                <tr>
+                  <td>AndroidX DataStore &amp; Lifecycle</td>
+                  <td>Reactive State &amp; Coroutines</td>
+                  <td>Apache-2.0</td>
+                </tr>
+                <tr>
+                  <td>Kotlin Standard Library &amp; Coroutines</td>
+                  <td>Safe Async I/O &amp; Immutable State</td>
+                  <td>Apache-2.0</td>
+                </tr>
+                <tr>
+                  <td>Custom Buckin La Stash Art &amp; SFX</td>
+                  <td>Pear Vectors, B Emblem &amp; Audio</td>
+                  <td>Original / MIT</td>
+                </tr>
+              </tbody>
+            </table>
+            <pre class="formula-box"># Verify SHA-256 checksum &amp; signing cert via Android SDK build-tools:
+sha256sum BuckinLaStash-v2.0.apk
+apksigner verify --print-certs BuckinLaStash-v2.0.apk
+# Expected Stash Cert SHA-256:
+# 0c23e65c75a9083e26cd872fd726a63d3a4b525eea9f88482680e0a6e108a208</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Donate & Open Source Support -->
+    <section id="donate">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Free Forever &middot; Zero Ads &middot; Community Backed</span>
+          <h2>Donate &amp; Support Buckin La Stash</h2>
+          <p>
+            Buckin La Stash never puts Paywalls, subscriptions, banner ads, or data brokers between you and your pocket money. If this tool helps you hit savings goals cleanly, you can back open-source development on GitHub or contribute feedback directly.
+          </p>
+        </div>
+
+        <div class="donate-grid">
+          <div class="donate-card">
+            <span class="pill" style="width: fit-content; background: rgba(250, 204, 21, 0.14); border-color: rgba(250, 204, 21, 0.42); color: #fef08a;">
+              Back Development
+            </span>
+            <h3 style="font-size: 1.35rem; font-weight: 900;">Sponsor or Star on GitHub</h3>
+            <p style="font-size: 0.92rem; color: var(--muted);">
+              Starring the public repository boosts discoverability for other Android users looking for true offline budgeting tools, and GitHub Sponsors directly supports ongoing UI polish, new Pear tiers, and device compatibility testing.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
+              <a class="btn btn-emerald" href="https://github.com/sponsors/prestonthorne177" target="_blank" rel="noopener noreferrer">
+                Sponsor on GitHub
+              </a>
+              <a class="btn btn-primary" href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">
+                Star Buckin La Stash Repo
+              </a>
+            </div>
+          </div>
+
+          <div class="donate-card">
+            <span class="pill" style="width: fit-content;">Community &amp; Issue Reporting</span>
+            <h3 style="font-size: 1.35rem; font-weight: 900;">Suggest Ideas &amp; Report Device Bugs</h3>
+            <p style="font-size: 0.92rem; color: var(--muted);">
+              Found an edge case on a specific Samsung, Pixel, Xiaomi, or Oppo display size? Open an issue directly on GitHub or compare checksums cleanly across releases.
+            </p>
+            <div class="oss-badges">
+              <span class="pill">MIT License</span>
+              <span class="pill">Zero Trackers</span>
+              <span class="pill">Android 8.0&ndash;16</span>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px;">
+              <a class="btn btn-secondary" href="https://github.com/prestonthorne177/buckin-la-stash/issues" target="_blank" rel="noopener noreferrer">
+                Open GitHub Issues
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">Questions &amp; Answers</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>What is the difference between Buckin La Stash v2.0.0 and BuckMe v11.0.0?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              Both share the latest v11 vault mathematics, 18 Distance Goal Pears, upgraded Transactions UI, and BuckAdvisor AI engine. <strong>Buckin La Stash v2.0.0</strong> (<code>com.buckinlastash.app</code>) features the Obsidian Black &amp; Emerald Green branding, clean empty starter save, manual-only GitHub Releases updates, and its own signing keystore so it installs cleanly alongside BuckMe without conflicts.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>Does Buckin La Stash upload my balances, goals, or receipts anywhere?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              No. Everything writes strictly to encrypted hardware Keystore preferences on your phone (<code>usesCleartextTraffic="false"</code> and <code>allowBackup="false"</code>). The only optional outbound prompts occur if you enter your own BYOK AI key inside BuckAdvisor or manually tap Check Updates.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>How can I verify that an APK downloaded from Google Drive or GitHub was not tampered with?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              Run <code>sha256sum BuckinLaStash-v2.0.apk</code> and verify it equals <code>8de36d381c0a8f05522c0097523b7c5dd5cedcd24a768ec856bf9e62055da011</code>, or check <strong>Settings &rarr; Security Shield</strong> inside the app to inspect the live runtime certificate pin (<code>0c23e65c...e108a208</code>).
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q">
+              <span>How did v2.0.0 / v11.0.0 fix the -$92 undo bug from earlier versions?</span>
+              <span class="faq-toggle">+</span>
+            </button>
+            <div class="faq-a">
+              You can test this directly inside the live Phone Emulator at the top of this page: spending <code>$92.00</code> when Checking holds <code>$76.00</code> records <code>appliedCheckingDeltaAud = -76.00</code> and <code>appliedGoalDeltas = -16.00</code> in integer cents. Undoing restores those exact bucket offsets so <code>$76.12</code> always returns precisely to <code>$168.12</code>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#emulator">Phone Emulator</a>
+        <a href="#how-to-use">How-To Guide</a>
+        <a href="#pears">18 Pears &amp; Gradients</a>
+        <a href="#algorithms">Algorithms</a>
+        <a href="#downloads">Downloads &amp; Drive</a>
+        <a href="#licences">Licences</a>
+        <a href="#donate">Donate</a>
+        <a href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+        <a href="https://prestonthorne177.github.io/buckin-la-stash/" target="_blank" rel="noopener noreferrer">Live Stash Site</a>
+      </div>
+      <p>
+        <strong>Buckin La Stash v2.0.0</strong> (<code>com.buckinlastash.app</code>, <code>versionCode 2</code>) &middot; Signing Cert SHA-256: <code>0c23e65c75a9083e26cd872fd726a63d3a4b525eea9f88482680e0a6e108a208</code>
+      </p>
+      <p style="margin-top: 6px;">
+        <strong>BuckMe v11.0.0</strong> (<code>com.buckme.pocket</code>, <code>versionCode 57</code>) &middot; Signing Cert SHA-256: <code>72f60d8754c3e859522a0d1236d33b74f43ee915582b7e6d9efc233a64100923</code>
+      </p>
+      <p style="margin-top: 6px;">
+        Obsidian Black &amp; Emerald Green Edition &middot; MIT Licensed Open-Source Portal &middot; 100% Offline Vault Storage
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
