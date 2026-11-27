@@ -105,15 +105,16 @@ div[id] {
 }
 
 .brand-mark {
-  width: 36px;
-  height: 36px;
-  border-radius: 11px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
   display: grid;
   place-items: center;
-  padding: 4px;
-  background: linear-gradient(145deg, #022c22, #047857, #10b981);
-  border: 1px solid rgba(52, 211, 153, 0.45);
+  padding: 0;
+  background: transparent;
+  border: 0;
   box-shadow: var(--glow);
+  overflow: hidden;
 }
 
 .brand-mark img {
@@ -1914,7 +1915,331 @@ footer {
   filter: grayscale(0.45);
 }
 
+/* In-Phone Light Mode, Boot Splash & 4-Step Easy Setup Wizard */
+.emu-bezel.emu-light {
+  background: #ecfdf5;
+  color: #06281b;
+}
+
+.emu-bezel.emu-light .emu-statusbar,
+.emu-bezel.emu-light .emu-appbar,
+.emu-bezel.emu-light .emu-bottom-nav,
+.emu-bezel.emu-light .emu-gesture-bar {
+  background: #f3fdf8;
+  color: #064e3b;
+  border-color: #a7f3d0;
+}
+
+.emu-bezel.emu-light .emu-box,
+.emu-bezel.emu-light .emu-goal-card,
+.emu-bezel.emu-light .emu-tx-row {
+  background: #ffffff;
+  color: #06281b;
+  border-color: #a7f3d0;
+}
+
+.emu-bezel.emu-light .emu-act-btn {
+  background: #d1fae5;
+  color: #064e3b;
+  border-color: #34d399;
+}
+
+.emu-bezel.emu-light .emu-act-btn.danger {
+  background: #ffe4e6;
+  color: #9f1239;
+  border-color: #fda4af;
+}
+
+.emu-bezel.emu-light .emu-chat-bubble.ai {
+  background: #ffffff;
+  color: #06281b;
+}
+
+.emu-bezel.emu-light .emu-pill-btn {
+  background: #d1fae5;
+  color: #065f46;
+  border-color: #10b981;
+}
+
+.emu-splash,
+.emu-wizard {
+  position: absolute;
+  inset: 0;
+  z-index: 35;
+  display: none;
+  flex-direction: column;
+  background: radial-gradient(circle at 50% 24%, rgba(16, 185, 129, 0.35), #020704 75%);
+  padding: 22px 18px;
+}
+
+.emu-splash.open,
+.emu-wizard.open {
+  display: flex;
+}
+
+.emu-splash {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 14px;
+}
+
+.emu-wizard {
+  justify-content: space-between;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+/* Automated 8-Test QA Runner Panel */
+.qa-panel {
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-bright);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.qa-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.04);
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+}
+
+.qa-status {
+  font-size: 0.7rem;
+  font-weight: 900;
+  padding: 3px 9px;
+  border-radius: 999px;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.qa-status.idle {
+  background: rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+}
+
+.qa-status.run {
+  background: rgba(250, 204, 21, 0.22);
+  color: #fef08a;
+}
+
+.qa-status.pass {
+  background: rgba(16, 185, 129, 0.24);
+  color: #6ee7b7;
+}
+
+.qa-status.fail {
+  background: rgba(225, 29, 72, 0.25);
+  color: #fecdd3;
+}
+
+/* How Everything Works Architecture & Explorer */
+.arch-pipeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.arch-node {
+  border-radius: var(--radius-md);
+  background: linear-gradient(160deg, rgba(6, 78, 59, 0.36), rgba(3, 10, 6, 0.94));
+  border: 1px solid var(--border-bright);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.arch-step {
+  font-size: 0.72rem;
+  font-weight: 900;
+  color: var(--mint);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.how-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.how-tab-btn {
+  border: 1px solid var(--border);
+  background: rgba(16, 185, 129, 0.06);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 9px 15px;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.how-tab-btn.active {
+  background: linear-gradient(135deg, var(--emerald), var(--emerald-bright));
+  border-color: transparent;
+  color: #ecfdf5;
+}
+
+.how-tab-panel {
+  display: none;
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 26px;
+}
+
+.how-tab-panel.active {
+  display: block;
+}
+
+/* User Feedback System */
+.feedback-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.feedback-form {
+  border-radius: var(--radius-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border-bright);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field-group label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #a7f3d0;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.site-input,
+.site-select,
+.site-textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #020704;
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.site-input:focus,
+.site-select:focus,
+.site-textarea:focus {
+  border-color: var(--neon);
+}
+
+.star-row {
+  display: flex;
+  gap: 8px;
+}
+
+.star-btn {
+  border: 1px solid var(--border);
+  background: rgba(16, 185, 129, 0.06);
+  color: #6b7280;
+  border-radius: 10px;
+  width: 40px;
+  height: 38px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.star-btn.active {
+  border-color: var(--gold);
+  background: rgba(250, 204, 21, 0.16);
+  color: var(--gold);
+}
+
+.feedback-receipt {
+  display: none;
+  border-radius: 14px;
+  padding: 14px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid var(--neon);
+  color: #ecfdf5;
+  font-size: 0.86rem;
+}
+
+.feedback-receipt.show {
+  display: block;
+}
+
+/* Join the Discord Bottom Banner */
+.discord-banner {
+  border-radius: 28px;
+  padding: 34px 30px;
+  background: linear-gradient(135deg, rgba(6, 78, 59, 0.56), rgba(4, 15, 10, 0.94) 55%, rgba(88, 101, 242, 0.28));
+  border: 1.5px solid rgba(52, 211, 153, 0.45);
+  box-shadow: var(--shadow);
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.discord-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.discord-pill {
+  padding: 5px 11px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  background: rgba(88, 101, 242, 0.18);
+  border: 1px solid rgba(129, 140, 248, 0.42);
+  color: #e0e7ff;
+}
+
+.btn-discord {
+  background: linear-gradient(135deg, #4f46e5, #5865f2, #10b981);
+  color: #fff;
+  box-shadow: 0 12px 32px rgba(88, 101, 242, 0.35);
+}
+
 @media (max-width: 1020px) {
+  .arch-pipeline,
+  .feedback-grid,
+  .discord-banner {
+    grid-template-columns: 1fr;
+  }
   .emulator-grid,
   .hero-grid,
   .guide-row,

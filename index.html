@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Buckin La Stash v2.0.0 — Official Android Vault, Phone Emulator &amp; Downloads</title>
-  <meta name="description" content="Official Obsidian Black &amp; Emerald Green portal for Buckin La Stash v2.0.0 — 100% offline Android cash vault, flagship interactive Phone Emulator, 18-tier Living Pear gallery, algorithm specs, Commercial Revenue-Share Licence (30%–50%), and gated signed APK downloads." />
+  <meta name="description" content="Official Obsidian Black &amp; Emerald Green portal for Buckin La Stash v2.0.0 — 100% isolated personal Android vault, automated test Phone Emulator, 18-tier Living Pear gallery, interactive architecture guide, app feedback, Discord hub, and Commercial Revenue-Share Licence (30%–50%)." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-stash.svg" />
   <link rel="stylesheet" href="styles.css" />
   <script src="app.js" defer></script>
 </head>
@@ -23,13 +24,13 @@
       <nav id="nav-links" class="nav-links" aria-label="Primary navigation">
         <a href="#home">Home</a>
         <a href="#emulator">Emulator</a>
+        <a href="#how-it-works">How It Works</a>
         <a href="#how-to-use">Guide</a>
         <a href="#pears">Pears</a>
-        <a href="#algorithms">Math</a>
         <a href="#downloads">Downloads</a>
-        <a href="#about">About</a>
         <a href="#licences">Licences</a>
-        <a href="#donate">Donate</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#discord">Discord</a>
         <a class="nav-gh" href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">
           <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
             <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
@@ -76,11 +77,11 @@
           <div class="hero-showcase" aria-label="Buckin La Stash visual card and mascot preview">
             <div class="stash-card">
               <div class="stash-card-top">
-                <span>BUCKIN LA STASH // OBSIDIAN VAULT</span>
-                <span>AUD &bull; CHECKING + GOALS</span>
+                <span>YOUR LOCAL STASH // SAMPLE PREVIEW</span>
+                <span>AUD &bull; ISOLATED DEVICE VAULT</span>
               </div>
               <div class="stash-balance">$1,480.00</div>
-              <div class="stash-split">Pocket $320.00 &middot; Goals $1,160.00 &middot; Invest $3,573.91</div>
+              <div class="stash-split">Pocket $320.00 &middot; Goals $1,160.00 &middot; Own Save ($0 Start)</div>
               <div class="stash-pill">
                 <span>Active Split Rule: 25% Goals</span>
                 <span>Lv.16 Suit Pear Unlocked</span>
@@ -128,10 +129,10 @@
     <section id="emulator">
       <div class="container">
         <div class="sec-head">
-          <span class="pill">Flagship Interactive Android Simulator</span>
-          <h2>Experience Every Feature Live Inside the Phone</h2>
+          <span class="pill">Interactive Live Test Emulator &middot; Not Tied to Any Account</span>
+          <h2>Test Buckin La Stash Live (With Automated 8-Test QA Runner)</h2>
           <p>
-            Interact with the full hardware-modeled Obsidian-Emerald Android emulator: press the <strong>side Power button</strong> to engage the Biometric Fingerprint Lock Screen, adjust <strong>Volume + / -</strong> to test real Web Audio chimes, open full <strong>+ Add Cash</strong> &amp; <strong>- Log Spend</strong> dialogs (with live Goal-Overflow alerts), create custom <strong>Distance Goals</strong>, view the dynamic <strong>SVG Spending Donut</strong>, inspect <strong>Wishlist 48h timers</strong>, trigger animated <strong>Pear Level-Up Confetti Cutscenes</strong>, and run the <strong>8-Point Security Shield Audit</strong>.
+            Every install of <strong>Buckin La Stash</strong> starts cleanly at <code>$0.00</code> on your own phone — completely separate and never connected to Preston&rsquo;s personal save or anyone else&rsquo;s account. Run the <strong>Automated 8-Test Live QA Suite</strong> below, launch the <strong>Boot Splash + 4-Step Easy Setup Wizard</strong>, toggle Dark/Light themes, export real <code>.stashvault</code> / <code>CSV</code> backups, or test every button inside the phone chassis directly.
           </p>
         </div>
 
@@ -142,7 +143,7 @@
             <button id="emu-hw-vol-dn" class="emu-hw-vol-dn" type="button" title="Hardware Volume Down (SFX -)"></button>
             <button id="emu-hw-power" class="emu-hw-power" type="button" title="Hardware Power / Lock Vault Screen"></button>
 
-            <div class="emu-bezel">
+            <div id="emu-bezel" class="emu-bezel">
               <div class="emu-statusbar">
                 <span>21:00</span>
                 <span class="emu-camera-dot" aria-hidden="true"></span>
@@ -155,6 +156,7 @@
                   <span>Buckin La Stash</span>
                 </div>
                 <div style="display:flex;gap:5px;align-items:center;">
+                  <button id="emu-theme-btn" class="emu-pill-btn" type="button" title="Toggle Obsidian Dark / Light Mint theme">DARK</button>
                   <button id="emu-sfx-btn" class="emu-pill-btn" type="button" title="Mute or unmute Web Audio SFX">SFX ON</button>
                   <button id="emu-currency-btn" class="emu-pill-btn" type="button" title="Toggle AUD / THB currency">AUD</button>
                 </div>
@@ -190,6 +192,16 @@
               <div class="emu-gesture-bar" aria-hidden="true">
                 <span class="emu-gesture-pill"></span>
               </div>
+
+              <!-- In-Phone Boot Splash Screen -->
+              <div id="emu-splash" class="emu-splash" aria-label="App Boot Splash">
+                <img src="assets/logo-stash.svg" width="84" height="84" alt="Buckin La Stash Logo" style="box-shadow:0 16px 38px rgba(16,185,129,0.42);border-radius:20px;" />
+                <div style="font-size:1.3rem;font-weight:900;color:#ecfdf5;">Buckin La Stash</div>
+                <div style="font-size:0.78rem;color:#6ee7b7;font-weight:700;">AES-256-GCM Offline Vault Booting...</div>
+              </div>
+
+              <!-- In-Phone 4-Step Independent Easy Setup Wizard -->
+              <div id="emu-wizard" class="emu-wizard" aria-label="Independent Local Vault Setup Wizard"></div>
 
               <!-- In-Phone Modal Dialog (Tap Card, Cash In, Log Spend, New Goal, Audit) -->
               <div id="emu-modal" class="emu-modal" role="dialog" aria-modal="true" aria-labelledby="emu-modal-title">
@@ -239,11 +251,11 @@
               <div class="preset-grid">
                 <button type="button" class="preset-btn active" data-preset="overspend">
                   <strong>$168.12 - $92 Undo Proof</strong><br />
-                  <span style="font-size:0.74rem;color:var(--muted);">Reproduces old overspend bug safely</span>
+                  <span style="font-size:0.74rem;color:var(--muted);">Generic test vault for overflow math</span>
                 </button>
                 <button type="button" class="preset-btn" data-preset="empty">
                   <strong>Empty Clean Save ($0.00)</strong><br />
-                  <span style="font-size:0.74rem;color:var(--muted);">Identical to public v2.0.0 APK start</span>
+                  <span style="font-size:0.74rem;color:var(--muted);">Not tied to anyone&rsquo;s account</span>
                 </button>
                 <button type="button" class="preset-btn" data-preset="rich">
                   <strong>Rich Pear ($580.00)</strong><br />
@@ -254,6 +266,23 @@
                   <span style="font-size:0.74rem;color:var(--muted);">Lv.18 Crowned Tycoon status</span>
                 </button>
               </div>
+            </div>
+
+            <div class="qa-panel" id="qa-runner">
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+                <div>
+                  <span class="pill" style="width:fit-content;">Automated Live App Verification</span>
+                  <h3 style="margin-top:8px;">Run 8 Real End-to-End Tests Inside Phone</h3>
+                </div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                  <button type="button" class="btn btn-emerald btn-sm" id="qa-run-all-btn">Run All 8 Tests Live</button>
+                  <button type="button" class="btn btn-secondary btn-sm" id="qa-boot-wizard-btn">Boot + Setup Wizard</button>
+                </div>
+              </div>
+              <p style="font-size:0.86rem;color:var(--muted);">
+                Watch the phone screen step automatically through isolated <code>$0.00</code> startup, input sanitization, <code>$168.12</code> split deposit, <code>-$92.00</code> goal overflow, exact Undo recovery, Goal Pear rank progression, offline Advisor query, and Biometric Keystore locking.
+              </p>
+              <div id="qa-list" class="qa-list"></div>
             </div>
 
             <div class="control-card">
@@ -280,6 +309,119 @@
               <pre id="emu-telemetry" class="telemetry-box"></pre>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Everything Works Architecture & Interactive Explorer -->
+    <section id="how-it-works">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">System Architecture &amp; Data Flow</span>
+          <h2>How Everything Inside Buckin La Stash Actually Works</h2>
+          <p>
+            No black boxes and no mystery cloud sync. Follow how user inputs move from Jetpack Compose cards through integer-cents accounting into hardware-encrypted storage on your own phone — completely independent of Preston&rsquo;s or anyone else&rsquo;s save.
+          </p>
+        </div>
+
+        <div class="arch-pipeline">
+          <div class="arch-node">
+            <span class="arch-step">Stage 01 &middot; Compose UI</span>
+            <h4>Zero-Bloat Native Input</h4>
+            <p style="font-size:0.84rem;color:var(--muted);">
+              <code>parseCleanAmount</code> strips currency glyphs and validates numbers before touching balances.
+            </p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-step">Stage 02 &middot; Integer Math</span>
+            <h4>StashAlgorithmEngine</h4>
+            <p style="font-size:0.84rem;color:var(--muted);">
+              Computes exact 64-bit integer cents across Checking and Goals, saving per-vault deltas on every transaction.
+            </p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-step">Stage 03 &middot; Dual Pears</span>
+            <h4>PearProgression &amp; Worlds</h4>
+            <p style="font-size:0.84rem;color:var(--muted);">
+              Updates Main Wallet tier by dollar stash and each Goal Pear independently by 0%&ndash;100% completion distance.
+            </p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-step">Stage 04 &middot; Local Keystore</span>
+            <h4>AES-256-GCM Sealed Save</h4>
+            <p style="font-size:0.84rem;color:var(--muted);">
+              Writes strictly to your phone&rsquo;s encrypted storage (<code>allowBackup=false</code>, zero servers, optional biometrics).
+            </p>
+          </div>
+        </div>
+
+        <div class="how-tabs" role="tablist" aria-label="How everything works deep dives">
+          <button type="button" class="how-tab-btn active" data-howtab="isolation">1. Separate From Preston&rsquo;s Account</button>
+          <button type="button" class="how-tab-btn" data-howtab="math">2. Vault Split &amp; Exact Undo</button>
+          <button type="button" class="how-tab-btn" data-howtab="pears">3. Goal Pear Ladder</button>
+          <button type="button" class="how-tab-btn" data-howtab="advisor">4. Offline &amp; BYOK Advisor</button>
+          <button type="button" class="how-tab-btn" data-howtab="updates">5. Manual GitHub Updates</button>
+          <button type="button" class="how-tab-btn" data-howtab="audio">6. Synth SFX &amp; Watch Alerts</button>
+        </div>
+
+        <div id="how-panel-isolation" class="how-tab-panel active">
+          <h3 style="margin-bottom:8px;">100% Isolated Personal Vault — Zero Account Linkage</h3>
+          <p style="color:var(--muted);margin-bottom:10px;">
+            In <code>Buckin La Stash v2.0.0</code> (<code>app/build.gradle.kts</code>), <code>SEED_PRESTON_HISTORY</code> is permanently hardcoded to <code>false</code> and <code>IS_PUBLIC_STASH_EDITION</code> is hardcoded to <code>true</code>. Every Android device installing the APK starts with a blank <code>$0.00</code> empty ledger, zero pre-filled balances, zero external family history, and zero cloud logins.
+          </p>
+          <p style="color:var(--muted);">
+            Your save file lives inside a local hardware Keystore-wrapped encrypted preference store (<code>stash_vault_enc_v5</code> protected by <code>stash_vault_aes256_v5</code>) generated uniquely inside your own Android OS sandbox. Nobody else — including Preston — can view, edit, or sync into your vault unless you explicitly export a <code>.stashvault</code> backup file yourself.
+          </p>
+        </div>
+
+        <div id="how-panel-math" class="how-tab-panel">
+          <h3 style="margin-bottom:8px;">Why Checking + Goals Never Drift on Spend or Undo</h3>
+          <p style="color:var(--muted);margin-bottom:10px;">
+            When you add income, <code>reconcileGotBuckedSync</code> allocates <code>autoSaveGoalPct</code> into your active Goal and places the remainder in Checking — recorded in exact cents. When a spend exceeds Checking (such as <code>-$92.00</code> on a <code>$76.00</code> pocket balance with <code>$92.12</code> in Goals), <code>applySpendToVault</code> drains Checking to <code>$0.00</code> cleanly and covers the remaining <code>$16.00</code> proportionally across funded Goals using Largest Remainder math.
+          </p>
+          <p style="color:var(--muted);">
+            Crucially, the transaction object stores both <code>appliedCheckingDeltaAud</code> (<code>-76.00</code>) and <code>appliedGoalDeltas</code> (<code>-16.00</code>). Tapping Undo calls <code>reverseTransactionOnVault</code>, subtracting those exact recorded offsets — restoring <code>$76.00 + $92.12 = $168.12</code> with zero phantom cash creation.
+          </p>
+        </div>
+
+        <div id="how-panel-pears" class="how-tab-panel">
+          <h3 style="margin-bottom:8px;">Two Independent 18-Tier Pear Ladders (Wallet vs. Per-Goal)</h3>
+          <p style="color:var(--muted);margin-bottom:10px;">
+            <code>PearProgression.tierForMoney(totalAud)</code> ranks your overall liquid stash along dollar milestones (<code>$0 -> Lv.1 Rock Bottom</code>, <code>$150 -> Lv.4 Good Pear / App Gradients</code>, <code>$200 -> Lv.5 Better Pear / SVG Styles</code>, <code>$500 -> Lv.11 Rich Pear</code>, <code>$5,000+ -> Lv.18 Vault Legend</code>).
+          </p>
+          <p style="color:var(--muted);">
+            Meanwhile, every individual Goal Card evaluates <code>goalTierForProgress(savedAud, targetAud)</code> independently using percentage completion (<code>0%</code> through <code>100%</code>), driving its own Pear artwork and auto-advancing scenic backdrop through all 18 tiers regardless of whether the goal target is <code>$50</code> or <code>$10,000</code>.
+          </p>
+        </div>
+
+        <div id="how-panel-advisor" class="how-tab-panel">
+          <h3 style="margin-bottom:8px;">On-Device Budget Advisor + Optional BYOK Key Routing</h3>
+          <p style="color:var(--muted);margin-bottom:10px;">
+            <code>BudgetAdvisorEngine</code> inspects your current Checking balance, Goal targets, Loans, Wishlist cooldowns, and fortnightly allowance locally in Kotlin — answering safe daily spend, ETA dates, and rank impacts in milliseconds with Wi-Fi completely turned off.
+          </p>
+          <p style="color:var(--muted);">
+            If you optionally paste your own API key in the Advisor drawer, <code>GeminiAdvisorClient</code> automatically detects Google AI Studio, Vertex AI Express, Groq, or OpenRouter tokens, verifies connectivity via a live Test Connection call, and still falls back cleanly to local computation if offline.
+          </p>
+        </div>
+
+        <div id="how-panel-updates" class="how-tab-panel">
+          <h3 style="margin-bottom:8px;">Manual-Only GitHub Releases + Pinned Certificate Check</h3>
+          <p style="color:var(--muted);margin-bottom:10px;">
+            In the public Buckin La Stash edition, background polling alarms and boot timers are disabled completely (<code>ManualUpdatePollReceiver</code> leaves background scheduling off). No update requests ever leave your device automatically.
+          </p>
+          <p style="color:var(--muted);">
+            Only when you open <strong>Settings &rarr; Updates</strong> and tap <strong>Check GitHub Updates</strong> does <code>StashUpdateManager</code> fetch the latest release JSON over HTTPS, verify the SHA-256 checksum, and confirm the APK release signature matches pinned key digest <code>0c23e65c...e108a208</code> before launching Android's package installer.
+          </p>
+        </div>
+
+        <div id="how-panel-audio" class="how-tab-panel">
+          <h3 style="margin-bottom:8px;">Zero-Clip Synth Audio Engine &amp; Watch Bridge</h3>
+          <p style="color:var(--muted);margin-bottom:10px;">
+            Instead of shipping bloated <code>.mp3</code> files, <code>SoundEffectsManager</code> synthesizes PCM waveform chimes on demand using Android Media/Game audio attributes so sound effects still play clearly on modern One UI devices even when system Touch Sounds are muted.
+          </p>
+          <p style="color:var(--muted);">
+            Optional Watch alerts mirror payday deposits, rank evolutions, and update availability to paired Android/Galaxy watches via standard system notification channels, with automatic auto-dismiss timers so notifications never stack stale clutter.
+          </p>
         </div>
       </div>
     </section>
@@ -1221,6 +1363,126 @@ apksigner verify --print-certs BuckinLaStash-v2.0.apk
         </div>
       </div>
     </section>
+    <!-- App Feedback System (Buckin La Stash & BuckMe) -->
+    <section id="feedback">
+      <div class="container">
+        <div class="sec-head">
+          <span class="pill">User Feedback &amp; Bug Reports</span>
+          <h2>Send App Feedback for BuckMe &amp; Buckin La Stash</h2>
+          <p>
+            Have an idea for a new Pear tier, found a bug on a specific Android model, or want to leave feedback on <strong>Buckin La Stash v2.0.0</strong> or <strong>BuckMe v11.0.0</strong>? Rate your experience below and submit directly as a formatted GitHub Issue or copy it cleanly to post in our Discord feedback channels.
+          </p>
+        </div>
+
+        <div class="feedback-grid">
+          <form id="feedback-form" class="feedback-form" onsubmit="return false;">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div class="field-group">
+                <label for="fb-app">App / Edition</label>
+                <select id="fb-app" class="site-select">
+                  <option value="Buckin La Stash v2.0.0">Buckin La Stash v2.0.0</option>
+                  <option value="BuckMe v11.0.0">BuckMe v11.0.0</option>
+                  <option value="Interactive Web Phone Emulator">Interactive Web Phone Emulator</option>
+                  <option value="Official Website &amp; Downloads">Official Website &amp; Downloads</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="fb-cat">Feedback Type</label>
+                <select id="fb-cat" class="site-select">
+                  <option value="Feature Idea">Feature Idea / Suggestion</option>
+                  <option value="Bug Report">Bug Report</option>
+                  <option value="UI &amp; Polish">UI / Theme Feedback</option>
+                  <option value="General Review">General Review</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label>Overall Rating</label>
+              <div class="star-row" role="group" aria-label="Rate app from 1 to 5 stars">
+                <button type="button" class="star-btn active" data-star="1" aria-label="1 star">&#9733;</button>
+                <button type="button" class="star-btn active" data-star="2" aria-label="2 stars">&#9733;</button>
+                <button type="button" class="star-btn active" data-star="3" aria-label="3 stars">&#9733;</button>
+                <button type="button" class="star-btn active" data-star="4" aria-label="4 stars">&#9733;</button>
+                <button type="button" class="star-btn active" data-star="5" aria-label="5 stars">&#9733;</button>
+              </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+              <div class="field-group">
+                <label for="fb-device">Phone / Android Version (Optional)</label>
+                <input id="fb-device" class="site-input" type="text" placeholder="e.g. Samsung S24 Ultra, Android 15" />
+              </div>
+              <div class="field-group">
+                <label for="fb-title">Short Summary Title</label>
+                <input id="fb-title" class="site-input" type="text" placeholder="e.g. Goal Pear animation feels super smooth" />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="fb-body">Your Feedback / Steps to Reproduce</label>
+              <textarea id="fb-body" class="site-textarea" rows="4" placeholder="Share what you liked, any bugs encountered, or features you want added next..."></textarea>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <button id="feedback-github-btn" type="button" class="btn btn-emerald">Submit via GitHub Issue</button>
+              <button id="feedback-copy-btn" type="button" class="btn btn-secondary">Copy Report for Discord</button>
+            </div>
+
+            <div id="feedback-receipt" class="feedback-receipt" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="about-card" style="display:flex;flex-direction:column;gap:14px;">
+            <span class="pill" style="width:fit-content;">Direct Feedback Workflow</span>
+            <h3>How Feedback Improves Releases</h3>
+            <p>
+              Because both apps stay 100% offline with zero telemetry SDKs or analytics trackers, we rely entirely on direct user feedback to spot Android OEM quirks (One UI audio routing, Dark/Light contrast, notch cutouts, or currency parsing edge cases) and choose new Pear levels and themes.
+            </p>
+            <ul class="guide-points">
+              <li><strong>Pre-Filled GitHub Issue:</strong> Opens a clean Markdown issue on <code>prestonthorne177/buckin-la-stash</code> ready for 1-click submit.</li>
+              <li><strong>Copy for Discord:</strong> Formats your rating, device info, and notes to paste straight into <code>#app-feedback</code> or <code>#bug-reports</code>.</li>
+              <li><strong>Zero Tracking:</strong> Nothing in this feedback form collects IP addresses, analytics cookies, or background data.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Join the Discord Community Section at the Bottom -->
+    <section id="discord">
+      <div class="container">
+        <div class="discord-banner">
+          <div>
+            <span class="pill" style="background:rgba(88,101,242,0.22);border-color:rgba(129,140,248,0.5);color:#e0e7ff;">Community Hub &middot; Support &amp; Updates</span>
+            <h2 style="margin-top:12px;font-size:clamp(1.75rem,3vw,2.4rem);font-weight:900;">Join the Buckin La Stash Discord</h2>
+            <p style="margin-top:10px;color:#cbd5e1;font-size:0.98rem;">
+              Connect with other testers, share your Vault Legend Pear milestones, vote on upcoming World backdrops and gradient palettes, get instant sideload help, and post feedback or bug reports straight to Preston.
+            </p>
+            <div class="discord-channels">
+              <span class="discord-pill">#releases</span>
+              <span class="discord-pill">#pear-flex</span>
+              <span class="discord-pill">#app-feedback</span>
+              <span class="discord-pill">#bug-reports</span>
+              <span class="discord-pill">#android-help</span>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
+            <a id="discord-join-btn" class="btn btn-discord" href="#discord" style="width:100%;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028z"/>
+              </svg>
+              <span>Join Discord Community</span>
+            </a>
+            <a class="btn btn-secondary btn-sm" href="#feedback" style="width:100%;">Or Send Feedback Right Here</a>
+            <div id="discord-status-note" style="display:none;padding:10px 12px;border-radius:12px;background:rgba(2,6,4,0.75);border:1px solid rgba(129,140,248,0.45);font-size:0.78rem;color:#e0e7ff;">
+              Discord invite link is ready to activate: paste your <code>discord.gg/...</code> invite URL into <code>DISCORD_INVITE_URL</code> inside <code>app.js</code> (line 4), or use the <a href="#feedback" style="color:#4ade80;text-decoration:underline;">Feedback Form</a> / <a href="https://github.com/prestonthorne177/buckin-la-stash/discussions" target="_blank" rel="noopener noreferrer" style="color:#4ade80;text-decoration:underline;">GitHub Discussions</a> right now.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Mandatory Pre-Download Licence Agreement Gate Modal -->
@@ -1276,15 +1538,15 @@ Copyright (c) 2026 Preston (Buckin La Stash)
     <div class="container">
       <div class="footer-links">
         <a href="#home">Home</a>
-        <a href="#emulator">Phone Emulator</a>
-        <a href="#how-to-use">How-To Guide</a>
+        <a href="#emulator">Test Emulator</a>
+        <a href="#how-it-works">How Everything Works</a>
+        <a href="#how-to-use">Visual Guide</a>
         <a href="#pears">18 Pears &amp; Gradients</a>
-        <a href="#algorithms">Algorithms</a>
         <a href="#downloads">Gated Downloads</a>
         <a href="#licences">Licences (30%&ndash;50%)</a>
-        <a href="#donate">Donate</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#discord">Discord</a>
         <a href="https://github.com/prestonthorne177/buckin-la-stash" target="_blank" rel="noopener noreferrer">Public GitHub Repo</a>
-        <a href="https://prestonthorne177.github.io/buckin-la-stash/" target="_blank" rel="noopener noreferrer">Official Site</a>
       </div>
       <p>
         <strong>Buckin La Stash v2.0.0</strong> (<code>com.buckinlastash.app</code>, <code>versionCode 2</code>) &middot; Signing Cert SHA-256: <code>0c23e65c75a9083e26cd872fd726a63d3a4b525eea9f88482680e0a6e108a208</code>
