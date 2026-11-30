@@ -1,10 +1,10 @@
 # Buckin La Stash — Official Open-Source Website, Live-API Emulator & Release Hub
 
-Official Obsidian Black & Emerald Green home of **Buckin La Stash (`v2.1.0`, `com.buckinlastash.app`)** — a 100% offline Android cash vault **completely independent from any personal account**, interactive live-API Phone Test Emulator, visual How-Everything-Works guide, user feedback system, Discord hub, and licence-gated signed APK archive.
+Official Obsidian Black & Emerald Green home of **Buckin La Stash (`v2.2.0`, `com.buckinlastash.app`)** — a 100% offline Android cash vault **completely independent from any personal account**, interactive live-API Phone Test Emulator, visual How-Everything-Works guide, user feedback system, Discord hub, and licence-gated signed APK archive.
 
 ## Live URLs
 - **Official Live Website (GitHub Pages):** https://prestonthorne177.github.io/buckin-la-stash/
-- **Public GitHub Repo & Release `v2.1.0`:** https://github.com/prestonthorne177/buckin-la-stash
+- **Public GitHub Repo & Release `v2.2.0`:** https://github.com/prestonthorne177/buckin-la-stash
 - **Official Google Drive Release Vault:** https://drive.google.com/drive/folders/1YyTissXht6n_EVvt2-Uo7WfznMTp6Oo0
 
 ## Key Upgrades
