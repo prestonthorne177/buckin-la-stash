@@ -69,8 +69,20 @@ const DRIVE_RELEASES = [
   {
     app: "stash",
     tier: "latest",
-    ver: "v2.1.0",
+    ver: "v2.2.0",
     tag: "Latest Official",
+    size: "1.83 MB",
+    bytes: "1,921,637 B",
+    sha256: "c3843aeac67fe5073d34c82e2ba56e7d05d138dba236e83c21343d3afa136c92",
+    githubUrl: "https://github.com/prestonthorne177/buckin-la-stash/releases/download/v2.2.0/BuckinLaStash-v2.2.apk",
+    driveId: "1-E8rRUYnDtIuHT-zVBd01k7Kn7D_zYke",
+    note: "Fixed Goal & Main Pear bars with Money Level vs Pear Level toggle, reorganized Settings -> Connectors + Loans in Net Worth, Xbox x Buckin La Stash Game Pass AUD tier picker & notification, and 38-min & pre-update Auto-Save snapshots."
+  },
+  {
+    app: "stash",
+    tier: "archive",
+    ver: "v2.1.0",
+    tag: "Stable Archive",
     size: "1.80 MB",
     bytes: "1,889,413 B",
     sha256: "691b7766a54e66a5a04839f6c198ae5efa19b617fc8b920abeaa29bbc210173a",
@@ -289,7 +301,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "100% Isolated Local Vault — Not Tied to Any Account!",
     "Auto-Goal Pear walks Lv.1 -> Lv.18 by % funded!",
     "Symmetric integer-cents Undo prevents phantom drift!",
-    "Buckin La Stash v2.1.0 — Tap to bounce!"
+    "Buckin La Stash v2.2.0 — Tap to bounce!"
   ];
   let qIdx = 0;
 
@@ -528,7 +540,7 @@ document.addEventListener("DOMContentLoaded", () => {
       aiThinking: false,
       byokTestStatus: "",
       ghChecking: false,
-      ghStatus: "Tap Check Updates to query GitHub Releases v2.1.0 live.",
+      ghStatus: "Tap Check Updates to query GitHub Releases v2.2.0 live.",
       ghReleaseInfo: null,
       lastDeltaLog: "Ready — standalone local save initialized."
     };
@@ -1187,10 +1199,10 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
       const rel = await resp.json();
       const apkAsset = (rel.assets || []).find((a) => String(a.name || "").toLowerCase().endsWith(".apk"));
-      const tag = rel.tag_name || "v2.1.0";
+      const tag = rel.tag_name || "v2.2.0";
       emu.ghReleaseInfo = {
         tag,
-        fileName: apkAsset ? apkAsset.name : "BuckinLaStash-v2.1.apk",
+        fileName: apkAsset ? apkAsset.name : "BuckinLaStash-v2.2.apk",
         sizeBytes: apkAsset ? Number(apkAsset.size) : 0,
         downloadUrl: apkAsset ? apkAsset.browser_download_url : "https://github.com/prestonthorne177/buckin-la-stash/releases/latest",
         latencyMs: ms
@@ -2047,7 +2059,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (emuTelemetry) {
       emuTelemetry.textContent = JSON.stringify({
-        edition: "Buckin La Stash v2.1.0",
+        edition: "Buckin La Stash v2.2.0",
         localOwnerName: emu.ownerName,
         accountLinkedToAuthor: false,
         checkingAud: round2(emu.checkingAud),
@@ -2495,7 +2507,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   function buildFeedbackPayload() {
-    const appName = document.getElementById("fb-app")?.value || "Buckin La Stash v2.1.0";
+    const appName = document.getElementById("fb-app")?.value || "Buckin La Stash v2.2.0";
     const category = document.getElementById("fb-cat")?.value || "Feature Idea";
     const device = (document.getElementById("fb-device")?.value || "").trim() || "Android Phone";
     const title = (document.getElementById("fb-title")?.value || "").trim() || `${category} — ${appName}`;
